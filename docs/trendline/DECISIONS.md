@@ -336,3 +336,9 @@ corroboration for the 60 modeled EV holiday hours. The New Year
 break extends through an ordinary weekend. Exact archive lineage,
 primary break notices and historical quote receipt remain
 unverified. [SWFX gap evidence](RESULTS-240.md)
+
+30 November 2026, sprint 241. Keep LSEG Tick History Raw as a
+separate EURUSD source lead. Distinguish the server recording
+clock, quote time and historical file release. Require the exact
+instrument, permitted coverage, paired openings and order before
+admission. [LSEG receipt evidence](RESULTS-241.md)

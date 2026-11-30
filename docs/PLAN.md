@@ -1,5 +1,10 @@
 # Proposed milestones
 
+30 November 2026. Sprint 241 identifies the LSEG instrument
+lookup and raw message checks needed for a recording-clock
+replay. The historical feasibility count still needs qualified
+input. [LSEG receipt evidence](trendline/RESULTS-241.md)
+
 30 November 2026. Sprint 240 corroborates all 60 modeled EV
 holiday hours. For Phase 10, require a permitted source that
 establishes the paired opening quote and historical availability

@@ -1,5 +1,10 @@
 # Setup context - 2026-09-30
 
+30 November 2026. Sprint 241 identifies LSEG Tick History Raw as
+a separate recording-clock lead. The exact EURUSD feed, dated
+coverage and paired opening evidence remain unverified.
+[Sprint 241 results](trendline/RESULTS-241.md)
+
 30 November 2026. Sprint 240 checks public SWFX gap metadata.
 All 60 EV holiday hours agree with the reported venue breaks.
 Paired opening prices and historical receipt timing remain
