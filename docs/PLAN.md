@@ -1,5 +1,10 @@
 # Proposed milestones
 
+30 November 2026. Sprint 243 identifies biquote for a possible
+account-free forward receipt pilot. Resolve source use and the
+dated quote schedule before any scoped capture.
+[Forward feed review](trendline/RESULTS-243.md)
+
 30 November 2026. Sprint 242 checks historical development
 with forward validation and a forward-only study. Phase 10
 still needs qualified development input. A forward pilot requires

@@ -348,3 +348,10 @@ displays dated 1–5 and 8 October 2018. The 2018–2019 proposal
 fails the untouched validation check. A historical development
 and forward-validation route and a forward-only route remain
 date proposals. [Access and date review](RESULTS-242.md)
+
+30 November 2026, sprint 243. Keep biquote as a forward
+diagnostic candidate. Its public catalogue labels the EURUSD
+source ScoreCM. Require applicable use, dated feed timing and
+capture scope before observing quotes. Preserve source and local
+receipt precision through the opening comparison.
+[Forward feed review](RESULTS-243.md)

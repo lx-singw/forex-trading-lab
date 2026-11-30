@@ -1,5 +1,10 @@
 # Setup context - 2026-09-30
 
+30 November 2026. Sprint 243 confirms the public biquote EURUSD
+catalogue labels its source ScoreCM. The forward pilot still needs
+upstream use permission and feed clock evidence.
+[Sprint 243 results](trendline/RESULTS-243.md)
+
 30 November 2026. Sprint 242 checks LSEG coverage access and
 records an incidental October 2018 EURUSD display. The 2018–2019
 validation proposal now fails the exposure check. Two forward
