@@ -1,5 +1,10 @@
 # Proposed milestones
 
+30 November 2026. Sprint 239 identifies five whole-hour July
+openings as initial benchmark targets if a permitted, same-feed export
+becomes available. Historical receipt evidence remains a separate
+requirement. [Exness benchmark review](trendline/RESULTS-239.md)
+
 30 November 2026. Sprint 238 verifies the completed-bar evidence
 method on invented receipts. The historical source review needs a
 feed-specific opening benchmark and publication evidence before

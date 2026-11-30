@@ -324,3 +324,9 @@ as one pair when evaluating a reconstructed opening. A bar minimum
 spread is a different measurement. The diagnostic preserves the quote
 receipt time and makes the bar evidence visible at its modeled seal.
 [Completed-bar evidence](RESULTS-238.md)
+
+30 November 2026, sprint 239. Compare identical time intervals when
+checking reconstructed H1 openings against native candles. The account-
+scoped Exness candle API is a possible price benchmark. Its schema
+leaves historical receipt timing and public archive lineage unverified.
+[Exness benchmark review](RESULTS-239.md)

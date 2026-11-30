@@ -1,5 +1,10 @@
 # Setup context - 2026-09-30
 
+30 November 2026. Sprint 239 identifies the Exness historical candle
+API and reconciles 18 comparison windows against the nominal H1 grid.
+The nine clock-selected weekend openings start five minutes after the
+native bar label. [Sprint 239 results](trendline/RESULTS-239.md)
+
 30 November 2026. Sprint 238 reconstructs selected H1 opening
 prices on invented receipt tapes. It keeps the first paired spread,
 actual receipt time and completed-bar deadline visible.
