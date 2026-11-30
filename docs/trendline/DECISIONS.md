@@ -312,3 +312,9 @@ retention qualification open. [Exness portal evidence](RESULTS-235.md)
 receipt deadline in delayed-entry timing comparisons. The selected
 opening must precede expiry, and its completed-bar evidence must be
 available by expiry. [Opening evidence deadline](RESULTS-236.md)
+
+30 November 2026, sprint 237. The January and July Exness samples
+supply paired quotes after every selected opening under both models.
+For those slots, any completed-bar approximation needs separate
+support for price, spread and evidence timing.
+[Selected opening evidence](RESULTS-237.md)

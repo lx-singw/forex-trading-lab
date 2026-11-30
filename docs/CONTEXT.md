@@ -1,5 +1,10 @@
 # Setup context - 2026-09-30
 
+30 November 2026. Sprint 237 checks the selected Exness EURUSD
+openings in January and July 2022. All 255 slots per timing model
+have first source labels after the opening.
+[Sprint 237 results](trendline/RESULTS-237.md)
+
 28 November 2026. Sprint 236 applies the completed H1 opening-bar
 receipt deadline to Exness and EV timing scenarios. Some selected
 openings are too late to verify with completed bars.

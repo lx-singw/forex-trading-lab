@@ -1,5 +1,10 @@
 # Proposed milestones
 
+30 November 2026. Sprint 237 finds zero exact source labels at
+selected Exness openings in the two audited months. Continue the
+separate completed-bar evidence review for slots that meet its
+receipt deadline. [Selected opening evidence](trendline/RESULTS-237.md)
+
 28 November 2026. Sprint 236 measures the completed H1 evidence
 deadline for each candidate calendar. A source review needs a
 supported receipt time for the selected opening evidence as well as

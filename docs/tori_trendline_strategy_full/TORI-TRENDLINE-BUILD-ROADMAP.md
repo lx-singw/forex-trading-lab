@@ -625,6 +625,9 @@ remain open. [Exness portal evidence](../trendline/RESULTS-235.md)
 Sprint 236 checks whether completed H1 evidence can arrive by expiry.
 At two seconds, 17 or 34 Exness openings exceed the deadline depending
 on the H4 release model. [Opening evidence deadline](../trendline/RESULTS-236.md)
+Sprint 237 checks actual source labels at modeled delayed openings.
+All 255 selected openings per model have late labels across January
+and July 2022. [Selected opening evidence](../trendline/RESULTS-237.md)
 [Counter](../trendline/RESULTS-194.md) · [Archive inventory](../trendline/RESULTS-196.md) · [Coverage checks](../trendline/RESULTS-198.md) · [Summer timing](../trendline/RESULTS-204.md) · [Opening evidence](../trendline/RESULTS-205.md) · [Candle sources](../trendline/RESULTS-206.md) · [Timing audit](../trendline/RESULTS-207.md) · [Exness calendar timing](../trendline/RESULTS-208.md) · [Weekend publication timing](../trendline/RESULTS-209.md) · [Weekend receipt review](../trendline/RESULTS-210.md) · [Clock publication model](../trendline/RESULTS-211.md) · [Opening approximation](../trendline/RESULTS-212.md) · [H4 opening alignment](../trendline/RESULTS-213.md) · [Weekend quote bounds](../trendline/RESULTS-214.md) · [Development preflight](../trendline/RESULTS-215.md)
 
 **Decision tree:**
