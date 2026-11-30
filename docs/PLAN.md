@@ -1,5 +1,10 @@
 # Proposed milestones
 
+30 November 2026. Sprint 240 corroborates all 60 modeled EV
+holiday hours. For Phase 10, require a permitted source that
+establishes the paired opening quote and historical availability
+over the full study window. [SWFX gap evidence](trendline/RESULTS-240.md)
+
 30 November 2026. Sprint 239 identifies five whole-hour July
 openings as initial benchmark targets if a permitted, same-feed export
 becomes available. Historical receipt evidence remains a separate

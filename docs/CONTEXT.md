@@ -1,5 +1,10 @@
 # Setup context - 2026-09-30
 
+30 November 2026. Sprint 240 checks public SWFX gap metadata.
+All 60 EV holiday hours agree with the reported venue breaks.
+Paired opening prices and historical receipt timing remain
+unverified. [Sprint 240 results](trendline/RESULTS-240.md)
+
 30 November 2026. Sprint 239 identifies the Exness historical candle
 API and reconciles 18 comparison windows against the nominal H1 grid.
 The nine clock-selected weekend openings start five minutes after the

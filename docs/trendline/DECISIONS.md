@@ -330,3 +330,9 @@ checking reconstructed H1 openings against native candles. The account-
 scoped Exness candle API is a possible price benchmark. Its schema
 leaves historical receipt timing and public archive lineage unverified.
 [Exness benchmark review](RESULTS-239.md)
+
+30 November 2026, sprint 240. Use the public SWFX gap map as
+corroboration for the 60 modeled EV holiday hours. The New Year
+break extends through an ordinary weekend. Exact archive lineage,
+primary break notices and historical quote receipt remain
+unverified. [SWFX gap evidence](RESULTS-240.md)
