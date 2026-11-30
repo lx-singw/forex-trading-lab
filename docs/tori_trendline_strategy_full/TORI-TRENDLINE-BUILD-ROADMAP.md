@@ -640,6 +640,9 @@ unverified. [SWFX gap evidence](../trendline/RESULTS-240.md)
 Sprint 241 identifies a server recording timestamp in LSEG Tick
 History Raw. The exact EURUSD archive and quote pairing still
 need verification. [LSEG receipt evidence](../trendline/RESULTS-241.md)
+Sprint 242 finds that the documented LSEG coverage lookup requires
+entitled access and tests alternatives to the exposed 2018–2019
+validation period. [Access and date review](../trendline/RESULTS-242.md)
 [Counter](../trendline/RESULTS-194.md) · [Archive inventory](../trendline/RESULTS-196.md) · [Coverage checks](../trendline/RESULTS-198.md) · [Summer timing](../trendline/RESULTS-204.md) · [Opening evidence](../trendline/RESULTS-205.md) · [Candle sources](../trendline/RESULTS-206.md) · [Timing audit](../trendline/RESULTS-207.md) · [Exness calendar timing](../trendline/RESULTS-208.md) · [Weekend publication timing](../trendline/RESULTS-209.md) · [Weekend receipt review](../trendline/RESULTS-210.md) · [Clock publication model](../trendline/RESULTS-211.md) · [Opening approximation](../trendline/RESULTS-212.md) · [H4 opening alignment](../trendline/RESULTS-213.md) · [Weekend quote bounds](../trendline/RESULTS-214.md) · [Development preflight](../trendline/RESULTS-215.md)
 
 **Decision tree:**
@@ -674,6 +677,11 @@ open. [Historical source and exposure review](../trendline/RESULTS-201.md)
 Sprint 202 records the user’s no-known-exposure statement for 2018–2019.
 The earlier validation candidate still needs review of undated price displays
 and the full prior-trial history. [Exposure and trial history](../trendline/RESULTS-202.md)
+
+Sprint 242 recorded incidental October 2018 EURUSD price displays.
+The earlier validation proposal now fails the exposure check. Two
+forward date proposals clear the chronology checks and require source
+qualification. [Forward date review](../trendline/RESULTS-242.md)
 
 **Registration (before returns)**
 - [ ] One source and run manifest freezing source hashes, permitted dates, **complete prior-trial history including every variant tried during development**, timezone and DST evidence, calendar and bar boundaries, coverage policy, data level and geometry basis, latency assumptions, cost, contract, margin and financing evidence, code and rule hashes, and exit endpoints.

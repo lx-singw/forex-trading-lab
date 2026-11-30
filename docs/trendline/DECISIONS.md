@@ -342,3 +342,9 @@ separate EURUSD source lead. Distinguish the server recording
 clock, quote time and historical file release. Require the exact
 instrument, permitted coverage, paired openings and order before
 admission. [LSEG receipt evidence](RESULTS-241.md)
+
+30 November 2026, sprint 242. Record the incidental EURUSD
+displays dated 1–5 and 8 October 2018. The 2018–2019 proposal
+fails the untouched validation check. A historical development
+and forward-validation route and a forward-only route remain
+date proposals. [Access and date review](RESULTS-242.md)

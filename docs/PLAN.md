@@ -1,5 +1,11 @@
 # Proposed milestones
 
+30 November 2026. Sprint 242 checks historical development
+with forward validation and a forward-only study. Phase 10
+still needs qualified development input. A forward pilot requires
+a permitted feed and declared date scope.
+[Access and date review](trendline/RESULTS-242.md)
+
 30 November 2026. Sprint 241 identifies the LSEG instrument
 lookup and raw message checks needed for a recording-clock
 replay. The historical feasibility count still needs qualified

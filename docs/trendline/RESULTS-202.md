@@ -1,5 +1,10 @@
 # Sprint 202 · Prior exposure and trial history
 
+30 November 2026 update. Sprint 242 recorded a later incidental
+display of October 2018 EURUSD examples. The 2018–2019 proposal
+now fails the untouched validation check.
+[Updated exposure and chronology](RESULTS-242.md)
+
 18 November 2026. The user reported **no known exposure** to EURUSD
 prices, charts, strategy tests or rule-setting examples from 2018–2019.
 The lab’s tracked-record search also found no dated price inspection or

@@ -1,5 +1,11 @@
 # Setup context - 2026-09-30
 
+30 November 2026. Sprint 242 checks LSEG coverage access and
+records an incidental October 2018 EURUSD display. The 2018–2019
+validation proposal now fails the exposure check. Two forward
+date proposals pass chronology checks.
+[Sprint 242 results](trendline/RESULTS-242.md)
+
 30 November 2026. Sprint 241 identifies LSEG Tick History Raw as
 a separate recording-clock lead. The exact EURUSD feed, dated
 coverage and paired opening evidence remain unverified.
