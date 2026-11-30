@@ -318,3 +318,9 @@ supply paired quotes after every selected opening under both models.
 For those slots, any completed-bar approximation needs separate
 support for price, spread and evidence timing.
 [Selected opening evidence](RESULTS-237.md)
+
+30 November 2026, sprint 238. Carry the first observed bid and ask
+as one pair when evaluating a reconstructed opening. A bar minimum
+spread is a different measurement. The diagnostic preserves the quote
+receipt time and makes the bar evidence visible at its modeled seal.
+[Completed-bar evidence](RESULTS-238.md)

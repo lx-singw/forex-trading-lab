@@ -1,5 +1,10 @@
 # Setup context - 2026-09-30
 
+30 November 2026. Sprint 238 reconstructs selected H1 opening
+prices on invented receipt tapes. It keeps the first paired spread,
+actual receipt time and completed-bar deadline visible.
+[Sprint 238 results](trendline/RESULTS-238.md)
+
 30 November 2026. Sprint 237 checks the selected Exness EURUSD
 openings in January and July 2022. All 255 slots per timing model
 have first source labels after the opening.

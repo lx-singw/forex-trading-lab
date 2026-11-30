@@ -1,5 +1,10 @@
 # Proposed milestones
 
+30 November 2026. Sprint 238 verifies the completed-bar evidence
+method on invented receipts. The historical source review needs a
+feed-specific opening benchmark and publication evidence before
+using the method for a count. [Completed-bar evidence](trendline/RESULTS-238.md)
+
 30 November 2026. Sprint 237 finds zero exact source labels at
 selected Exness openings in the two audited months. Continue the
 separate completed-bar evidence review for slots that meet its
