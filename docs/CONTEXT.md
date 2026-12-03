@@ -1,5 +1,10 @@
 # Setup context - 2026-09-30
 
+3 December 2026. Sprint 246 observes two WSL wall-clock
+discontinuities during clock-only dry runs. The recovery's
+NTP bounds overlap at the edges and the local trace still
+flags the window. [Sprint 246 results](trendline/RESULTS-246.md)
+
 3 December 2026. Sprint 245 finds that the WSL clock was about
 two seconds behind two public time references during one-shot
 probes. The result supplies no calibration for a future quote

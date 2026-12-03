@@ -1,5 +1,10 @@
 # Proposed milestones
 
+3 December 2026. Sprint 246 tests collector clock continuity.
+A forward pilot needs a valid UTC mapping for each clock
+segment. Preserve discontinuities and sampling gaps in evidence.
+[Clock continuity review](trendline/RESULTS-246.md)
+
 3 December 2026. Sprint 245 verifies a collector clock
 discrepancy. Any approved pilot needs a fresh, bounded UTC
 mapping that covers the collection window.

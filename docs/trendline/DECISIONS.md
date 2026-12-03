@@ -367,3 +367,9 @@ clock comparisons from WSL. Keep the NIST version 3 check
 separate from the declared version 4 comparison. Use fresh
 bounded clock evidence for any permitted capture.
 [Collector UTC review](RESULTS-245.md)
+
+3 December 2026, sprint 246. Treat a sampled discontinuity as
+a break in the collector UTC mapping. Matching reference
+bounds at the ends leave the intervening timestamps unverified.
+Retain the original failed reference attempts separately from
+the recovery. [Clock continuity review](RESULTS-246.md)
