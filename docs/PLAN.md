@@ -1,5 +1,10 @@
 # Proposed milestones
 
+3 December 2026. Sprint 244 checks the forward pilot's clock
+and schedule requirements. A run needs permitted use, date-effective
+quote sessions and independently supported clock bounds.
+[Forward clock review](trendline/RESULTS-244.md)
+
 30 November 2026. Sprint 243 identifies biquote for a possible
 account-free forward receipt pilot. Resolve source use and the
 dated quote schedule before any scoped capture.

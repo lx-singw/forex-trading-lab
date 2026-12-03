@@ -1,5 +1,10 @@
 # Setup context - 2026-09-30
 
+3 December 2026. Sprint 244 checks ScoreCM's public trading hours
+and the collector's clock status. The relayed quote schedule, use
+terms and UTC accuracy remain unverified. The pilot diagnostic
+now checks uncertain timestamps. [Sprint 244 results](trendline/RESULTS-244.md)
+
 30 November 2026. Sprint 243 confirms the public biquote EURUSD
 catalogue labels its source ScoreCM. The forward pilot still needs
 upstream use permission and feed clock evidence.

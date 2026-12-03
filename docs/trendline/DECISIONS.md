@@ -355,3 +355,9 @@ source ScoreCM. Require applicable use, dated feed timing and
 capture scope before observing quotes. Preserve source and local
 receipt precision through the opening comparison.
 [Forward feed review](RESULTS-243.md)
+
+3 December 2026, sprint 244. Keep the ScoreCM trading schedule as
+context for biquote. Qualify the relayed quote calendar and
+clock bounds independently. A local event ordinal can establish
+local order while UTC placement remains unresolved.
+[Forward clock review](RESULTS-244.md)
