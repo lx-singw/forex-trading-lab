@@ -361,3 +361,9 @@ context for biquote. Qualify the relayed quote calendar and
 clock bounds independently. A local event ordinal can establish
 local order while UTC placement remains unresolved.
 [Forward clock review](RESULTS-244.md)
+
+3 December 2026, sprint 245. Record the two independent NTP
+clock comparisons from WSL. Keep the NIST version 3 check
+separate from the declared version 4 comparison. Use fresh
+bounded clock evidence for any permitted capture.
+[Collector UTC review](RESULTS-245.md)

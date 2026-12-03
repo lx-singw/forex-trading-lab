@@ -1,5 +1,10 @@
 # Proposed milestones
 
+3 December 2026. Sprint 245 verifies a collector clock
+discrepancy. Any approved pilot needs a fresh, bounded UTC
+mapping that covers the collection window.
+[Collector UTC review](trendline/RESULTS-245.md)
+
 3 December 2026. Sprint 244 checks the forward pilot's clock
 and schedule requirements. A run needs permitted use, date-effective
 quote sessions and independently supported clock bounds.

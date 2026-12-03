@@ -1,5 +1,10 @@
 # Setup context - 2026-09-30
 
+3 December 2026. Sprint 245 finds that the WSL clock was about
+two seconds behind two public time references during one-shot
+probes. The result supplies no calibration for a future quote
+receipt. [Sprint 245 results](trendline/RESULTS-245.md)
+
 3 December 2026. Sprint 244 checks ScoreCM's public trading hours
 and the collector's clock status. The relayed quote schedule, use
 terms and UTC accuracy remain unverified. The pilot diagnostic
