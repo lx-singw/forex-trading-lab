@@ -5,7 +5,12 @@
 - Current scope is research, historical simulation and demo accounts only.
 - Any execution component must reject real and contest accounts by checking
   the actual account type, not a server name. Recheck before order submission.
-- Keep real-money execution unavailable; no live-mode toggle in this phase.
+- Read-only market-data capture may read from the logged-in account of any
+  type, including a live account. It must never call order functions, change
+  terminal settings or record account identifiers.
+- Keep real-money trading unavailable until a strategy shows an edge after
+  costs on untouched validation data and the user then approves it
+  separately. No live-mode toggle before then.
 - Keep automated order placement disabled by default. Test historically first.
 - Keep credentials and account identifiers out of code, logs and version control.
 - Do not promise a win rate or income; report observed evidence and limitations.
