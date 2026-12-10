@@ -2,6 +2,8 @@
 
 8 December 2026 · Kevin Dhesi · Public-source review for the forex demo lab
 
+The [10 December playbook and Q&A](DHESI-TRADES-PLAYBOOK.md) compares the futures and options entries, traces a Chart Fanatics trade from sweep to exit, and checks his daily loss, holiday, and execution rules against dated examples.
+
 Dhesi's most clearly specified setup is V4 on US equity-index futures. A prior high or low gets swept into a four-hour price zone. The first move away leaves a five- or fifteen-minute gap. He waits for a pullback into it, then looks for a one-minute gap to flip before entering toward liquidity on the opposite side. Several of his other setups change the trigger, stop, or role of the second index. A public third-party reconstruction lost money after costs. The material supports a historical research hypothesis. It does not establish an edge on NQ or EURUSD. [V4](https://dhesitrades.com/education/v4-inversion-model) · [Chart Fanatics interview notes](https://www.chartfanatics.com/strategies/liquidity-inversion-model) · [Third-party test](https://www.maxmaserati.com/vip/proof/)
 
 ## Reading the charts
