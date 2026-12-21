@@ -18,7 +18,9 @@ The owner requested all 23 proposals, eight entry families, comparison against e
 | D08 | Keep one independently funded account per cell, separate raw opportunities and no combined portfolio | Measures opportunity cost and overlapping risk without assuming simultaneous trades share capital. A deployable allocation is a different experiment |
 | D09 | Test software on invented observations before any historical work | Delays feedback on empirical frequency. Prevents hindsight from settling ambiguous rules and leaves a useful verified simulator if data are unavailable |
 
-## Interpretations to resolve explicitly at G0
+## Interpretations settled at G0
+
+[Sprint 02](s02/README.md) adopted D01–D09 for the offline design. The [common rules and units](s02/DEFINITIONS.md), [priority by account](s02/PRIORITY.md) and [ICT/H08 ruling](s02/H08.md) govern the examples below. Withhold all ten wider rows pending their own reviews.
 
 **Daily reference.** [ComLucro](../comlucro/EXECUTION.md), [JeaFx](../jeafx/EXECUTION.md), [Inter Equity](../inter-equity/EXECUTION.md) and [Mayne](../trader-mayne/EXECUTION.md) reference equity before financing. [ICT](../ict/EXECUTION.md) uses the post-financing mark. With a USD 10,000 prior mark and a USD 10 charge, a later USD 9,895 mark breaches 99% of 10,000 but stays above 99% of 9,990. Check the two latch states, the cancellation of unfilled risk and restart. Use an invented overnight comparator. ICT's ordinary time exit should usually leave it flat. Tag the harmonized rule separately. Never overwrite historical returns.
 
@@ -32,8 +34,6 @@ The owner requested all 23 proposals, eight entry families, comparison against e
 
 | By | Owner | Required decision or evidence | If missing |
 | --- | --- | --- | --- |
-| Start of S01 | Research lead | Commission implementation and assign owners, capacity and a reviewer | Leave at plan |
-| G0 | Research lead and verifier | Sign off source precedence, treatment of ties, exact thresholds, unit conventions, common account, original contrasts and versions | Block implementation of affected logic until resolved |
 | G1 | Engineering and verifier | Fix checkpoint, exact arithmetic, deadlines, deterministic serialization and test environment | No family integration |
 | S26 | Comparator owner | Admit provisionally or exclude each optional control on metadata and synthetic parity | Show pending or unavailable without reviving earlier projects |
 | G4 | Analyst and verifier | Pin statistical environment, minimum evidence, descriptive buckets, reporting precision, simulation budgets and access tests | Stay synthetic |

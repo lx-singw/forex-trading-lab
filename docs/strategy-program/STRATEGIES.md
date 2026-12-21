@@ -184,7 +184,7 @@ The family describes the final entry sequence. Each proposal retains its own cha
 ### [ICT-H · SMT divergence](../ict/strategies/H.md) · ICT/H01–H08
 
 - Apply a synchronized GBPUSD filter to A's raw EURUSD instruction. Use the same scheduled S on each market, then all complete M5 bars strictly after S through N inclusive. The pound must extend its own adverse S extreme while EURUSD holds. Require independently supported finality by A's publication. Preserve A's timing, prices, order, protection and expiry. Only EURUSD can be traded.
-- Prove a peer tie gives a timely negative, genuine finality 100 ms late misses, and missing or ambiguously ordered observations are unknown and block the affected paired study. No raw H without A. A previous H abstention can permit a later H-only funded trade.
+- Prove a peer tie gives a timely negative, genuine finality 100 ms late misses, and missing or ambiguously ordered observations are unknown and block the affected paired study. No raw H without A. [ICT/H08](s02/H08.md) injects the occupied slot only for admission testing. A genuine abstention can change capital and later size even though both accounts must start the next eligible day flat.
 
 ## F7
 
@@ -221,7 +221,7 @@ Run these comparisons on deliberately small synthetic paths before using histori
 | Use an illustrative rising leg from 100 to 200 and observe a low of 130. | CL-B's raw retracement is 129.8 before rounding and spread conversion. ICT-B's is 138. TM-B tests a 70% location and still needs a separate K price. |
 | For a bullish 100–110 box vary the fate of 110. In the first path keep it untouched through confirmation. In the second take it before the low breach. In the third close strongly above it after recovery. | TM-E needs 110 available as the destination at entry. ICT-D needs it taken first. ICT-E needs the later crossing as confirmation. Independently check each clock, reference bid, room and outside target where applicable. |
 | Preserve a common TM H4 origin, fill a continuation, then reverse fully through the area on its first H4 return. | B or D can lose before C is eligible. C may later qualify or miss the retest irrespective of the loss. Changing C's future resolution must leave earlier B/D exposure intact. |
-| Admit an early parent trade, skip it under a filter and present a second shared signal while the parent is busy. | IE-B and ICT-H remain raw subsets of IE-A and ICT-A respectively. The filtered account can be the only one funded on the second signal. Verify equal orders with identical starting state, then explain the divergence with independent state. |
+| Admit an earlier IE-A trade skipped by IE-B and present a later shared signal while IE-A is busy. Test ICT-H separately on two days. | Both filters retain raw subset and equal-state parity. IE-A can still be occupied. ICT-A cannot carry a filled position into a second valid daily attempt. Use the [two-day sizing example](s02/H08.md) for reachable A/H divergence. |
 
 ### Seven additional controls to deliver with their parents
 

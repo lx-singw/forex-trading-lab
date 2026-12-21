@@ -54,7 +54,7 @@ For a filter, report common trades, skipped gains and losses, altered sizes, lat
 
 ## 4. Outcome definitions
 
-Let W be marked equity in USD after all obligations through a common scheduled UTC trading-day cutoff. Fix inclusive boundaries once, with each event assigned once. Retain charges over closures in the next supported daily change. Beginning equity is USD 10,000. For account i and date t define
+Let W be marked equity in USD immediately before the next UTC midnight, or at final settlement on the last date. Each midnight fee belongs to the new date. Retain charges over closures in the next supported daily change under [P23-G0.1](s02/DEFINITIONS.md#two-clocks-for-reporting). Beginning equity is USD 10,000. For account i and date t define
 
 ```text
 r[i,t] = (W[i,t] - W[i,t-1]) / 10000
@@ -74,6 +74,8 @@ Report daily effects in basis points by multiplying by 10,000. These are additiv
 | Reproducibility | Input receipts, rule and run hashes, qualification scope, exact dates, exclusions, unknowns, tests, trial history, report version, reviewer and remaining limits |
 
 ## 5. The 57 confirmatory slots
+
+[G0](s02/README.md) binds the [57 directed IDs](s01/questions.csv) and their units for this version. Historical study release and validation access remain separate decisions.
 
 Register one **joint family** of adverse-cost, one-sided tests on validation mean daily differences. Positive favors the first policy. Define stable IDs for each candidate minus CASH and each candidate minus adapted C00, then for each listed extra contrast. The seven named controls use the [source-qualified register](COMPARATORS.md#seven-matched-variants).
 

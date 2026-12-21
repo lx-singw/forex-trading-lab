@@ -2,7 +2,7 @@
 
 [Program](README.md) · [Roadmap](ROADMAP.md) · [Test obligations](STRATEGIES.md) · [Evidence records](RECORDS.md)
 
-All gates begin **pending**. A passing gate requires version-bound evidence, a reviewer, a dated decision, and an explicit list of actions it releases. A code merge cannot authorize a data read. A performance screen cannot authorize a trade. Keep the [parking decision](PARKED.md) in force throughout.
+**21 December 2026 · [G0 passed for P23-G0.1](s02/README.md).** All other gates remain pending. A passing gate requires version-bound evidence, a reviewer, a dated decision, and an explicit list of actions it releases. A code merge cannot authorize a data read. A performance screen cannot authorize a trade. Keep the [parking decision](PARKED.md) in force throughout.
 
 ## 1. Gate register
 

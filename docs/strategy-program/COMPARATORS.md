@@ -23,6 +23,8 @@ For each cost and partition, publish **253** educator pairs, **276** educator ve
 
 ## Twelve incumbent accounts
 
+Apply the [common comparison rules](s02/DEFINITIONS.md#hourly-grid-decisions) after checking native behavior. Preserve fractional native distances. Use whole-point stop distances and corresponding targets in the adapted accounts.
+
 | ID | Frozen decision | Example acceptance case |
 | --- | --- | --- |
 | CASH | Zero interest, no exposure | On a valid calendar, unchanged USD 10,000 equity and no fills or fees. Leave trade-based ratios undefined |
