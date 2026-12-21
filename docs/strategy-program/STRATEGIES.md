@@ -15,6 +15,8 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Formal acceptance is still pending for every source case.
+
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
 | Source catalogue | Chart and clock | Entry rows | Execution | Study integrity | Total |

@@ -27,6 +27,8 @@ These are functions to assign, not assumed staff. Use a different reviewer for d
 
 ## Phase 1 · Common simulation foundations
 
+**21 December 2026 · [Sprint 04 complete](s04/README.md).** The synthetic scenarios, expected ledgers and case index are ready. S05 is next. G1 requires the implemented simulator and recovery checks through S09.
+
 | Sprint | Lead | Needs | Deliverable and demonstration |
 | --- | --- | --- | --- |
 | S04 | Q | G0 | Author tiny invented tapes and expected ledgers independently. Index the 356 original cases by collection, identify shared cases and assign a future test or audit to each. Prove the harness catches a deliberately wrong total |
@@ -94,7 +96,7 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. S04 precedes S05. After S05, clocks and money can proceed independently. After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
+- **Next work**. S05 takes the [S04 witnesses](s04/WITNESSES.md) as independent expectations. After S05, clocks and money can proceed independently. After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. Reforecast at S04, S11 and S27 using actual cycle time, rework and measured replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.

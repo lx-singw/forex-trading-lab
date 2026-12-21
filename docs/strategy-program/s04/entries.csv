@@ -1,0 +1,167 @@
+case,kind,scope,topic,sprint,check,variants,sha256
+CL/A01,entry,CL-A,f2,S14,test,buy L 1095 stop 999 exits 1287/1450|sell L 1315 stop 1411 exits 1123/960,0864b90bdd22ce4cd96853f15d072b654ff1487e07406a05152fa3250e8c7efa
+CL/A02,entry,CL-A,f2,S14,test,gap without opposite candle|block shifted into gap|spent block|spent gap|reasoned rejects with no CL-B fallback,f49d7f7de6169c6c0dd895f27c4849b120275f81c48e6009c22b59ed0f1eca6d
+CL/A03,entry,CL-A,f2,S14,test,latest opposite before middle beats earlier candles and doji|third candle touch invalidates,e190d8f461371c5be40b665acb4af509142af618bdcf46dee41d865e7d88df64
+CL/A04,entry,CL-A,f2,S14,test,first visit can qualify without sweep|second visit cannot repair failed first,615b3d6b41ec23169986b0dbcce7726e0d252b0e44ffa4dd3ff6bc56deae1925
+CL/B01,entry,CL-B,f2,S14,test,buy raw 1059.6 L 1069 stop 999 first 1209|sell raw 1340.4 L 1341 stop 1411 first 1201,6ee9b5b99c2728f13819fa7f98c98e6d421291f6590aa509575c731c3d603ce5
+CL/B02,entry,CL-B,f2,S14,test,third low 1085 leaves no gap|1086 creates gap and bars CL-B,d216cfba234c7710faa848364ab27e6cb0d31d3b58ff2783335166658bdf9000
+CL/B03,entry,CL-B,f2,S14,test,higher V after c frozen out|new gap after c ignored|V only before U rejects|rounded entry spent inside c after V,4574af328f5a12661f312833bbb35c4183ec7e02aa71e899c6687fc57227411f
+CL/B04,entry,CL-B,f2,S14,test,one-bar leg flagged|two-bar leg flagged|zero distance rejects|rounded outside band rejects without adjustment,c04bfb624417abe86395f6ed93b4e420a78e889f4123a1e00449bdc4db4f1cf3
+CL/C01,entry,CL-C,f6,S21,test,buy L 1100 stop 999 exits 1302/1450|sell L 1310 stop 1411 exits 1108/960,5a17252641ea5becd46a47e23e22162590a5c50df1159b0d5b3818affffbb2dd
+CL/C02,entry,CL-C,f6,S21,test,J touch neutral|close on J consumes|intact reclaim eligible|both sides swept retire,e851500be447f78fdfd4407345267a184caf43bfebf8033a8493c130c88171de
+CL/C03,entry,CL-C,f6,S21,test,sweep before J confirmed rejects|sweep after CHoCH rejects|same closing bid across K rejects,ed46007bef7831cf6c09991313b66eb93457ad2df33f43a2c6b23d69ce21f83c
+CL/C04,entry,CL-C,f6,S21,test,pre-c close beyond J invalidates|wick may extend U|no gap retires|post-c gap too late|no CL-B fallback on M5,4b204e13f411624aef78940072e98e8ac32e0c63bf044c0ef9b5119b6918c1a4
+JEA/A01,entry,JEA-A,f1,S11,test,H4 separation then delay at 1280/1290|H4 demand buy L 1080 stop 979 target D1 supply 1600,0796746bc9c0d92b021179242fc5f6830172a9ccba5aa403d51e02d0c6f06394
+JEA/A02,entry,JEA-A,f1,S11,test,ten-tick spread short bid 1320 ask stop 1431 target 810|recompute 111-tick risk,5303cd07d9abdb643eb52506896e2d8b61ce929cb840c3def3d9dd4dc5852db2
+JEA/A03,entry,JEA-A,f1,S11,test,bid visit 1080/1090|1072/1082 unfilled|1070/1080 only buy fill,4bfc76bd499790211e18fbf17fbaff26df94722dd119ad20b322f17276998de6
+JEA/A04,entry,JEA-A,f1,S11,test,visit 1080/1090|1081/1091 spends visit|1050/1060 cannot fill later,43d4eda26e6499d85cf501844e627db5fc8fbf7c5448b08af30ec1b45f00c92e
+JEA/A05,entry,JEA-A,f1,S11,test,processing visit retires before activation|committed jump fills and stops on same quote,d70f074bf66ea3e81573a099f1e9374c0a7a8484953ef996e2ecb14c3b1f4698
+JEA/A06,entry,JEA-A,f1,S11,test,no visit expires|first visit at expiry too late|target before visit retires|spread improvement cannot undo rejection,b853ccd18d14a0fb087ea7e0658eae3a23309027b3044821b2afd3ab471ca240
+JEA/B01,entry,JEA-B,f2,S13,test,same H4 parent M15 break 06:30 separation through 07:00|no contact fill|post-publication L 1100 stop 1029 target 1600,05a3bb1c91a7fda932463f6a88286ba1f7a52f991082efea115c96b7a45ddef8
+JEA/B02,entry,JEA-B,f2,S13,test,"k 1260 retest only new M15 area [1300,1370]|bid 1300 ask stop 1381 target 810",cd660ab4049bdb0752f75ad2f2378682b6cc4f3910e67f9d61e8429095bc1b7d
+JEA/B03,entry,JEA-B,f2,S13,test,freeze pre-t publications|pivot confirmed during t excluded|pivot pending at t start excluded,da9c57d50f2a8ed45fd78dc556d2ca1a76cd584b034ded7706c67b8ba7f8bf6b
+JEA/B04,entry,JEA-B,f2,S13,test,break on t rejects|t+1 lacks base|t+2 eligible for separation|t+8 eligible for separation|t+9 late,3f6f8bce05b197afdc7c0d110ee8b6f9865fd012125a0e221162fa89d7dbe79f
+JEA/B05,entry,JEA-B,f2,S13,test,base misses H4 by tick|point overlap only|e touches base|first close past k consumes without replacement,94c3deba78113d2eba099c68c751bbfa00a8156ad4d94e91cc78a3276a23ac8f
+JEA/B06,entry,JEA-B,f2,S13,test,JEA-A already exposed with JEA-B absent|JEA-B waiting|superseding H4|retain original parents and independent first visits,17ab9efa8f08d27c52087ea2da9b1caf7b0f0bd0d31457be7768e9a35ecc2ec9
+JEA/C01,entry,JEA-C,f7,S23,test,seven-close short shelf and first visit E 140 F 20 W 42|base sell 1228 stop 1371 target 810,1f707f8a1a7b769c6b8589cb0f188040b83f72a8fa6c8c23922e71d24f2fff65
+JEA/C02,entry,JEA-C,f7,S23,test,reflect seven closes and extremes then recompute magnitude|buy 1182 stop 1039 target 1600,224e3ae2ab7bea1f166c6eca647f71ba37a27784baa1873a8482a5c7cc733282
+JEA/C03,entry,JEA-C,f7,S23,test,nested zone protrudes beyond H1|wrong M10 separation hour|first visit H1 only|no repair on second approach,107dd483de2c1dbfbae58c9aa3fd7240cb38dfb703d7a3911f8ebe4b49bdcfa6
+JEA/C04,entry,JEA-C,f7,S23,test,E=0 fails|F<0 fails|2F=E passes|2F>E fails|2W=E passes|2W>E fails,d82dc4e506d03c76847bd179d75e50324afed85f91088c993928f3973bd05b96
+JEA/C05,entry,JEA-C,f7,S23,test,single extreme fails|equal high fails|close on J fails|both edges breached fails|new high above t before confirmation fails|pre-sweep shelf frozen,77659b889b176df5b16abc1878b70fe0f2599571ccf6f5ed74fb375a8c1e314a
+JEA/C06,entry,JEA-C,f7,S23,test,weak first reversal consumes|strong third close in time|fourth close late|stale return inside shelf rejects,5269b3d6072e50a1fbd9338e84666b2ecccd10d471f6e74d6aabbc60feb9a600
+JEA/D01,entry,JEA-D,f2,S13,test,"D1 [1050,1160] k 1240 H4 at 12:00:01|exclude H1 12:00 in progress|H1 13:00 hold buy 1282 stop 1049 target 2100",536ea2dfffef570b6b986921acacd228d5efdf65dcbbca77fbe4733ba11b84ab
+JEA/D02,entry,JEA-D,f2,S13,test,"D1 [1840,1950] k 1760|sell 1728 stop 1961 target 910|gross risk 233 ticks",03d3d110342d2f098a704031bc7732001817a2a251b97e8f62a50578d67a4629
+JEA/D03,entry,JEA-D,f2,S13,test,Friday revision invalidates affected comparison|incomplete week blocks selection|publication past reopening cannot backdate,8882ca0360ae8e5e424445d3eeb9fd3623c5fd3d58939cdccd98a5df520322cd
+JEA/D04,entry,JEA-D,f2,S13,test,first two weekly IDs share unvisited D1 origin|contact spends origin|third review cannot refresh,4911546495fea5e724be7905ce25d46b22e454d0d075cb26a08e1921acdf6d6b
+JEA/D05,entry,JEA-D,f2,S13,test,H4 sixth bar eligible|seventh too late|H1 touch before publication lost|failed first hold final despite later success,395b18b4210eeb9df20996126e784e553af81ad1487f35c0e6b6d978893379bc
+JEA/D06,entry,JEA-D,f2,S13,test,exact 3R passes room|one tick short fails|slippage changes room at entry|no exit just for 3R|weekend financing and reopening protection,b55c2a8b0d7c75a78950ce7b2b05b1fac882d198d463be41b31081626c401288
+IE/A01,entry,IE-A,f3,S16,test,K 1180 L 1100 I 1186 U 1099|IE-S and IE-A share key,ab6004e62ba3408b0db29ce0bc25e188b62ecf49bc5cec30ac17b53af0dd7860
+IE/A02,entry,IE-A,f3,S16,test,first L 1060 equals E rejects|later pivot 1100 cannot replace,073d2071f3d032b2f56b3598f04098d8bcce67012251936664927bc3547d6b7b
+IE/A03,entry,IE-A,f3,S16,test,wick above K with no closing break through U|IE-S possible|no I for IE-A/B/C,5aacd392c2103f1ec42f8655ff159d47526214b89e2b59a586342bb1ff0935fb
+IE/A04,entry,IE-A,f3,S16,test,K broken on L confirmation too early|reject pair including IE-S,2031941a03f2e80567d35a72b77d8f6296909c5d2f9eb938878cf7da41af87a2
+IE/A05,entry,IE-A,f3,S16,test,U before I in same bar can trigger IE-S|later close cannot repair IE-A,3711c015805e7b5c836cbdbd31c3a3dc42b6f9bd9662f01d1b51de1ffd2c70f0
+IE/A06,entry,IE-A,f3,S16,test,I published on first L breach too late for IE-A|IE-S may qualify,4da43df861fb442a4456ca234d4092daad40a658a1c017978e2e1b7ba281760e
+IE/A07,entry,IE-A,f3,S16,test,L equality neutral|first bid one point through triggers|ask-only upper breach cannot trigger short,4e36c50a5528e51e9c3aec8445c0f4f4b30da1330f31eaa5bf5472754f72bd52
+IE/A08,entry,IE-A,f3,S16,test,reclaim L within one second cancels|rebreak at three seconds no retry|IE-C still possible below K,0efa2255587fbf39289b88597b522f7d6520f1b2690cbb67f766429f13ed26ce
+IE/B01,entry,IE-B,f3,S16,test,complete F low 1112 close 1184 width 20 qualifies|same U and order terms as IE-A,042a808f4b42be207a84ac84eeb31ff5b84d47e5e84132a3d20048585b70f73d
+IE/B02,entry,IE-B,f3,S16,test,F low 1100 allowed exact L|F low 1120 allowed upper edge,fa837678204dc13eadc9265fb5761784ad8e149b2fb8ecb2fe6ee004ce999226
+IE/B03,entry,IE-B,f3,S16,test,sole low 1121 no defense|IE-A may proceed,1f78a0bfd022416649e2db473fabe34fa7ecace7cbb6fa1527055fb56a96b45e
+IE/B04,entry,IE-B,f3,S16,test,D 79 gives width 19|D 3 gives zero and rejects,3eb3021f42b7669de347a87725ec4b1d60a6827c8baa1d383f0a8f440f5c711c
+IE/B05,entry,IE-B,f3,S16,test,band dip on I cannot supply separate F,51602832edd43c8febc211393deb1c6e48b8a39934854829efd9722058561287
+IE/B06,entry,IE-B,f3,S16,test,F already open when I published invalid|F closes exactly at K invalid,4ee06364e5728acda679f7dda78f177ec81d8a0a1ec03aad4bacbaca1d80f08e
+IE/B07,entry,IE-B,f3,S16,test,low 1099 breaches before close 1190|no retroactive F,ce1ed1bf9ed8edd4069fa12a5730f8c264c3a011ac8256befb599a1c7e83e485
+IE/B08,entry,IE-B,f3,S16,test,two qualifying defenses retain first F and one attempt|F first known on U fails,163882bd39e71901a4eb5c5dab83413311f4f3b50d74f9dc379c995d9ce80d64
+IE/C01,entry,IE-C,f3,S16,test,"P 1040 unique Q 1000 N 1055|publish [1000,1040] after O and all children final",985a0d5967aaff2540b5b0f49fe3e8c66a169b115c69523e7ac777292844ff8b
+IE/C02,entry,IE-C,f3,S16,test,Q child 1 lacks predecessor|child 15 awaits child 16 finality|child 16 lacks successor,f77fbaa854b44ba9dd8b042b96121220560da6f4a644dc622b9c6caa1047bdac
+IE/C03,entry,IE-C,f3,S16,test,two children at Y reject|two quotes at Y in Q preserve uniqueness,367b7ae48a1af32d431bf4a2a867a72d0235962f1b6a34310c2e7e1d9c69f575
+IE/C04,entry,IE-C,f3,S16,test,P low above E rejects|N low at Z rejects|IE-A independent,5cbccf0a78f015ad1fb15b45df79c612cac035c3de338e0810b02309d00c964d
+IE/C05,entry,IE-C,f3,S16,test,exact Z touch after N before I consumes|later recovery cannot refresh,11f5d1731e0ac9755e150327c2b3d050814450525ef63f702f4702861c161f09
+IE/C06,entry,IE-C,f3,S16,test,U 1099 minimum 1041 return 1180 misses|later contact cannot revive,5308d81531ca1479cc63dba875c7fd822213fb0c49d5582b10170530ccfbf517
+IE/C07,entry,IE-C,f3,S16,test,jump from above L to 1038 sets simultaneous U/W then wait|jump to 1000 invalidates all unfilled plans,a8be5794cbf32dcc72421f6ee8d710343ce40a76428135fa0ec10e8aeaecb92e
+IE/C08,entry,IE-C,f3,S16,test,reclaim L below K then Z allows IE-C|IE-A cancelled|IE-A already filled,047559dddfcdcd51386967d2033c31261f2b1650a80bd676060db2d5541a55cd
+IE/C09,entry,IE-C,f3,S16,test,W exactly U+60m late|timely W but late decision misses|later U no clock reset,399760c0a74dc40bdb4451e9cc59d29ba2aea6c2b595faed0e2efe1a0c5805a7
+IE/C10,entry,IE-C,f3,S16,test,W 1040 then 1041 during delay cancels|1036/1046 allows ask plus slip above bid block,1dc2d6165ea887b815578ced6f14e0b5e59bc3004c97fdb02b430d552222bd23
+TM/A01,entry,TM-A,f4,S18,test,old low 1100 breached at 1050 with high below 1900|buy setup only after final close 1150,b54c2d8d368928c927bc18557ba0f0dae480420070c5904241fd58716905b84f
+TM/A02,entry,TM-A,f4,S18,test,low 1100 no breach|close 1100 no recovery,bd2d5970537b296a6da3de39073e824f8a6f8b81fa7a472257685bd53048e972
+TM/A03,entry,TM-A,f4,S18,test,outside close no signal|next-week return cannot repair,dd4f7f8c3b3e8b6025b571c70502a43d1ae56c5f881a1387398e36991de20aa9
+TM/A04,entry,TM-A,f4,S18,test,both extremes traded reject|open outside rejects,002723b9e00a27f24f8b5a27e64d1d3170e4e145e67f9f7ddb15b44ba4fb3069
+TM/A05,entry,TM-A,f4,S18,test,reopening bid 1090 veto before delay|immediate recovery no retry,b8d7604560e206e7df651721792b237c3600233c9aa2d69a1f120c33cce0c808
+TM/A06,entry,TM-A,f4,S18,test,safe reopening bid 1800 spread 10 target 1900 insufficient room|no previous-close entry,1e9e87496768da74ac3066a90a20d443082f58818c5dd7f7bda9c50ed5f304a7
+TM/A07,entry,TM-A,f4,S18,test,New York weekly boundary through US offset change|exclude shortened holiday week without synthetic daily bar,7eb1be7b926909407f23afb7ad16142fcd13425cbc7bb82a23cf3984d0534c35
+TM/A08,entry,TM-A,f4,S18,test,publication after following opening hour misses|no extension and preserve reference,55513b3a80b1446ea5b2b4fc3e42c1738562164366774de1a6cf79f609455d67
+TM/B01,entry,TM-B,f6,S22,test,R 1000 T 2000 Y 1290 depth 71%|TM-B and TM-B50 same M15 K 1460,cd623bdf575ce02e8af3405ca9add04e69ce0d9c65ef0a006bc48a8309d13484
+TM/B02,entry,TM-B,f6,S22,test,low 1214 exact 78.6% passes|1213 fails TM-B|TM-B50 still eligible,f3e2a42307ff154b5ed1f118012ea29d642635b97c579879168de8664e8dfec1
+TM/B03,entry,TM-B,f6,S22,test,low 1382 passes 61.8% but misses block edge 1380|no eligible visit,8e54b1346092fd4d68e45bddc8fed0d6382dc133464964127be3575e855327be
+TM/B04,entry,TM-B,f6,S22,test,bullish K superseded by bullish candle before S rejects|never move K,bf76af561c881ce366e6a741b78e72c03d46cd25585f96ac12398be0bfa2c540
+TM/B05,entry,TM-B,f6,S22,test,L first pierced one M15 before S invalidates K/L pair,b184d8d7ea2e78b170b79303b398c995955a39d1e9ae3b25a24862592639d946
+TM/B06,entry,TM-B,f6,S22,test,wick through L closes above L fails push|record alternative shape,1444ed41de2fee193ff49dfab17930b2a85782232e823b2f637cfd895db4b453
+TM/B07,entry,TM-B,f6,S22,test,wick above K closing at K insufficient|fourth close above in time|fifth late,3d44a8b0cce4754441fa03aae8bd05e4e5e4bf42cf17ad474463a4e9f98d590e
+TM/B08,entry,TM-B,f6,S22,test,Y retested before confirmation rejects|Y retested before activation rejects|target touched before activation rejects|protection fixed,a91483dacb2d8635e46f22e23ae49abae572aeb6b142806231065cf2edcefb8f
+TM/C01,entry,TM-C,f8,S24,test,first-return F closes at old far edge no failure,b19025747dd655ee7a279f14ba6d81c81886b81238a32889af8af2a85e762a84
+TM/C02,entry,TM-C,f8,S24,test,first close inside consumes key|later H4 displacement unavailable,cb3cd0118971308468282829e55ffe6467b06a240b6f775211c96bde1e894849
+TM/C03,entry,TM-C,f8,S24,test,F opens beyond rejects|jump from valid open eligible only after finality,5402fa815faf8c749c875d0144bc1fd6e3d91a5e9739d6a64cf887ea1a45f3ae
+TM/C04,entry,TM-C,f8,S24,test,body below 1.5 times prior median fails|body below 60% of range fails|wick cannot substitute,182a2a1b9edbeb0369261887abd730d24e5fb20a560fbaa1f09d3b6d37992730
+TM/C05,entry,TM-C,f8,S24,test,target touched in F retires|no substitution of farther surviving low,193180f8c0b0938c9747bb9fe15a0a58661c63b1b8201e3cf90835e62c52c980
+TM/C06,entry,TM-C,f8,S24,test,R 1000 sale 1150 stop 1391 target 1010|140 room for 241 risk rejects,7a20afb6185531e8be7514606c6ad920990b2d648cb5f455ab0d4fa66473cf51
+TM/C07,entry,TM-C,f8,S24,test,R 500 sale 1150 stop 1391 target 510|640 room for 241 risk permits later retest,286fbf4d1ca0a4b97bcd6bc7f374e179d5762e27b7899f9ce4dcd233d908c39e
+TM/C08,entry,TM-C,f8,S24,test,touch during F unavailable|after six H4 buckets expired|fresh timely retest of active order eligible,4408dda5ea8aee183dded11174963474642a0506bd966eea459f9ade457fed25
+TM/D01,entry,TM-D,f2,S15,test,aggregate consecutive M5 triples|match all four M15 OHLC and boundaries,2ea15e3572d06fb6a29a786ffff10d7378c99689b6fb03995465a8147c18685b
+TM/D02,entry,TM-D,f2,S15,test,V closes above K rejects|later break cannot rescue,10a863704e4a1c89bc78d77e24a44c5544beb79b0e57f95633276b8396cadb16
+TM/D03,entry,TM-D,f2,S15,test,weak first qualifying close consumes|ignore later strong displacement,3d043aafe8c691820ccbdd40d72ef51dccbdbf9d6d542499c037bc574c5ec29c
+TM/D04,entry,TM-D,f2,S15,test,median 10 body 170 range 210 passes size and share|close 1500 high 1530 passes location,dca307181dbcde9c21de5ab857bc0a9093bd97f5a9bafe22c4bde9918760790a
+TM/D05,entry,TM-D,f2,S15,test,zero median of ten bodies rejects|nonpositive range rejects,3b5e8da015e552202539be267aa9508e5a4e67ddda3bbbea01b2d666a565d9f3
+TM/D06,entry,TM-D,f2,S15,test,N low 1360 equals P high no gap|N low 1480 midpoint 1420 after N final,180665b0b06aa500699de275de9b3b3d1e7ff99a033ee38ca909e50475699f8e
+TM/D07,entry,TM-D,f2,S15,test,odd gap 1360-1481 buy rounds down 1420|reflected gap 1519-1640 sell rounds up 1580,4ab783bebd6e7c91b37f861c08783d4662979a90968075305711825cade1688a
+TM/D08,entry,TM-D,f2,S15,test,M equals Y invalid|N below Y invalid|later gap cannot repair,3f9fcfd085e78adeeed6d0936ab37b86c588b58fc4349732409f73ec04128a78
+TM/E01,entry,TM-E,f4,S18,test,Monday excluded|short London date excluded|interrupted 28-bar morning excluded|unexplained gap data failure,7ed47249ca8f900a8aa4bde478c951604caa00ca3a1217642e40657af6491d70
+TM/E02,entry,TM-E,f4,S18,test,prior range 900-2100 close 1300 neutral|1700 neutral|1800 buys only,786f6411bff4f536f656410bb9b9db9b76b63cae228bcbb5dde72cb518d59abd
+TM/E03,entry,TM-E,f4,S18,test,median 900 width 450 passes|451 fails,dae0436822b6b21d4dde28469b013002b7b3dc161df629ff5e6b7fe98f525d86
+TM/E04,entry,TM-E,f4,S18,test,first strict breach at 07:00 before publication lost|no backdated trigger,640be522c958534fb628cea59e18a13f0805cc27226c89644e279e4f3f044410
+TM/E05,entry,TM-E,f4,S18,test,A0 touch neutral|strict breach and reclaim|TM-E0 after reclaim inside through decision in next M15 before 10:00|A1 reached first spends objective,8b0dec6d77ba80061589cc93fcee5fd2d3b2f9caa21aa61ebe661b9d2b3cf938
+TM/E06,entry,TM-E,f4,S18,test,first breach closes outside rejects|both edges trade on S rejects|no later replacement,161d7a3212637d5983ce26ebbe16e75d5940af8debe89f7cdee771c95bdf7830
+TM/E07,entry,TM-E,f4,S18,test,first later close equals S high insufficient|strict second close eligible if timely|third too late,94342c326e2ede7236962403095db8bf7a48520a8e486acf89a62c7256fd3a0b
+TM/E08,entry,TM-E,f4,S18,test,confirmation at 10:00 late|London 16:00 exposure protection then exit strictly before 16:15,444dce93b5b7dbb09d98c6a252ff9953d67a90068919109448b1703758e81951
+ICT/A01,entry,ICT-A,f6,S20,test,higher-area contact without strict J raid rejects,e2ce2cfa50a4f4a9afad19d2ee2e8582039e164c7e91d201e9d9c0372ced3337
+ICT/A02,entry,ICT-A,f6,S20,test,strict raid S closes beyond J clear of K permits later shift without same-bar reclaim,82778ed1cbb7f7e69d8e6e51b5c20586260c6a42e7ed9ca3c972337c8aadd35b
+ICT/A03,entry,ICT-A,f6,S20,test,K touched on S rejects|K broken before raid rejects,3b2a9a7ba2a04d666abcd9dd31b20c6d5a2d960c747fedfd3cf2ab873c001184
+ICT/A04,entry,ICT-A,f6,S20,test,weak first shift ends ICT-A|stronger second shift unavailable|ICT-A0 may take first,1f7a7241ff539ca532afee95168145d4431db77153912e58c61ad84e7c2049cf
+ICT/A05,entry,ICT-A,f6,S20,test,first crossing in bar four timely if within cutoff|fifth too late,612bd24e2f984e15e58fa9b319d3f156a62e4aab225d1b12f2cc4446f7ad025f
+ICT/A06,entry,ICT-A,f6,S20,test,valid M but N lacks gap rejects later substitute|valid gap also requires N close through K,987c686e1ce45465fa949efd61d23fc8358ab82b47462a586f6ea1ccf3bae451
+ICT/A07,entry,ICT-A,f6,S20,test,exact Y retest before N retires|pre-activation T touch retires|distinguish reasons,8dff290460c5c731ddf9a75ad646f87bcc706faf1f4d1cf9e43d8c07ab56c61b
+ICT/A08,entry,ICT-A,f6,S20,test,P high 1300 N low 1340 use near edge 1340 after N|no midpoint 1320|no N fill,20ceb294b830c19cca26c7fbdc795c2c352cabb569648ecf0892f49261bd080b
+ICT/B01,entry,ICT-B,f2,S15,test,first strong break without raid can qualify|no gap required unlike ICT-A,4c230ef36768c3b199868c2d3eec301adaaa04291abb331bc34aa1ec8e870ca7
+ICT/B02,entry,ICT-B,f2,S15,test,K wick neutral before crossing close|first crossing close opening beyond K fails,337acc9d64449efad7a9689c5c079b125db289c2595de7b270d430ea53e3437f
+ICT/B03,entry,ICT-B,f2,S15,test,M retouches U before V rejects despite endpoint order,5d721ccffa93489b30dc29c92baa7ad1a9d330a0d12965201c734ac54541df5b
+ICT/B04,entry,ICT-B,f2,S15,test,U 1180 V 1410 buy 1267|U 1820 V 1590 sell 1733,701a9dcb034bb6c943008226a69dcf9ea2c98a1bf929d65a2fb96d525bbcedda
+ICT/B05,entry,ICT-B,f2,S15,test,tiny leg rounds to origin rejects|rounds outside interval rejects|no clamping or new depth,3d4f3ebf303a76ed800c39dc099d34d734fa9c56ef42b6205e60ee8027b92f30
+ICT/B06,entry,ICT-B,f2,S15,test,X reached after first V within M already spent|second V cannot reset,156092cd6243932c59e4ae39dbe8b9514b1e7a90012f19e4b96bdd6e6f051008
+ICT/B07,entry,ICT-B,f2,S15,test,V extended after M leaves ICT-B fixed|midpoint reached but 62% missed|ICT-B50-ICT own fill and risk,3aafed6fd396d42ff52949cb02598cafb313f4a6255f24352a31e85119880246
+ICT/B08,entry,ICT-B,f2,S15,test,ICT-B50-ICT same leg midpoint without OTE band|exclude unrelated TM-B50 filter,6aa268924576ade4af69aa94885e5ebbb87955a7763088a6dd2bcb0077303b56
+ICT/C01,entry,ICT-C,f1,S12,test,09:55-10:10 New York triple crosses boundary rejects|10:00 triple first complete 10:15,5873a344a0d6623c95622da6f56a002bfa5b98a0198e66573bdde11eceb1afe0
+ICT/C02,entry,ICT-C,f1,S12,test,opposite gap ignored|first aligned gap eligible without raid,1dc6411222b258d034be2a46bda1e8a90b7421866e8ffa2be55859fb1aa5976a
+ICT/C03,entry,ICT-C,f1,S12,test,first aligned 149 points consumes|second 200 unavailable|150 passes chart test only,b07f1d2466792527678b81b2927d6623a2a3a1be4e6a12e319b3a04c778d59ea
+ICT/C04,entry,ICT-C,f1,S12,test,chart room above 15 pips but executable room below 2R rejects,6fec6e6184cf6ad8a395335f792682a771ad733a940db4b0afd5c39a0d2fd17c
+ICT/C05,entry,ICT-C,f1,S12,test,third bar ends 11:00 too late|activation at cutoff barred,1c10c3ce18adaa0f8f3174d524b03e86ed280ad40b013a154159158f84105560
+ICT/C06,entry,ICT-C,f1,S12,test,first executable 11:00 expires first|immediately earlier fill may remain open,4cc5f824492a2ba21219af4aff4026df1d6c9c06308fe07571abca6a471b4f0f
+ICT/C07,entry,ICT-C,f1,S12,test,stop with capacity and T intact permits later window|target hit precludes retry,7961b00bb9ad88296964fd2485217efca985d935f5b34c3a30f95effd01a5729
+ICT/C08,entry,ICT-C,f1,S12,test,ICT-C+1h pending at 16:00 cancel|open at 16:00 protection before liquidation,ceb0694b0d31856ae193280c6d8783371ba5a70ab1ba62190e64a1b15e46aae2
+ICT/D01,entry,ICT-D,f5,S19,test,twenty consecutive M15 through midnight eligible|unsupported opening unresolved,ccedf2e5c9cd2225a9f25a1e68ca87292693a4f7f2a0a0836c9d64e915eba92d
+ICT/D02,entry,ICT-D,f5,S19,test,midnight O at low rejects|at high rejects|no replacement print,8894f992a5ffa6591540eac44660da5e3d927e04dc42e3a42b02262f6778c46e
+ICT/D03,entry,ICT-D,f5,S19,test,width one quarter passes|one point wider fails,d17944bf497600b79aa19e0e7c2eb274eedf8585f29da6730f864104c0a73344
+ICT/D04,entry,ICT-D,f5,S19,test,bullish low first rejects|later high then low cannot restart,427d40567473ce21eb945d0d2688988475e556649bcd7fc4a098589df295a9e1
+ICT/D05,entry,ICT-D,f5,S19,test,high then low same bar needs proved order after availability|valid final close also required,0508d65ef90a60cf69fdbe4271e790ede33eb4dc40aec1ab4a1263bb751e8867
+ICT/D06,entry,ICT-D,f5,S19,test,long reclaims low closes at O fails|require strictly above O and below b,3b054eef7e028fbb727e8d93e5cc6c84a0a91fc8ec7a495471d398769a3eb269
+ICT/D07,entry,ICT-D,f5,S19,test,post-S escape before decision cancels|re-entry cannot revive,7d13cfaeb1d63d899ce44a237985ff0a7a4410ea8951b71fbe3f3cad4013155d
+ICT/D08,entry,ICT-D,f5,S19,test,05:00 publication too late|Asian high as target invalid retain original T,79fcf2529571aba977ac24de17a1dc51eac2c95823b4a81f10212ecf3f9a7094
+ICT/E01,entry,ICT-E,f7,S23,test,08:30 price excluded from box|assign event to following interval,2603fa99120d3690e91e3a943669afb2a1496056652f2dbd7a2f50034780ef01
+ICT/E02,entry,ICT-E,f7,S23,test,boundary before box final loses excursion|no retrospective repair,47b5133d2aab78508b1943eb59c4cf970f2924e54e914b1bc20f57113b0567b3
+ICT/E03,entry,ICT-E,f7,S23,test,opposite edge touched before raid retires|touch on raid retires,834dd88f02e4efbe51f05c43ebcf0a755f0a5678a2d82d1522182d3f98bf34b6
+ICT/E04,entry,ICT-E,f7,S23,test,S ends 10:00 eligible|10:15 too late,4420b3bdce8942ff2bd6730e21a5c3f9b31c0789218c0d34c1ff3fc352de79b4
+ICT/E05,entry,ICT-E,f7,S23,test,strong reclaim beyond opposite edge on S invalid|expansion must be separate,5f407dcac168a78e8d57d3d3d210df278d4fd99268bfa68aa8f5071d6481359c
+ICT/E06,entry,ICT-E,f7,S23,test,wick through far edge insufficient|weak first crossing close ends attempt,c7be77b248d083504ccda31ac8099d76f06dba2c6b0e71e346b188cdeb90f4d9
+ICT/E07,entry,ICT-E,f7,S23,test,adverse boundary retouched after S rejects|valid expansion loses edge before entry rejects,22394e715108d806f78d2574bdc3a7d38dcb5fdb2971889e4a4558193378d8b9
+ICT/E08,entry,ICT-E,f7,S23,test,buy 1440 stop 1149 target 2000 room 560 below 582 rejects|crossing bar ends 11:00 too late,01d1240a8da0f07f102c2dbf38ac66a265f70c79e72f7d809274a0e572749dec
+ICT/F01,entry,ICT-F,f6,S21,test,intervening swing wrong body rejects without substitution|ICT-A still possible,7e18f99d88b6a9721eba1eb08a535f388dacc2e7bc4b50105801d6ec10cbec8b
+ICT/F02,entry,ICT-F,f6,S21,test,K opposite edge overlaps J rejects even with profitable later retest,9ba72cbd7b088d50b60c332c081c665ea5c3b0386b5267bd1e2b83dce6d6a08d
+ICT/F03,entry,ICT-F,f6,S21,test,doji rejects|K before J rejects,de1c6032d72b582c3e54d866045726d47f2efe92904c1d5cd2a60daa018befa9
+ICT/F04,entry,ICT-F,f6,S21,test,modest later crossing after raid can qualify without ICT-A force|no gap needed,ef9b7173dea77a3f6af4f674f27c3a1a69ce1a9b06f5bf3871c44e403b8d25b9
+ICT/F05,entry,ICT-F,f6,S21,test,K traded only inside M no fill|formation touch unavailable,7e8801d70bf1afe8d99930c09353a000bf2bc53863c3808a3bb7beb836066760
+ICT/F06,entry,ICT-F,f6,S21,test,post-close pre-activation visit missed|later revisit no fill,0c23921dcf34fc2b5a2ec9e079e407ffb081611843729d039ec1d1f6aaec68c4
+ICT/F07,entry,ICT-F,f6,S21,test,within four buckets buy 1320|sell 1680|exclude midpoint|protect beyond Y and exclude block stop,21603c2593f078a85d6d8ff2e26e8dbaceca462bab2aeebc827f42497b0e3782
+ICT/F08,entry,ICT-F,f6,S21,test,failed H4 block without J/K/S rejects|distinguish TM-C,f107edd91a523154e04171c423484735404c6eb82c1ba111c419f526c066800e
+ICT/G01,entry,ICT-G,f3,S17,test,old H1 gap touched before 08:30 spent|new M5 gap alone insufficient,62b11d61f4fbe31f00558fcbba718d95d52e5b628ca8d0aafe89701b9692527d
+ICT/G02,entry,ICT-G,f3,S17,test,nearest area frozen|most recent wins ties|bad contact no substitution,346fdc0d1af877c6ffda2ae8da213aa1de3e23444f7a11076786145d2ee650c5
+ICT/G03,entry,ICT-G,f3,S17,test,first quote through J inside gap starts processing|no assumed boundary fill,0678895c8e0dd699206548050e188beb24d3e2100e3ecb4801c33547c851abc1
+ICT/G04,entry,ICT-G,f3,S17,test,jump past far edge rejects without retroactive fill,7ddc4eca9297530eb1192a1e5ecd3755d8e2505137840a0677f22066d2f217dc
+ICT/G05,entry,ICT-G,f3,S17,test,J recovery before contact retires|later-bar contact too late,8507adf90ac8cc785645a6bf812715fe5d01c105eb339ed8bfdd72d3a2aaebbc
+ICT/G06,entry,ICT-G,f3,S17,test,near-edge escape during delay misses ICT-G|ICT-G-return still possible,f990184344f2a9ff50b4e9799dcbc51d470f200eea47e73cd94b6314d4eb570c
+ICT/G07,entry,ICT-G,f3,S17,test,deeper S low after fill leaves original stop beyond old gap unchanged,6ce6d90fde520ed60fd69289428511bbdc8b5f83aee929688ad5529d8647a0bc
+ICT/G08,entry,ICT-G,f3,S17,test,ICT-G-return recovery ask 1240 base buy 1242|ICT-G earlier buy 1202|shared stop 1149 recompute sizes,9f81968996d8f2dab127e2f4d02d2caaaf66ca2b74ea60a18966cf1ff5bb2788
+ICT/H01,entry,ICT-H,f6,S20,test,GBPUSD extends low while EURUSD holds|retain qualified ICT-A long order and deadline,940cc6c4d22bac1067c42bdcad5339ceffc5fc19c4adee3c8142fa644a196a0b
+ICT/H02,entry,ICT-H,f6,S20,test,GBPUSD extends high while EURUSD holds|retain mirrored ICT-A sale price,274f2a0a5c2f3817c22fa1f094a749e6c9ec6932c3269e46a8e85291e1aae442
+ICT/H03,entry,ICT-H,f6,S20,test,timely peer equality declines|no rounding into extension,79b679836e3b0e8a283fa894567c948de0fc900f8647fb0f588b0926ccf6eced
+ICT/H04,entry,ICT-H,f6,S20,test,EURUSD extends S rejects|ICT-A missing valid N rejects regardless of peer,0302fa36afd520df4a0c8cdc063d1fe708b4189f571fb6e1b53b244c367c552f
+ICT/H05,entry,ICT-H,f6,S20,test,peer extends after N excluded|extension only during S excluded,4e4ccefa2003862ce82e13d393777fbc1f69745b74e45a691df8f49f2fe4926a
+ICT/H06,entry,ICT-H,f6,S20,test,peer final 100ms after ICT-A proven miss|never delay ICT-A,15416931f346cbe1b84c933fb9e0950f0985f53606559f92fe1a39f3a6c1d52c
+ICT/H07,entry,ICT-H,f6,S20,test,missing peer observations unknown|simultaneous unproven order unknown|block paired comparison,40f60092ff224c55c5bfde6687c3b0ce62d7d8009ec77f92fe0c3c1095375397
+ICT/H08,entry,ICT-H,f6,S20,test,raw H requires A|inject busy protected A with H free outside replay|restart preserves veto without retry|free-state long parity|mirrored sale parity|reachable H abstention then both flat next day base 0.19/0.20 adverse 0.19/0.19|minimum size risk 24.95 rejects A only,4fae1bdfe3dc0be6cd4f7516d3a23db8f6ce294d23809ebe6ca51489064119e8

@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **21 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-S03 closed Phase 0](strategy-program/s03/README.md). G0 passed for definitions only. No source or interval qualified. Phase 1 starts with S04 on invented inputs. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-S04 complete](strategy-program/s04/README.md). Invented scenarios and expected ledgers are ready, with all 356 source cases mapped. S05 is next. G1 remains pending. No market access or trading is authorized by this handoff.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's

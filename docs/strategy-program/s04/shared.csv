@@ -1,0 +1,191 @@
+case,kind,scope,topic,sprint,check,variants,sha256
+CL/S01,chart,CL/*,pivot-finality,S06,test,reveal each bar|alter second right neighbor|two final neighbors required,b1cb1125cb6c950870d51c8ef41e6cf9cf5294c6850204e7fa3efda79235a998
+CL/S02,chart,CL/*,pivot-ties,S06,test,equal high|equal low|dual extreme|unordered last four|preserve rejection reason,ffbe326b3aa09dd13b63f464c33f436729e2ca0395c0ceccc7c7da899b4e7a44
+CL/S03,chart,CL/*,structural-break,S06,test,wick only|no closing break|equal close at high 1|mirror sells,8e35aecd5c783379c48c5a207919bc43f5e4fd1d2f1c09905143ec9e928a1412
+CL/S04,chart,CL/*,gap-selection,S14,test,newer spent vs older fresh|no fallback|edge wick|one tick separation|middle doji,655059dd136e500f736d0a6a22448878ca60ad3898330296d37206651ba83ca9
+CL/S05,chart,CL/*,session-admission,S06,test,empty decision hour blocks|weekend cancels unfilled|no pattern across break,6e50be6bdece33b1711db92679eda8de3ebf8297af33de170fbe7bb9cd4ac8e5
+CL/S06,chart,CL/*,parent-publication,S14,test,early child|finalizing quote also touches|spent without retroactive contact,2975702b9bfadfe3bd43863b9d326c11f09661d78c101b8035889b9bb58b1644
+CL/S07,chart,CL/*,pivot-finality,S14,test,K or J confirmed by t|late previous publication|integrity through start of t,17381fef535db315aee3c10a5ad86751968ca21c5dd101d095aef3b5b656984a
+CL/S08,chart,CL/*,structural-break,S14,test,wick|equal close|same bar retires|bars 1 and 8 in time|bar 9 late,834168f3513b46d89bd6ecce37ddfcb4bb129ab8318b845fa65a594f3b07a55f
+CL/S09,chart,CL/*,parent-publication,S14,test,settle prior obligations in receipt order|tied parent invalidation vetoes child,31073b49ff34716710cfc1665f1e10128eeb648b82ad121ba28b8f840520811f
+CL/S10,chart,CL/*,causal-prefix,S27,test,replace suffix|truncate suffix|compare prior states keys reasons levels orders and marks bytewise,60695ca08b3c0cac745c871b4bcf74d7ae2b68231c43553e34260294b9557eef
+CL/S11,chart,CL/*,grid-boundaries,S06,test,before|at|after|same millisecond distinct sequences|exactly once across four grids,a1eec93eef5a33366ca49d20317eb788835c3760133efd09524e7d961b286efb
+CL/S12,chart,CL/*,warmup,S27,test,one grid short|one comparator short|common start|no funded warmup trade,87f6bbc1895a916c4356e4a03842f30311784d5d610c6bf72c0aa09d176b0d82
+CL/E01,execution,CL/*,spread-cap,S08,test,1.5 pips passes|1.6 rejected|no retry on recovery,fbd32bda21e66383c3eb78e01b7133b70540e8a0b81a88cfd3935a13b604e06d
+CL/E02,execution,CL/*,limit-side,S08,test,bid only buy|ask only sell|exact touches|one tick crosses|distinct activation and fill,19e628be2ebfc2345c64fb3a215cd04ed0431b2affa20b123cdeebde11a79cba
+CL/E03,execution,CL/*,activation-clock,S08,test,during delay|source or receipt at readiness|after expiry|fourth close tie expires,95263a1327b0baa3723272de54720ce28d80b8eb6eb503334738c549bb860206
+CL/E04,execution,CL/*,through-stop,S08,test,same quote entry and stop|spread widens after activation|fill before slipped stop,24ef5bf32d3f2cce6f40079b63cf5bdb65747c1be45050ef59ee1dd067150e35
+CL/E05,execution,CL/*,ordered-exits,S08,test,gap through both targets|overshoot capped per leg|reverse identical OHLC path|no phantom peak,8c6480673c8243fcbe283cddb663f49ebef08cd5737bf547ebc78b1847d216c7
+CL/E06,execution,CL/*,sizing,S07,test,below 0.02|0.239 to 0.22 split 0.11 each|volume cap|margin|daily room|never round up,90c40c60c9e95559a97363d153b1d4aca833cb13b8f7fc81a79bdec64dbcc061
+CL/E07,execution,CL/*,cash-ledger,S08,test,A worked examples|base and adverse|long and short|gross|opening and residual fees|carry|cash and equity,8dc5bc7b37e357925ab6dcb79257913fedefede649d3637a269c7331f3b73919
+CL/E08,execution,CL/*,daily-pause,S09,test,10000 reference|9900 latches|9960 recovery|restart|next UTC midnight|protection retained,9924c278ef9eef7629d3e5b457107582953c6ed31c28c7cded5f3d6c9ae2b304
+CL/E09,execution,CL/*,financing,S08,test,partial before Wednesday roll|partial after|remaining lots charged once|weekend gap|pre-gap reference and excess loss,43e559beebc9a46530e59f546ad1413b170b23dbffd39ca5d2d83781fa4e5fc9
+CL/E10,execution,CL/*,slot-capacity,S08,test,simultaneous signals|duplicate receipt|competing parent|pending and partial occupancy|release event cannot reenter,afa2636528f2805a82c61cdfd38a106754744e73c67d43fad4b4560ab2a31d40
+CL/E11,execution,CL/*,restart,S09,test,both sides of activation|fill|first partial|expiry|financing|pause|final exit|exact subsequent events,837519ec62a0c1f940376f0f1da2ceff47751d640f46f2797e6a76c6ccc35b54
+CL/E12,execution,CL/*,state-integrity,S09,test,corrupt state|wrong rule|wrong source|conflicting duplicate|clock reversal|retain fault and halt,0cdafeb2e2cc217f8ef0b6f79f905f1946c86be44757b2a54d87c408ce161908
+CL/E13,execution,CL/*,settlement,S09,test,session closure|missed liquidation|unresolved margin|missing closing side|liability survives partition,4a09055794a098181f21e55e3e52b9f6fcb6ddf6c97d5b38ccf22ff312aa1540
+CL/V01,study,CL/*,control-parity,S27,audit,native controls|direction and abstention|exits|timing|daily room|cost revision|marks,e7625229e6ce99e60f5c4432230567f4289d4fd4aace9554f3a104e76ff76e37
+CL/V02,study,CL/*,cash-ledger,S27,audit,independent quote and fill trace|fees and financing|all events and equity marks,8b345144ff7a83f10a35909d5e0603193ccc4c4e3c68970051fe77bad4b1ff4d
+CL/V03,study,CL/*,matrix,S29,test,native 60 cells|same dates and fingerprints|retain failed skipped flat and losing cells,99d89fd0a35f8047710cf6b7f23792e5ef4930b3fd6dbedc0267008c953aa2ed
+CL/V04,study,CL/*,opportunity-funnel,S27,audit,pre-risk parent keys|H4 A B or neither|C failed reclaims|activation to fill cancel or expiry,566da1ee1d3050220b0459629605bc81c06e3662f595a32b6451b3abe257dacb
+CL/V05,study,CL/*,access-boundary,S30,test,overlapping warmup|excluded period|future feature|changed holdout hash|late parameter change|refuse and log,6144934bd84d5aafe4adeeaaf5eba4a667c697e30d22e7aee2af840383201555
+CL/V06,study,CL/*,statistics,S28,test,cash zero return and drawdown|undefined trade metrics|identical pairs|single outlier|missing days|permuted order,9e8075418bd44464f01e9d73ec04d08d0175313621a18a7b980717875f101095
+CL/V07,study,CL/*,reproducibility,S30,audit,repeat pinned inputs|normalized ledger hashes|independent event trace beyond final cash,524dcbade162c1d4c268b3cdea11f161ab8272bbcd886f45c00341cbb1f78aa5
+JEA/G01,chart,JEA/*,pivot-finality,S06,test,center alone|one and two right neighbors|second neighbor altered|no confirmation before final publication,cc809123b387ad823261c98d322a21e93b3a1471dade07f33fae4af57f5283b4
+JEA/G02,chart,JEA/*,pivot-ties,S06,test,equal high|equal low|dual outside candle|consecutive same-type pivots|no reordering latest four,1894365e9a504a4342858e3ae3a182d5d3ff1aef051064ff8bb5be2b0f56874c
+JEA/G03,chart,JEA/*,pivot-finality,S11,test,K and P just before departure|tie|just after|newest eligible P frozen strictly before,bfa66ed1b6e7c03a0147da307163e0e5d83047a5656e855ae84f866f9ad4e4f3
+JEA/G04,chart,JEA/*,structural-break,S11,test,wick through K|equal close|one tick beyond|earlier break spends continuation,548206860a9f6d38e3e0ba36865ea8ea2d7cf2646c67820c16e4b712adbd535d
+JEA/G05,chart,JEA/*,base-geometry,S11,test,zero shared width|one tick shared|positive-range doji|outside departure rejected,24828120ebb15a2d3afa26da6c679f0f5b222720c9647f0b51cbfc28f4f04b80
+JEA/G06,chart,JEA/*,base-geometry,S11,test,body W minus one vs W|separation overlaps|touches|clears by one tick,655d75305ca19a7eaadbade29edaaaa87941e775f7238be9cff3641d99712ed5
+JEA/G07,chart,JEA/*,gap-selection,S11,test,open range partial approach remains fresh|base touch before publication spends,cdbabd4c4cbb90ff54e58126cafb0379ae1e6c61a3619a2e06b061f2334e1e74
+JEA/G08,chart,JEA/*,target-selection,S11,test,multiple fresh targets|edge tie|nearest fails room while farther passes|nearest consumed before selection,a0b8f47dcf14fb0bd705610ca4e549a696750c0dd0a6fc822175efefeca04dbc
+JEA/G09,chart,JEA/*,grid-boundaries,S06,test,10:10|10:15|10:30|H4 boundary|same millisecond distinct events|independent M10 M15 H4,070686e4374eba01591a7ce57891b66a69726b0a1e4c05e3542e5c88585b1bba
+JEA/G10,chart,JEA/*,civil-calendar,S06,test,New York spring and autumn|Sunday open|holiday|H4 crossing D1 boundary|D1 and W1 without duplicates or future data,e1190afecd782842fa407198ecbf00ac599218db892fa6be23f1b3253c00d790
+JEA/G11,chart,JEA/*,session-admission,S06,test,scheduled closure preserves valid obligations|partial child|missing quotes|late revision|no fabricated bars,33e1028f93d658f69905b3668a46027155ad405afb1ee33c80cd503a13e305aa
+JEA/G12,chart,JEA/*,causal-prefix,S27,test,replace suffix|change unfinished bar|one warmup week short blocks common start,332304b66a38b05f534e49fa3fda8c1f79a337c9fd49cab416dbad3858061ae4
+JEA/X01,execution,JEA/*,activation-clock,S08,test,exact readiness|old source late receipt|clock overlap unresolved|no stale fill,4a0de7e9f956f4224c8e80e6d7051e3a6f2bf64f998038a7f38d7b4e977ceebb
+JEA/X02,execution,JEA/*,spread-cap,S08,test,1.5 pips passes|1.6 rejected|wider quote after commitment still binds,de5c21a597b4dd22e6e54aad3e5d90f2f1618c1c8f3f0966ef7e7bf1ba58a1c8
+JEA/X03,execution,JEA/*,event-identity,S05,test,same-time sequence|inert exact duplicate|conflicting duplicate|reversal halts,f25e7ab7340a99ad2b96793f6e3709f7862eff84bc5013fee9433f66fc0b6b00
+JEA/X04,execution,JEA/*,slot-capacity,S08,test,simultaneous attempts|overlapping origins|deterministic priority|no retry or reentry on release,876a4c64fb018185b38db166aabe21b84485ef8be886445115efbc7347228e4f
+JEA/X05,execution,JEA-A,through-stop,S11,test,900/915 gap|fill 1080 then stop 898|base 0.22 net -41.58 exceeds planned loss 24.20,2d7f223163e2bab310bced73ee5b9132f341ec2c6f38c02917fa2696c4a8f7d1
+JEA/X06,execution,JEA/*,ordered-exits,S08,test,short ask-only stop|long overshoot capped|no phantom peak,4f8bfc7315936a839ae617a7fbe5872892fde8e93dd030bc6c434e0a57b668ad
+JEA/X07,execution,JEA/*,ordered-exits,S08,test,same candle opposite stop and target order|reject bar-only inference,970f5f81b0a4e73449bb9a5efca102928d4e046488b0493e9951fcfa78ddc050
+JEA/X08,execution,JEA/*,cash-ledger,S27,test,25 budget examples A B C D|base lots 0.22 0.31 0.16 0.10|adverse 0.21 0.29 0.15 0.09|recompute market distances,d067842786083069a54331cd501dde4b06b3617f54bc33dc4193a987943613b7
+JEA/X09,execution,JEA/*,sizing,S07,test,tiny budget|below step|one step|lot cap|margin|diminished or nonpositive room|invalid quote,215afb62a3fb0655f08488fde6e3e87deab69e133e794127ec0974c0406c53ad
+JEA/X10,execution,JEA/*,cash-ledger,S07,test,entry half fee|full exit|rollover|liquidation mark|separate reserves|spread fees slip and carry counted once,c92aa35fb25f42202652068ceaf54c91eb12baea7a34681b897f209aa425e90f
+JEA/X11,execution,JEA-D,financing,S13,test,Wednesday triple base 0.10 long debit 0.90 once|target net +80.20|normal stop -25.10,6fb312afd9a924d911339c30f67224509bb6df73aea51bccb8bac939a7546378
+JEA/X12,execution,JEA/*,daily-pause,S09,test,10000 reference|9900 latches and cancels|9970 recovery|restart|next UTC date|no new trade and protection retained,d3151be0a0c785b6ae28860112dbe5cf2b4f98b4323f9612c525b3abe084f2b4
+JEA/X13,execution,JEA/*,financing,S07,test,weekend reopening gap|missed daily observation|due debits once|pre-gap reference,fd12087c1c7361c1ef55100cfa938f4b94e66934a745e28d142a991178f8b4af
+JEA/X14,execution,JEA/*,restart,S09,test,formation|review|first visit|activation|trigger|pause|financing|final settlement|same events and ledger without rearming,4e6076932447c3cafd8278796df2f1f20308ba895bc6f63fa4c072726ee5b753
+JEA/X15,execution,JEA/*,state-integrity,S09,test,broken checkpoint|changed data|clock|cost version|uncertain position|refuse and preserve evidence,888f83b78bdec9f4186cc4c95e96db989875192b7e6e97ddde279e10960fa56b
+JEA/X16,execution,JEA/*,settlement,S08,test,protection beats forced close|no eligible final quote unresolved|no next partition close,5b9bf8966abf17f5fc3055514f9813036c342714674995d0284a7b7bf4c373f3
+JEA/V01,study,JEA/*,control-parity,S27,audit,native signals on identical prefixes|availability|risk room|marks|profiles,86db706b40cdd24cf4ef66a95d4969c148ddbfbc99b444131a0745d640351f96
+JEA/V02,study,JEA/*,cash-ledger,S27,audit,independent fills fees marks and financing|rebuild cash net peak drawdown and final values,522d8908a9d0339fadbe0e3bb739e41814bb11aacb0a3fb7cff6d0cdd179300a
+JEA/V03,study,JEA-A|JEA-B,opportunity-funnel,S27,test,four parents|A net 40 vs B 20|filled average reverses per-parent rank,9745b5ba066b7f90facb046618f50b68252b7fd3d509ac28c94d92adab6ee0ef
+JEA/V04,study,JEA/*,outcome-classification,S28,test,multiple fills one thesis|profitable scratch sign|zero fill|invalid input|missing adapter,ac09d1dfbe378673866eed524306e0ac058f7d3da1193b39756d691b9c00110a
+JEA/V05,study,JEA/*,access-boundary,S30,audit,warmup overlap|missing M10|different funding clocks|post-seal source change|retain failed trials,06a90430294558407d34335ae22d19bf52a4d87b37f56058e7d99ef9381262e3
+JEA/V06,study,JEA/*,matrix,S29,test,native 64 cells|cash per profile|missing comparator|optional extensions|48 control and six internal contrasts per panel,7d0def8d1e8b02fda6165e97cd9fcbb42046c800aebdf2b34b3c2b11ad530a06
+JEA/V07,study,JEA/*,statistics,S28,test,joint indices on identical sparse shifted and reversed paths|pair dates|zero variance untestable|nine slots,b582b1a1c6c3b55915a783fac22e6ba8cdec3d424f056e97565e3e9e570fa55e
+JEA/V08,study,JEA/*,reproducibility,S30,audit,sealed repeat|candidate order|future feature change preserves prefix|single receipt change detected,83b79a97faf84b96edc18129e7e6b0bdc6ab27da375283b85d4c1fc49566ad3d
+IE/G01,chart,IE/*,pivot-finality,S06,test,second H4 neighbor ended but unpublished before O|late publication cannot rescue origin,9e2c75285686fd6076de3b977683b22080c970b1d9bff65c0164e994d37a1ed4
+IE/G02,chart,IE/*,pivot-ties,S06,test,equal lows|dual H4 outside candle|earlier valid pivot still subject to visits,d36a95a6a5b91af6b3c5724a5e588326ae6db4e1f011fce67ccc64ca750b1d36
+IE/G03,chart,IE/*,pivot-lookback,S16,test,40 eligible H4 with neighbors included|41 excluded,bc2d3acc4086da45ce9f190cadfdf5c0e3800c7e65e7c82bdc36fc21df55f1fe
+IE/G04,chart,IE/*,prior-touch,S16,test,partial session equality spends extreme before O|partial cannot form pivot,d76d9465cd975cf4cf9aa73988fe3a1d10d0f54d88853075a85e6c7c576bbb70
+IE/G05,chart,IE/*,target-selection,S16,test,two surviving highs|nearer below 3R rejects|no substitution,89631813985bc6991d5b723e8c8a67a0346255ddd29cbc576da22b7d2dd99399
+IE/G06,chart,IE/*,raid-boundary,S16,test,long fails on open at E|low equal E|close equal E,577c4c5068ba1f8cdfdf6982428715ab72c5a2d2bcb05bbdc1073576586b4d86
+IE/G07,chart,IE/*,raid-boundary,S16,test,break below E and reach T before recovery|reject both directions despite close,5aa33bd3a273e8671ff9ed4d2938bd2f32803d41a8e2b011b882744a7dc5887a
+IE/G08,chart,IE/*,prior-touch,S16,test,Y revisited after O ends before publication|retire every unfilled branch,af60ce6b15448e7e46b7423ae7ff7b5d44fa6c2a8ea9965605f73d16aae944d6
+IE/G09,chart,IE/*,parent-publication,S16,test,08:00:01 publication excludes partial child high|08:15 earliest start|14:00 unchanged expiry,0bcb01942a5b0cb585bb14a156555b3cd8446c9b68d50392e2418649e6392ac9
+IE/G10,chart,IE/*,session-admission,S16,test,scheduled break within six hours|exclude parent prospectively|distinguish corrupt data,d9b6e101ad9a6d6249a21c533c616b316775b589920dbc4864b8e4a85bbb8017
+IE/G11,chart,IE/*,expiry,S16,test,U at 14:00 expires for 08:00 parent|existing position stays protected,4cf4422fc1dd41635ff86b2e391c60288c84de38f4f8f8a236939b6b60b1e42c
+IE/G12,chart,IE/*,grid-boundaries,S06,test,quarter-hour boundary quote belongs to new bucket|no prior pivot use,bfbc58c78f930f7198bf179d54539d1527a741fbabbe21ac366c8dc93e5d1075
+IE/X01,execution,IE/*,activation-clock,S08,test,exact two seconds after U rejected|first strictly later on both clocks,34a67bf731754b7bf818a7716408f391d8bd88fc4e85540f4a45cadd85fbe48c
+IE/X02,execution,IE/*,activation-clock,S08,test,old source late receipt|bounds straddle readiness|unknown neither fill nor clean miss,5f55743539748eb9c1265b5a26c11f5e6397f7e0a7f88688a8bfcd7a0e49f4e9
+IE/X03,execution,IE/*,spread-cap,S08,test,15 points allowed|16 consumes|no retry on compression,53be9b63db769a25ae3c97872620561c007910e3d0fb007a38252cd649e3edf6
+IE/X04,execution,IE/*,reward-room,S16,test,positive d|g equals 3d passes|one point short rejects before risk,13a7c6ec7ac46ee665374823e4dd5371a2c51bcf2893c9c8480b8ab7b84bfebc
+IE/X05,execution,IE-A|IE-B|IE-S,cash-ledger,S16,test,1096/1106 buy 1108 H999 G1600|1504/1514 sell 1502 H1611 G1010,5995a50b7b9595df931301af46743bfd8540d23900f70719e2fbc6911c3c5485
+IE/X06,execution,IE-A|IE-C,sizing,S16,test,base and adverse after slip|A 0.21 and 0.19|C 0.43 and 0.37,b59c585397a0f3de9120c7b4a4c6fe62f14431648b42b3af79f28f5067a9e974
+IE/X07,execution,IE-A,ordered-exits,S16,test,base long bid 999 stop 997 net -24.78|bid 900 gap 898 net -45.57 before carry,558eb968c68952efb7227aefa9f1813b185ac48f3c670ce5d23dbde12634c991
+IE/X08,execution,IE-C,ordered-exits,S16,test,long 1048 bid 900 gap net -67.51|1650 capped 1600 net +234.35|no phantom peak,76c638ab49319c772cb529581fc06012fbeeb6a4d2cc7e0c3040da91ffb02e68
+IE/X09,execution,IE/*,ordered-exits,S16,test,ask-only stop 1599/1611|base cover 1613 despite bid below Y|no entry spread veto,4acb178004a7a9c863999547ff3b93cce2cbf99eca66a721af6cccbd44c1c06c
+IE/X10,execution,IE-A,financing,S16,test,Wednesday UTC debit 1.89 once|long ordinary stop net -26.67 with fees,39c2c0ab495f3be942056d751f21e754b25385d135a0d9e5d18465c098875ff0
+IE/X11,execution,IE/*,financing,S09,test,Friday to Monday restart|one Friday unit Saturday midnight|zero weekend|charges once before open,f0b674c12ecb53ae384f96441bebf4b3ea56495557636c0057375fdc479b4ab6
+IE/X12,execution,IE/*,daily-pause,S07,test,reference 10000 cost 118|9906 permits 0.05|9901 below minimum|9900 latches,eee2c2ca17bebe59afcac1ad8a67a134be83b9e6e80b787123142c35aaf34096
+IE/X13,execution,IE/*,daily-pause,S09,test,open loss latches|protection through recovery|restart|next reference before debit,398f941c1d1021a6901dd198ba5f70a262b8f8eea14659434ddd48f8b2189273
+IE/X14,execution,IE/*,sizing,S07,test,margin binds below risk size|largest affordable step|below minimum rejects,0eb5e65d01b47519fd245d28c25b92d1ecc2582fc5232035f5bc9bf35fdd73e6
+IE/X15,execution,IE/*,slot-capacity,S08,test,simultaneous parents|rejection and exit ties|one reservation|no runner-up duplicate hedge or reuse,d3deab026c7ac34deddc631a06f100598c4f25f4066cc9120fc2c8bad2d66e6c
+IE/X16,execution,IE/*,restart,S09,test,redelivery around fill|charge|pause|stop|same cash prices cursor checks quantity and parent state,0912daf0a7e78e0c4e3e4426660ef4fa33df82dc545a5d137e75d7e677970ac4
+IE/X17,execution,IE/*,state-integrity,S09,test,conflicting price|crossed quote|corrupt latch|unreconciled fill|block exposure without reset,aff48ad4b3dbe02b9d04c3370012a66919bc24440e879a823558a3cfff3fb442
+IE/X18,execution,IE/*,settlement,S08,test,stop beats forced close|missing quote through cutoff invalidates with liability,eebed36a03675565d46d9aee2b525778b4229fee1b04fd8d9c3ebaf036a97361
+IE/V01,study,IE/*,causal-prefix,S27,test,replace suffix at successive cutoffs|identical prior states and decisions,912bd4a2c02c1025098963559c98581e88870d8cdde0f269a11802c3fe93ecdb
+IE/V02,study,IE/*,ordered-exits,S16,test,identical bid OHLC opposite T and U order|quote outcomes diverge,bbf2ea6ba4fdc14edf059878f7fde69bc3875e0b71885d8f52137e1e1d3c0720
+IE/V03,study,IE-A|IE-B|IE-S,signal-subset,S16,test,B trigger without A fails|A without S fails|B fills while A busy permitted with separate accounts,c5bbdc1b0f708dc310dd9f9e70555f6ea2946e2f6241ebf35b21e02924da79ec
+IE/V04,study,IE-A|IE-B|IE-C,opportunity-funnel,S27,test,five invented rows|A +10 B +5 C +4|joint fills favor C over A by two,ab30ba0c90ae38f2ad45dee4439558637fa9471672311d370d1d70c90939b2e3
+IE/V05,study,IE/*,opportunity-funnel,S27,audit,repeat block across accounts|interview replay|retain common identity without multiplying trials,c1fcfd2f928d437fdae853568e6f2ae8dfd8046fdec6b90b3ac8bd63bcad1dd5
+IE/V06,study,IE/*,access-boundary,S30,audit,excluded warmup|position carried to validation|reject and require reset with eligible history,b6dbb8f6e4423e5509fa687567f2e01a09dbe6fd042a9a762ebf00c4ea73c600
+IE/V07,study,IE/*,outcome-classification,S28,test,idle eligible day zero|missing evidence invalid|no loss undefined|no favorable substitution,94173171c124a519f856c8ef63c899ce8b12cf85708ffec90aaa5b5bfc0cc269
+IE/V08,study,IE/*,statistics,S28,test,nine adverse slots|missing remains untestable|stronger development never substitutes,3107368670d1b253c3572c87b3ab6db8743aeaf5e7e2aa2c21cbab37b9b754d7
+TM/G01,chart,TM/*,pivot-ties,S06,test,smaller neighbor plus tied neighbor rejects high|mirror low,c2f3efadba1592834d9bf9ccb13c12993b3f50badc2e5f6f972d958f302aab29
+TM/G02,chart,TM/*,pivot-ties,S06,test,outside highest and lowest of three|exclude both labels,b5a73173935db9821aea1f9bf942eb036406f44df2b856aeaef1d6e6cf960a0a
+TM/G03,chart,TM/*,pivot-lookback,S06,test,center 40 back eligible with neighbors and publication|41 excluded,7bd9c2bc13d179ddc0648e0d74040b354244ccc204158e7cab9dc84d929ae1d4
+TM/G04,chart,TM-B|TM-C|TM-D|TM-B50,pivot-finality,S15,test,right neighbor ends at J open|publication after J too late|no revision,92be2dec92beaa72893acf4b1b0bb153488d505b21b28d189cce07a5ec341ed2
+TM/G05,chart,TM-B|TM-C|TM-D|TM-B50,prior-touch,S15,test,wick above H without earlier close|structural reference possible|untouched target spent,d9038b498d105bbe0a990c934f1952cdddb06c4e6311df573ecc48714e1a7c14
+TM/G06,chart,TM-B|TM-C|TM-D|TM-B50,structural-break,S15,test,J opens past H|close equal H|block never cleared|all reject,58d4181f2db65f384dcd48b53fb5838c401a9e5f488432d9877c9d9cca46750a
+TM/G07,chart,TM-B|TM-C|TM-D|TM-B50,base-geometry,S15,test,two prior down candles|last qualifier from R|no fallback after location failure,615ec7bebf626f812ad38a02ba130b5b2842f315fa2caca68838685a20a211e3
+TM/G08,chart,TM-B|TM-C|TM-D|TM-B50,target-selection,S15,test,T centered J+5 in time|J+6 too late,251c5584fdce8ed6f3b5ce0bcbdf64afacf246bfd26a3c1c1b9f27269efeac29
+TM/G09,chart,TM-B|TM-C|TM-D|TM-B50,prior-touch,S15,test,return to b while T neighbor forms|buy area already spent,87d5208ab09826fc6c8ce9f30c0071c1d8b8b9d69992387efbf108c68d387d5c
+TM/G10,chart,TM-B|TM-C|TM-D|TM-B50,target-selection,S15,test,midpoint touch rejects|T touched before return rejects,c920e937c86732b64c603a9a1f2324800555e79056ea21c606e0d560222984c9
+TM/G11,chart,TM-B|TM-C|TM-D|TM-B50,expiry,S15,test,exact 48 hours since T|scheduled break|distinct expiry reasons without extension,ab830dba4226729544c2638e3934c9bb3110edbc7303d41a46d3eadc0d007486
+TM/G12,chart,TM-C|TM-D,body-history,S15,test,preceding reference publishes one second into candidate|count fixed ten only on completed evidence,57bfbd3293bd2dc02c499332ef38c1913cd9f210a4e99aa58c272dcbbe345334
+TM/X01,execution,TM/*,activation-clock,S08,test,exact two seconds cannot activate or execute|first strictly later eligible,aaf39d7294ad4c26a06a98b58599e79b4a61c7b44383369874c5144a9db6de3b
+TM/X02,execution,TM/*,activation-clock,S08,test,old source late receipt|straddling clock bounds unresolved,801dff6b3da380c5c27ae64c9cff00157504a2123be469f02900d14c3eed049e
+TM/X03,execution,TM-B|TM-B50|TM-C|TM-D,limit-side,S08,test,bid reaches buy during delay|record miss without retroactive fill,3f8fb324da2d42ec4dc3ffe21f438ec477fccbcd926254a32f74066a14469d85
+TM/X04,execution,TM-B|TM-B50,limit-side,S22,test,active 1460 buy|1460/1470 chart touch misses|1450/1460 ask fills,5fd1ec992780b987ab12643a2e031505c8a2bb1f6c0432e605aa70d298eec2d3
+TM/X05,execution,TM-B|TM-B50|TM-C|TM-D,prior-touch,S08,test,target before working fill cancels|record missed move without profit,ad1229e2ba38ff25fd5443988acba07da1e762f6e11cebea2c1deb671482e024
+TM/X06,execution,TM/*,spread-cap,S08,test,15 points allowed|16 consumes|no retry after narrowing,f63252f96a4df211d176401d8c0d8c831af4f09bd2dfe3abf539caaa737bf880
+TM/X07,execution,TM-B|TM-B50|TM-C|TM-D,through-stop,S08,test,post-activation spread widening|honor crossing and protect,bf1c55c90491d13fcb18cba21903e2746f87dad4a0e78e7d72028cff95122317
+TM/X08,execution,TM/*,reward-room,S08,test,positive d|g equals 2d passes|one point less fails|no farther target,7e048721aac4e6de3b19d61e8cb0292a7d29de3173d18f7d6f31eb2345df7a46
+TM/X09,execution,TM/*,cash-ledger,S27,test,all 20 cash rows|A B C D E|purchase and sale|base and adverse|market slip before sizing,becc33ff595ba4841d7ace44f4434b8c0fe15bb01423920ec61e51b02acf2237
+TM/X10,execution,TM-C,ordered-exits,S24,test,sale bid 1378 ask 1391|base cover 1393|no spread veto,a26645bf9d6196222f888d45562b8addda71dfbcc3de547dee980ccf4f155690
+TM/X11,execution,TM-B|TM-D,through-stop,S22,test,separate B and D buys gap 1200/1210|fill then stop 1198|B loss 34.97|D loss 38.93,a52d65270d6ad4e75d8fb83208802bb388675d5eed1a80b1c38839e26ba105a1
+TM/X12,execution,TM-A,ordered-exits,S18,test,long gap beyond 1900|target capped at 1900|no phantom peak,347e647a53ed0750f14a2a6428028a1836e2e711030a0ff8de6f6ceaf612089d
+TM/X13,execution,TM-B,financing,S22,test,Wednesday base buy debit 1.17 once|normal stop net -24.57,694871e0340112b98f5fbe9b6a9568f090b3013985b481ce2aee748f8a1cecbe
+TM/X14,execution,TM/*,daily-pause,S07,test,reference 10000 cost 180|9906 cap 0.03|9901 reject|9900 latch,eaea30636cf1d4925d3131007ef8b7f21c007675727707f996405704db86144b
+TM/X15,execution,TM/*,daily-pause,S09,test,floating loss latches|protection through recovery|restart across midnight|each financing and reset once,5ba9619c11641fba411544b5aad33331543eb5e66066037b00d93de10a049b51
+TM/X16,execution,TM/*,sizing,S07,test,margin binds|reduce legal size|reject undersize without rounding up,ac640bca4bde7095a918c35b9fdf5de6e14797fd717e6074a896c1f1c09559a1
+TM/X17,execution,TM/*,slot-capacity,S08,test,simultaneous origins while free|same-quote release blocks|no runner-up promotion,5b2e63c408d870420b328b868715fc1f27bfe8a2efd5bf820e781776385254b5
+TM/X18,execution,TM/*,restart,S09,test,crash at reservation|activation|fill|charge|cutoff|exit|exact ledger|conflicting identity blocks exposure,36c00f49cfb3e6378a1a47e04e436cca872de0c463ce0187105c1bf7fdc9b77a
+TM/V01,study,TM/*,causal-prefix,S27,test,replace suffix at successive cutoffs|identical prior references decisions charges and fills,67b9543f787008deeee7448eb0ed04121f29efe91c2092fef6d019615ad659b5
+TM/V02,study,TM/*,ordered-exits,S08,test,same extremes target before stop|reverse order|OHLC only unresolved,505f80ee21da3009f0f447d3dfe0c2ed5cb06af43213ca2e5291336e254822dd
+TM/V03,study,TM/*,civil-calendar,S06,test,mismatched London and New York daylight weekends|independent local schedules and UTC conversions,a1b7a810fe8c56f557eca76cd67c22b642199be198357563fca7e38fac6bf3a6
+TM/V04,study,TM/*,access-boundary,S30,audit,protected preload|funded position into validation|reject and require eligible history with independent start,d8cfb5843aea995adf66425a776580d4087b163687a6cfee9f9022f4d4473195
+TM/V05,study,TM-B|TM-B50,signal-subset,S22,test,raw B without B50 fails|B fills while B50 busy allowed on independent histories,e4963d290bf80fee3ff3726533c2d3c8c262c656daa0e44273daec9f2834a46a
+TM/V06,study,TM-E|TM-E0,opportunity-funnel,S27,test,five keys|E +3 vs E0 +5|difference -2 despite higher E win fraction,16cc51074c189bc5dff09fd8fbf8a6313d47e02320ec9a157436aafa30335285
+TM/V07,study,TM/*,opportunity-funnel,S27,audit,same move A B D E|event and position links|no multiplication of cash or observations,5c3df9c2581234c9b276df242410ca597dca286f999055f7b899e94a9a042623
+TM/V08,study,TM/*,outcome-classification,S28,test,no trades|unobserved prices|open liabilities|no loss denominator|no substitution,f42f2dbe228db2d6ad5e6e6e128686d7ed8af4721177cf412264a83918f51c86
+TM/V09,study,TM/*,statistics,S28,test,twelve slots|unavailable pair stays untestable|no development substitution,e82965cad9574b98ef04ac64673d6d3b2ad3207e214314924b16a068767a7b54
+TM/V10,study,TM/*,settlement,S08,test,protection beats final close|no eligible quote invalid|no next-period borrowing,a2bcd92150480203d986f2837cf447bb1191704ecd648af4db5776ca99ccb4a0
+ICT/Q01,chart,ICT/*,plan-boundary,S12,test,prior close lower third equality|upper third equality|flat range|no plan,b13ba55227659e7f34719a5234904c906dba52b5b077600e26c483e0246e55e0
+ICT/Q02,chart,ICT/*,prior-touch,S12,test,long reference high touched at 16:01|retreat before midnight leaves target spent,702057e144227be625e1b7d668d08bc7af9887205c108c61a1b2a31b49ab511b
+ICT/Q03,chart,ICT/*,session-admission,S12,test,Monday candidate|previous scheduled holiday|no new plan|retain controls and calendar reasons,213536e5a884710849aa8547f6e247cbbd5b69c23568cf2aa8d0da19b464ea41
+ICT/Q04,chart,ICT/*,civil-calendar,S06,test,New York 10:00 on 5 and 12 March 2026|UTC 15:00 then 14:00|Johannesburg 17:00 then 16:00,6be4afb841f614efa5bcd215618b2e1812458b3d70ce4a54247f2ff4391a3b1d
+ICT/Q05,chart,ICT-A|ICT-B|ICT-F|ICT-G|ICT-H|ICT-A0|ICT-B50-ICT|ICT-G-return,pivot-finality,S15,test,right neighbor ends 08:30|exclude from 08:30 snapshot,e8e9e30687d98212bbb8be07f303cd4224524d0d4fb2ceaa281a0cc809743d34
+ICT/Q06,chart,ICT/*,pivot-ties,S06,test,equal highs|dual outside candle|exclude ambiguous center,cb220a42dbf1f1296d8067b7d39043f8813f0609078d97b6f9e7aaafc1306a32
+ICT/Q07,chart,ICT/*,pivot-selection,S15,test,latest J lacks K|no fallback to older pair|morning routes end|C D E independent,0398e1cb498f30efbf922e9db3d09cc3993c3752f02804af7a0ef860602c14cf
+ICT/Q08,chart,ICT-A|ICT-B|ICT-F|ICT-G|ICT-H|ICT-A0|ICT-B50-ICT|ICT-G-return,prior-touch,S15,test,pre-open bid through J invalidates|unpublished bucket pivot unavailable,8622712b9629a5acd184fbcee279a43405a6003e87d359f99a18aa52366dec40
+ICT/Q09,chart,ICT/*,body-history,S15,test,final comparison body published after M begins|use fixed ten known at evaluation|no sample shift,ce5fac6386ca6af5067a45d83f55c40482cfb2f6825e9edbaeb2323d8e92d8ad
+ICT/Q10,chart,ICT/*,body-history,S15,test,median 40 body 80 quartile equality passes|body 79 fails|zero median fails,2e4535191c7e23876f0944f7f33035fa3969d6c21fc5945cc40d1ab398dbc1e3
+ICT/Q11,chart,ICT/*,gap-selection,S12,test,equal wicks no gap|one point directional separation qualifies,1bd45f0e0d010637983c0efb449d1030c439119738dfb95d0034770b90628b36
+ICT/Q12,chart,ICT/*,event-identity,S27,test,identical OHLC reordered updates change decisions|material uncertainty blocks qualification,e73b2e060fec6f44440d3dc61f0f765671225d8f6102028ffd95cd83fd1e60b6
+ICT/X01,execution,ICT/*,activation-clock,S08,test,evidence 08:50:01.000|quote 08:50:03.000 too early,1ad9c6072dbd98990082775d7a94c252860d6cb47646570479fcb34eb7c9d6ed
+ICT/X02,execution,ICT/*,activation-clock,S08,test,receipt clears delay but source does not|no activation,7580d045fd847f8268855b7e6edb71263455e64d3d7b52f70cc6ed365500ca68
+ICT/X03,execution,ICT-A|ICT-B|ICT-C|ICT-F|ICT-H|ICT-A0|ICT-B50-ICT|ICT-C+1h,limit-side,S08,test,bid only on active buy|pending until qualifying ask cancellation or expiry,f45a2edb5f2c881affae66c1f071e12c9c66ad8079dcbe3d85a9c420671e86c8
+ICT/X04,execution,ICT/*,spread-cap,S08,test,15 points allowed|16 consumes,45e602cee17166ede6fb7c8b361ca6c4646d2d4fb3ded016aca9cf26caef8490
+ICT/X05,execution,ICT-A|ICT-B|ICT-C|ICT-F|ICT-H|ICT-A0|ICT-B50-ICT|ICT-C+1h,through-stop,S08,test,post-activation widening|honor fill without retrospective rejection,63247dde2ba0c9c3c010ea83d6788fbb43f909c1910adde1e3ede62db2ec7fb3
+ICT/X06,execution,ICT-A|ICT-B|ICT-C|ICT-F|ICT-H|ICT-A0|ICT-B50-ICT|ICT-C+1h,through-stop,S08,test,jump past limit and stop|fill at limit then slipped stop on same quote,5ad5a0b502a49ca80a0cfaa639dcfb1b99e58f571406056e397178ffbf7d9f30
+ICT/X07,execution,ICT/*,ordered-exits,S08,test,overshoot capped at objective|no phantom equity peak,3f9daedf6881074d45ee13c65ef0e56f70a6f0c9f33233e723eeecf258637523
+ICT/X08,execution,ICT-A,ordered-exits,S20,test,sale bid 1815 ask widens to 1835|base cover 1837|0.13 loss 23.92,93dd81426834552b16a7a0aafabf0b694ac0731c0bd0495fcbcc9337bba6f775
+ICT/X09,execution,ICT-A|ICT-G,ordered-exits,S20,test,bid 1100 on buys|A base loss 34.86|G loss 44.40|no budget cap,8aa1e5da004896086a4e2bd4954f038dd19fdefb3158e7667d2619e2005c611d
+ICT/X10,execution,ICT/*,cash-ledger,S27,test,32 ordinary stop and objective rows|A through H|base and adverse|mirrored sizes,a541409a6148ad78332603ad63c08231d7b5c92674818d101124ba1c6371db6f
+ICT/X11,execution,ICT-A,sizing,S20,test,equity 9901 reference 10000|one dollar room below minimum size,dcf812dc99a21c5f70ec4d1ca3dd17470138d5a7e159fc60488d2a66b9b6add7
+ICT/X12,execution,ICT/*,daily-pause,S07,test,equity 9900 latches|recovery cannot unlock|no new order|protection retained,8698914bdc7698082b7131233facfdd6158f29152ef89bedab568645a3ca83dd
+ICT/X13,execution,ICT/*,sizing,S07,test,below minimum|margin exceeded|between steps|floor or cap without rounding up,3d3dada907753aa04fea2f14cca8b074c2684f66fa72f8259c3cfd5931c75cd1
+ICT/X14,execution,ICT/*,settlement,S08,test,stop tied with 16:00 close|protection first|one settlement,2884e49cd0419c3f79e2cd268fca54ea94e82e7ec9d9211072460f6cf6291f8b
+ICT/X15,execution,ICT/*,settlement,S08,test,missing 16:00 to 16:15 closing quote|retain unresolved exposure,d54f23bc475efed287d50737bbcd813fdff9ba333211330fbc9fdfc55faf9407
+ICT/X16,execution,ICT/*,event-identity,S05,test,inert proven duplicate|retain two distinct ordered ticks in one millisecond,d7d95c3507348b9d50effd684e6a9eee51ce7aa01ad3d6185b1c84d15265a55e
+ICT/X17,execution,ICT/*,restart,S09,test,restart in processing|pending expiry|unchanged decision and expiry|one reservation,901bae8eaf5125caa1307011957d2f2e72689c7b4f5dd6a0d7e92b87451e86bf
+ICT/X18,execution,ICT/*,restart,S09,test,restart after fill before exit|redelivery|one fill and exit|fees once|protection retained,15dfa895f30f2c1ca33bfc4d376ecd219c1a99028a48a7bd83c8eebba489f7ab
+ICT/X19,execution,ICT/*,financing,S09,test,comparator Wednesday triple|weekend zero|no duplicate reset|retain gap risk,0f9f53d70cbc562e2bf6dd819d8e41c2de9a800b819a9d09b44e39fddceb3be7
+ICT/X20,execution,ICT/*,state-integrity,S09,test,broken clock mapping|missing state|unresolved margin intervention|preserve liabilities and block,e9a431fd7d3bc7d2b0752e0e455271991203179b7f18f2a09ba4e8fcf1c23dc7
+ICT/V01,study,ICT/*,causal-prefix,S27,test,replace future bars|alter terminal high|unchanged chart decisions intent times and fills,aec2dd509ad5fe7d875edc814988877541e185efd64ee163bb79c5707704d84d
+ICT/V02,study,ICT-A|ICT-A0|ICT-H,signal-subset,S20,test,A subset of A0|H subset of A|raw inclusions before funding|identical shared orders,d30f0176512814fe147ab4b8b328def398706817df4071255f769f472035ac76
+ICT/V03,study,ICT-A|ICT-H,signal-subset,S20,test,unequal timestamps|unequal target|report first discrepancy and withhold inference,9e590d3f920904ac29de31b2621718edd99f584e61dc59509ee8ce627a7e0185
+ICT/V04,study,ICT/*,outcome-classification,S28,test,valid miss zero payoff|holiday scheduled absence|outage unresolved,91d7fe1aa7e079e181b5db554c59b1370203b5021d93c84247a2b947d3651403
+ICT/V05,study,ICT/*,control-parity,S27,audit,invented hourly prefix|reconcile native decisions and each adaptation,090edf41c6ca6811069b71206b09040d96f5bbb45c8195c2ad0ef44a6ebaf5c1
+ICT/V06,study,ICT/*,access-boundary,S30,audit,exposure via warmup|alternative archive|reject untouched designation,ee8300702efc0d534dba0ead5cb0791947ca88f92e188befc7b1901e0b2b746b
+ICT/V07,study,ICT/*,outcome-classification,S28,test,no fills|all scratches|no losses|undefined rates and ratios preserved,39ce63d916dc248d32d780a0c7917bd304e27c5c0400c97d75226d803f825c1c
+ICT/V08,study,ICT/*,cash-ledger,S29,audit,daily outcomes plus charges and settlement|match cash change|no duplicate carried positions,3df0974e7e9ac23f27073f91dda72b3eecd5451131c203db7e3ce8880097431c
+ICT/V09,study,ICT/*,statistics,S28,test,shared observations and accounts per campaign|common date resampling|no independent vote,9780a4de6b9e821c53cf6329698575ddba22c45c63470b4be9f0f174151c0798
+ICT/V10,study,ICT/*,statistics,S28,test,favorable remainder with missing primary test|retain 21 slots|disclose untestable question,6c36d2c4619949fc91e296deacf4396f034c86b02afb4ff8c0e4a9268595bc91
+ICT/V11,study,ICT/*,access-boundary,S30,audit,post-validation window search|peer sign search|consume evidence|no substitution,6da4a54cb35c59944a042aa2e781c4ef8c2c93e8c4fe0801544c634c90f462e3
+ICT/V12,study,ICT/*,release-boundary,S30,audit,numerical pass grants no trading|separate evidence concentration and uncertainty review,738b50c4f536952c9aa08c6c11db08edf63d09d5e7c712b1e9feb836b6895faf
