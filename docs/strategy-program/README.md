@@ -1,6 +1,6 @@
 # Forex Demo Lab · the 23-strategy program
 
-**21 December 2026 · Phase 2 closed · 11 of 36 sprints complete · G0, G1 and G2 passed for offline work**
+**21 December 2026 · Phase 3 · 12 of 36 sprints complete · G0, G1 and G2 passed for offline work**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
@@ -21,6 +21,8 @@
 [Sprint 10 implemented CASH and C00](s10/README.md). The [reference contract](s10/CONTRACT.md) and [reconciliation](s10/RECONCILIATION.md) document the frozen tick behaviour, four invented cells, common adaptations and binary arithmetic exceptions.
 
 [Sprint 11 closed Phase 2](s11/README.md). The [G2 review](s11/G2.md) accepted JEA-A, CASH and C00 under both costs on the same invented inputs. The [hand trace](s11/CONTRACT.md) reconciles a bid-only miss, a gap loss, 18 daily closes and recovery. The [verification map](s11/coverage.csv) covers 13 source cases and 41 variants.
+
+[Sprint 12 implemented ICT-C Silver Bullet and delayed C+1h](s12/README.md). The [timing and price trace](s12/CONTRACT.md) follows an early miss, a 149-point rejection and an exact 2R activation through the two New York schedules. The [verification map](s12/coverage.csv) covers 12 cases and 28 variants.
 
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
@@ -79,4 +81,4 @@ The [first demonstration](s11/README.md) covers JEA-A, CASH and C00 on an invent
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 3, S12](ROADMAP.md#phase-3--complete-the-eight-families). Implement ICT-C and its delayed C+1h comparison on invented inputs. The sprint identifiers belong only to this program.
+Next is [Phase 3, S13](ROADMAP.md#phase-3--complete-the-eight-families). Pair JEA-B with JEA-A at the original H4 key and test JEA-D separately on invented inputs. The sprint identifiers belong only to this program.

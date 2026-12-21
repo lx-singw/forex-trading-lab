@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). The other 22 strategy implementations remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). The other 21 candidate implementations remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers the 13 assigned JEA cases. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers the 13 assigned JEA cases and [S12](s12/coverage.csv) covers 12 ICT cases. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -76,6 +76,8 @@ The [S11 acceptance record](s11/CONTRACT.md) traces the original key through bot
 - Prove that bids/asks 1080/1090, 1072/1082, 1070/1080 fill a buy at 1080 only on the third quote. A bounce to 1081/1091 immediately after the first quote cancels it. Reconcile stop 979 and objective 1600. Preserve that same parent for JEA-B even if A has already exited.
 
 ### [ICT-C · Silver Bullet](../ict/strategies/C.md) · ICT/C01–C08
+
+The [S12 acceptance record](s12/CONTRACT.md) covers all six New York hours, pre-activation misses, both reward screens, account capacity and recovery for ICT-C and its delayed comparator.
 
 - Evaluate the first aligned three-bar M5 gap wholly inside each New York hour starting at 03:00, 10:00 and 14:00. Rest at the near edge, protect beyond the triple and require both 150 chart points to T and 2R executable room. Expire unfilled orders at the hour. Carry a filled position under the normal time exit.
 - Reject a triple straddling 10:00, the first aligned gap with 149 points even if a better one follows, or a first executable touch at 11:00. A prior stop can leave the next window available. Spending T cannot. Pair each window with the shifted-hour control.

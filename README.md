@@ -1,6 +1,6 @@
 # Forex Demo Lab
 
-**21 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 2 closed at Sprint 11](docs/strategy-program/s11/README.md). JEA-A, CASH and C00 passed G2 on invented inputs. Next is Phase 3, S12.
+**21 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 3, Sprint 12 complete](docs/strategy-program/s12/README.md). ICT-C Silver Bullet and delayed C+1h verified on invented inputs. Next is S13.
 [All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
 
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.

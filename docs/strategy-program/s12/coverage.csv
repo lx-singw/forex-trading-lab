@@ -1,0 +1,29 @@
+variant,obligation,test
+ICT/C01/01,09:55-10:10 New York triple crosses boundary rejects,clock.ClockTests.test_c01_crossing_triple_and_first_inside_publication
+ICT/C01/02,10:00 triple first complete 10:15,clock.ClockTests.test_c01_crossing_triple_and_first_inside_publication
+ICT/C02/01,opposite gap ignored,clock.ClockTests.test_c02_opposite_ignored_without_morning_raid
+ICT/C02/02,first aligned gap eligible without raid,clock.ClockTests.test_c02_opposite_ignored_without_morning_raid
+ICT/C03/01,first aligned 149 points consumes,room.RoomTests.test_c03_first_aligned_gap_consumes_before_sizing
+ICT/C03/02,second 200 unavailable,room.RoomTests.test_c03_first_aligned_gap_consumes_before_sizing
+ICT/C03/03,150 passes chart test only,room.RoomTests.test_c03_first_aligned_gap_consumes_before_sizing
+ICT/C04/01,chart room above 15 pips but executable room below 2R rejects,room.RoomTests.test_c04_actual_distance_and_reward_after_spread
+ICT/C05/01,third bar ends 11:00 too late,clock.ClockTests.test_c05_signal_proof_and_activation_deadlines
+ICT/C05/02,activation at cutoff barred,clock.ClockTests.test_c05_signal_proof_and_activation_deadlines
+ICT/C06/01,first executable 11:00 expires first,clock.ClockTests.test_c06_only_both_clocks_before_expiry_can_fill
+ICT/C06/02,immediately earlier fill may remain open,clock.ClockTests.test_c06_only_both_clocks_before_expiry_can_fill
+ICT/C07/01,stop with capacity and T intact permits later window,target.TargetTests.test_c07_stop_allows_new_window_but_target_spends_day
+ICT/C07/02,target hit precludes retry,target.TargetTests.test_c07_stop_allows_new_window_but_target_spends_day
+ICT/C08/01,ICT-C+1h pending at 16:00 cancel,clock.ClockTests.test_c08_delayed_expiry_before_1600_and_protection_before_clock
+ICT/C08/02,open at 16:00 protection before liquidation,clock.ClockTests.test_c08_delayed_expiry_before_1600_and_protection_before_clock
+ICT/Q01/01,prior close lower third equality,plan.PlanTests.test_q01_strict_close_thirds
+ICT/Q01/02,upper third equality,plan.PlanTests.test_q01_strict_close_thirds
+ICT/Q01/03,flat range,plan.PlanTests.test_q01_strict_close_thirds
+ICT/Q01/04,no plan,plan.PlanTests.test_q01_strict_close_thirds
+ICT/Q02/01,long reference high touched at 16:01,plan.PlanTests.test_q02_post_reference_contact_is_permanent
+ICT/Q02/02,retreat before midnight leaves target spent,plan.PlanTests.test_q02_post_reference_contact_is_permanent
+ICT/Q03/01,Monday candidate,plan.PlanTests.test_q03_exclusions_preserve_control_days
+ICT/Q03/02,previous scheduled holiday,plan.PlanTests.test_q03_exclusions_preserve_control_days
+ICT/Q03/03,no new plan,plan.PlanTests.test_q03_exclusions_preserve_control_days
+ICT/Q03/04,retain controls and calendar reasons,plan.PlanTests.test_q03_exclusions_preserve_control_days
+ICT/Q11/01,equal wicks no gap,plan.PlanTests.test_q11_directional_one_point_gap
+ICT/Q11/02,one point directional separation qualifies,plan.PlanTests.test_q11_directional_one_point_gap

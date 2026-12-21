@@ -51,6 +51,8 @@ This is the first reviewable product. It exercises a genuine first-return rule b
 
 ## Phase 3 · Complete the eight families
 
+**21 December 2026 · [S12 complete](s12/README.md).** ICT-C and its delayed comparator ran on the same synthetic observations under both costs. The [account record](s12/CONTRACT.md) explains New York cutoffs, remaining reward and settlement. S13 is next.
+
 Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each member needs its own acceptance record, including both directions, invalidation, expiry, missed action and funded accounting. Passing one member cannot release a sibling.
 
 | Sprint | Lead | Needs | Deliverable and demonstration |
@@ -98,7 +100,7 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. Phase 3 starts with S12, ICT-C and delayed C+1h. [G2](s11/G2.md) also clears the prerequisites for S13, S14, S16, S18, S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
+- **Next work**. Continue Phase 3 with S13, JEA-B and JEA-D. [S12](s12/README.md) clears S15 and supplies one of S19's two prerequisites. [G2](s11/G2.md) also clears S14, S16, S18, S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. The [S11 capacity review](s11/G2.md#review-findings-and-capacity) measured about 521 in-memory account deliveries per second and 44 including a journal restart per cell. Reforecast at S27 using actual cycle time, rework and replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.

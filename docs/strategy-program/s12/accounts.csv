@@ -1,0 +1,5 @@
+policy,profile,first,morning_steps,morning_net,afternoon_steps,afternoon_net,gross,fees,ending,seal
+ICT-C,base,missed-entry,17,-23.80,25,22.75,1.89,2.94,9998.95,070d70657e352600f06018b3b45610cc9020c300cc8c7636298a6bc0ea3ec417
+ICT-C,adverse,missed-entry,17,-24.82,23,19.55,-1.27,4.00,9994.73,f507e6a1e1778fda127c53396ef870860a5aae31513e58e9ad4a465a409f2530
+ICT-C+1h,base,chart-room,29,-24.36,28,22.68,2.31,3.99,9998.32,4155da0c4f24d8e1090bd6ca18ac990fb8c51d0ea6df78a616841f8f2f45efb5
+ICT-C+1h,adverse,chart-room,27,-24.30,26,19.50,0.50,5.30,9995.20,946e9ec2839d20621d4ce7d6cc900c1f0ed3edee63f253551b5b82765ba41d30
