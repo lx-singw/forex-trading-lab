@@ -1,0 +1,42 @@
+variant,obligation,test
+CL/A01/01,buy L 1095 stop 999 exits 1287/1450,accounts.AccountTests.test_a01_block_and_mirror_equal_exits
+CL/A01/02,sell L 1315 stop 1411 exits 1123/960,accounts.AccountTests.test_a01_block_and_mirror_equal_exits
+CL/A02/01,gap without opposite candle,leg.LegTests.test_a02_gap_rejection_reasons
+CL/A02/02,block shifted into gap,leg.LegTests.test_a02_gap_rejection_reasons
+CL/A02/03,spent block,leg.LegTests.test_a02_gap_rejection_reasons
+CL/A02/04,spent gap,leg.LegTests.test_a02_gap_rejection_reasons
+CL/A02/05,reasoned rejects with no CL-B fallback,accounts.AccountTests.test_a02_neither_means_no_attempt_in_either_book
+CL/A03/01,latest opposite before middle beats earlier candles and doji,leg.LegTests.test_a03_latest_opposite_and_third_candle_touch
+CL/A03/02,third candle touch invalidates,leg.LegTests.test_a03_latest_opposite_and_third_candle_touch
+CL/A04/01,first visit can qualify without sweep,priority.PriorityTests.test_a04_first_without_sweep_later_return_cannot_repair
+CL/A04/02,second visit cannot repair failed first,priority.PriorityTests.test_a04_first_without_sweep_later_return_cannot_repair
+CL/B01/01,buy raw 1059.6 L 1069 stop 999 first 1209,accounts.AccountTests.test_b01_retracement_and_mirror_equal_exits
+CL/B01/02,sell raw 1340.4 L 1341 stop 1411 first 1201,accounts.AccountTests.test_b01_retracement_and_mirror_equal_exits
+CL/B02/01,third low 1085 leaves no gap,accounts.AccountTests.test_b02_one_tick_switch_on_same_origin
+CL/B02/02,1086 creates gap and bars CL-B,accounts.AccountTests.test_b02_one_tick_switch_on_same_origin
+CL/B03/01,higher V after c frozen out,leg.LegTests.test_b03_freeze_v_and_gap_at_c
+CL/B03/02,new gap after c ignored,leg.LegTests.test_b03_freeze_v_and_gap_at_c
+CL/B03/03,V only before U rejects,leg.LegTests.test_b03_v_after_last_u_and_first_rounded_touch
+CL/B03/04,rounded entry spent inside c after V,leg.LegTests.test_b03_v_after_last_u_and_first_rounded_touch
+CL/B04/01,one-bar leg flagged,leg.LegTests.test_b04_short_legs_zero_and_band
+CL/B04/02,two-bar leg flagged,leg.LegTests.test_b04_short_legs_zero_and_band
+CL/B04/03,zero distance rejects,leg.LegTests.test_b04_short_legs_zero_and_band
+CL/B04/04,rounded outside band rejects without adjustment,leg.LegTests.test_b04_short_legs_zero_and_band
+CL/S04/01,newer spent vs older fresh,context.ContextTests.test_s04_latest_gap_before_freshness
+CL/S04/02,no fallback,context.ContextTests.test_s04_latest_gap_before_freshness
+CL/S04/03,edge wick,context.ContextTests.test_s04_latest_gap_before_freshness
+CL/S04/04,one tick separation,context.ContextTests.test_s04_latest_gap_before_freshness
+CL/S04/05,middle doji,context.ContextTests.test_s04_latest_gap_before_freshness
+CL/S06/01,early child,context.ContextTests.test_s06_parent_lag_and_first_full_quarter
+CL/S06/02,finalizing quote also touches,context.ContextTests.test_s06_parent_lag_and_first_full_quarter
+CL/S06/03,spent without retroactive contact,context.ContextTests.test_s06_parent_lag_and_first_full_quarter
+CL/S07/01,K or J confirmed by t,context.ContextTests.test_s07_freeze_before_contact_and_delayed_proof
+CL/S07/02,late previous publication,context.ContextTests.test_s07_freeze_before_contact_and_delayed_proof
+CL/S07/03,integrity through start of t,context.ContextTests.test_s07_pending_close_and_sweep_integrity
+CL/S08/01,wick,context.ContextTests.test_s08_strict_first_closing_break
+CL/S08/02,equal close,context.ContextTests.test_s08_strict_first_closing_break
+CL/S08/03,same bar retires,context.ContextTests.test_s08_strict_first_closing_break
+CL/S08/04,bars 1 and 8 in time,context.ContextTests.test_s08_strict_first_closing_break
+CL/S08/05,bar 9 late,context.ContextTests.test_s08_strict_first_closing_break
+CL/S09/01,settle prior obligations in receipt order,priority.PriorityTests.test_s09_existing_fill_before_parent_loss
+CL/S09/02,tied parent invalidation vetoes child,priority.PriorityTests.test_s09_parent_vetoes_delayed_child_on_same_proof

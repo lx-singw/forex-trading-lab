@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). Four candidates have passed synthetic checks and 19 remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). Six candidates have passed synthetic checks and 17 remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -88,10 +88,14 @@ The [S12 acceptance record](s12/CONTRACT.md) covers all six New York hours, pre-
 
 ### [CL-A · M15 order block](../comlucro/strategies/A.md) · CL/A01–A04
 
+The [S14 gap and block record](s14/CONTRACT.md#one-branch-or-neither) covers spent gaps, failed blocks and both equal exits. A failed A block leaves B ineligible.
+
 - On the first M15 visit to the selected fresh H4 gap, require the opposing pullback and a later close through K. From the final turn extreme U through that close select the newest directional gap. Search back from before its middle candle through U for the latest opposite candle. Check whole-block position, departure and freshness from the third candle. Rest at its edge, protect beyond U and aim for the H4 T.
 - Expect long entry, stop and exits of 1095, 999, 1287 and 1450. Reject a missing, overlapping or touched block. Keep the gap classification even if A fails. No second visit or fallback into B.
 
 ### [CL-B · M15 retracement](../comlucro/strategies/B.md) · CL/B01–B04
+
+The [S14 retracement record](s14/CONTRACT.md#execution-and-equal-exits) verifies exact prices and split settlement. The [three-key test](s14/CONTRACT.md#three-keys-on-one-tape) checks both books against the same chart evidence.
 
 - Use A's exact parent and turn. Require **zero** directional gaps on that turn, including spent gaps in the count. From frozen endpoint V measure 70.2% toward U, round the bid level down for buys and up for sales and retain the 61.8–78.6% band. Validate first V strictly after the selected U and no subsequent pre-activation touch. Use A's protection and exits.
 - Change the third low from 1085 to 1086 on the worked path. Only the first admits B. Reconcile raw 1059.6 with executable 1069. A later extension of V or new gap cannot alter it. Flag short legs and reject unknown ordering or zero distance. Partition every common key into A, B or neither.
