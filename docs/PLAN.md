@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**21 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 1, P23-S06 complete](strategy-program/s06/README.md). S07 is next for money, margin and account risk. Historical comparison remains blocked.
+**21 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 1, P23-S07 complete](strategy-program/s07/README.md). S08 integrates simulated attempts, fills, protection and settlement. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.

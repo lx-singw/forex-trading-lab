@@ -1,0 +1,46 @@
+variant,obligation,test
+CL/E06/01,below 0.02,sizing.SizingTests.test_cl_split_floor_and_caps
+CL/E06/02,0.239 to 0.22 split 0.11 each,sizing.SizingTests.test_cl_split_floor_and_caps
+CL/E06/03,volume cap,sizing.SizingTests.test_cl_split_floor_and_caps
+CL/E06/04,margin,sizing.SizingTests.test_cl_split_floor_and_caps
+CL/E06/05,daily room,sizing.SizingTests.test_cl_split_floor_and_caps
+CL/E06/06,never round up,sizing.SizingTests.test_cl_split_floor_and_caps
+JEA/X09/01,tiny budget,sizing.SizingTests.test_jea_step_and_quote_boundaries
+JEA/X09/02,below step,sizing.SizingTests.test_jea_step_and_quote_boundaries
+JEA/X09/03,one step,sizing.SizingTests.test_jea_step_and_quote_boundaries
+JEA/X09/04,lot cap,sizing.SizingTests.test_jea_step_and_quote_boundaries
+JEA/X09/05,margin,sizing.SizingTests.test_jea_step_and_quote_boundaries
+JEA/X09/06,diminished or nonpositive room,sizing.SizingTests.test_jea_step_and_quote_boundaries
+JEA/X09/07,invalid quote,sizing.SizingTests.test_jea_step_and_quote_boundaries
+JEA/X10/01,entry half fee,funding.FundingTests.test_reservation_and_executable_equity
+JEA/X10/02,full exit,funding.FundingTests.test_reservation_and_executable_equity
+JEA/X10/03,rollover,ledgers.LedgerTests.test_altered_stop_and_financing_clock
+JEA/X10/04,liquidation mark,funding.FundingTests.test_reservation_and_executable_equity
+JEA/X10/05,separate reserves,funding.FundingTests.test_reservation_and_executable_equity
+JEA/X10/06,spread fees slip and carry counted once,ledgers.LedgerTests.test_altered_stop_and_financing_clock
+JEA/X13/01,weekend reopening gap,days.DayTests.test_weekend_reopening_gap_after_missed_daily_observations
+JEA/X13/02,missed daily observation,days.DayTests.test_weekend_reopening_gap_after_missed_daily_observations
+JEA/X13/03,due debits once,days.DayTests.test_weekend_reopening_gap_after_missed_daily_observations
+JEA/X13/04,pre-gap reference,days.DayTests.test_weekend_reopening_gap_after_missed_daily_observations
+IE/X12/01,reference 10000 cost 118,sizing.SizingTests.test_daily_room_examples
+IE/X12/02,9906 permits 0.05,sizing.SizingTests.test_daily_room_examples
+IE/X12/03,9901 below minimum,sizing.SizingTests.test_daily_room_examples
+IE/X12/04,9900 latches,days.DayTests.test_threshold_loss_exactly_latches_on_gap
+IE/X14/01,margin binds below risk size,sizing.SizingTests.test_largest_affordable_step
+IE/X14/02,largest affordable step,sizing.SizingTests.test_largest_affordable_step
+IE/X14/03,below minimum rejects,sizing.SizingTests.test_largest_affordable_step
+TM/X14/01,reference 10000 cost 180,sizing.SizingTests.test_daily_room_examples
+TM/X14/02,9906 cap 0.03,sizing.SizingTests.test_daily_room_examples
+TM/X14/03,9901 reject,sizing.SizingTests.test_daily_room_examples
+TM/X14/04,9900 latch,balances.BalanceTests.test_r04_daily_room_and_pause
+TM/X16/01,margin binds,sizing.SizingTests.test_largest_affordable_step
+TM/X16/02,reduce legal size,sizing.SizingTests.test_largest_affordable_step
+TM/X16/03,reject undersize without rounding up,sizing.SizingTests.test_largest_affordable_step
+ICT/X12/01,equity 9900 latches,days.DayTests.test_threshold_loss_exactly_latches_on_gap
+ICT/X12/02,recovery cannot unlock,days.DayTests.test_floating_pause_survives_recovery_and_restart
+ICT/X12/03,no new order,days.DayTests.test_floating_pause_survives_recovery_and_restart
+ICT/X12/04,protection retained,balances.BalanceTests.test_pause_releases_only_unfilled_capacity
+ICT/X13/01,below minimum,sizing.SizingTests.test_ict_floor_and_margin
+ICT/X13/02,margin exceeded,sizing.SizingTests.test_ict_floor_and_margin
+ICT/X13/03,between steps,sizing.SizingTests.test_ict_floor_and_margin
+ICT/X13/04,floor or cap without rounding up,sizing.SizingTests.test_ict_floor_and_margin

@@ -2,7 +2,7 @@
 
 [Program](README.md) · [Policy packets](STRATEGIES.md) · [Comparators](COMPARATORS.md) · [Data contract](DATA.md) · [Verification](GATES.md)
 
-**Implementation status.** [Sprint 05](s05/README.md) introduced the [offline package](../../src/forex_demo_lab/program23/__init__.py), isolated tests and separate command for invented data. The [S05 input contract](s05/CONTRACT.md) governs synthetic delivery. [Sprint 06](s06/README.md) added the [calendar and publication contract](s06/CONTRACT.md) for bid bars, confirmed pivots and paired timing. The remaining components are planned. Keep the existing CLI, settings, compiled artifacts and parked sources untouched. Pin libraries and runtime versions before qualification. Preserve the dependency-free runtime where possible. Isolate statistical dependencies in a reviewed analysis environment.
+**Implementation status.** [Sprint 05](s05/README.md) introduced the [offline package](../../src/forex_demo_lab/program23/__init__.py), isolated tests and separate command for invented data. The [S05 input contract](s05/CONTRACT.md) governs synthetic delivery. [Sprint 06](s06/README.md) added the [calendar and publication contract](s06/CONTRACT.md) for bid bars, confirmed pivots and paired timing. [Sprint 07](s07/README.md) implemented the [synthetic funding book](s07/CONTRACT.md). Integrated execution and durable recovery remain ahead. Keep the existing CLI, settings, compiled artifacts and parked sources untouched. Pin libraries and runtime versions before qualification. Preserve the dependency-free runtime where possible. Isolate statistical dependencies in a reviewed analysis environment.
 
 ## 1. Separate the moving parts
 
