@@ -17,6 +17,8 @@ These are functions to assign, not assumed staff. Use a different reviewer for d
 
 ## Phase 0 · Scope and specifications
 
+**Closed 21 December 2026.** [S01 inventory](s01/README.md), [S02 definition pass](s02/README.md) and [S03 desk review](s03/README.md) complete. S04 can proceed with invented records. No source qualified and GD remains pending.
+
 | Sprint | Lead | Needs | Deliverable and demonstration |
 | --- | --- | --- | --- |
 | S01 | P | Owner commissions build | Freeze inventory, boundaries and source revisions. Recover 23 policies, eight families, 12 references, seven matched and ten conditional rows, without touching earlier work |
@@ -92,7 +94,7 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **First queue**. Start S01, then S02. S03 may proceed in parallel as desk review. After S05, clocks and money can proceed independently. After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
+- **Next work**. S04 precedes S05. After S05, clocks and money can proceed independently. After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. Reforecast at S04, S11 and S27 using actual cycle time, rework and measured replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.

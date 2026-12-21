@@ -1,0 +1,53 @@
+id,scope,instrument,direct_peer,basis,grids,clock,local_history,timing,exit,dev_base,dev_adverse,val_base,val_adverse
+CL-A,core,EURUSD,,bid,H4 M15,UTC,120 H4 M15 M5 each + 201 H1,fourth M15 or earlier parent retirement,split + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+CL-B,core,EURUSD,,bid,H4 M15,UTC,120 H4 M15 M5 each + 201 H1,fourth M15 or earlier parent retirement,split + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+CL-C,core,EURUSD,,bid,H1 M5,UTC,120 H4 M15 M5 each + 201 H1,fourth M5 or earlier parent retirement,split + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+JEA-A,core,EURUSD,,bid,D1 H4,NY17 + UTC,120 W1 D1 H4 M15 M10 each + 201 H1,first visit only or earlier H4 retirement,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+JEA-B,core,EURUSD,,bid,D1 H4 M15,NY17 + UTC,120 W1 D1 H4 M15 M10 each + 201 H1,first visit of new base and fourth M15 cap,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+JEA-C,core,EURUSD,,bid,H4 H1 M10,UTC,120 W1 D1 H4 M15 M10 each + 201 H1,next contiguous M10 and H1 expiry,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+JEA-D,core,EURUSD,,bid,W1 D1 H4 H1,venue week NY17 + UTC,120 W1 D1 H4 M15 M10 each + 201 H1,next contiguous H1 before weekly expiry,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+IE-A,core,EURUSD,,bid,H4 M15,UTC,120 H4 with 16 complete M15 each + 201 H1,U + 900s before O end + 6h,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+IE-B,core,EURUSD,,bid,H4 M15,UTC,120 H4 with 16 complete M15 each + 201 H1,U + 900s before O end + 6h,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+IE-C,core,EURUSD,,bid,H4 M15,UTC,120 H4 with 16 complete M15 each + 201 H1,W + 900s and U + 3600s before O end + 6h,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+TM-A,core,EURUSD,,bid,W1,NY17 Sun-Fri,120 full W1 and H4 each + 201 H1 + 240 M15 M5 each,immediate regular next weekly opening hour,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+TM-B,core,EURUSD,,bid,H4 M15,UTC,120 full W1 and H4 each + 201 H1 + 240 M15 M5 each,fourth following M15,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+TM-C,core,EURUSD,,bid,H4,UTC,120 full W1 and H4 each + 201 H1 + 240 M15 M5 each,sixth following H4,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+TM-D,core,EURUSD,,bid,H4 M5,UTC,120 full W1 and H4 each + 201 H1 + 240 M15 M5 each,sixth following M5,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+TM-E,core,EURUSD,,bid,London day M15,London,120 full W1 and H4 each + 201 H1 + 240 M15 M5 each + 20 regular London weekdays and 28 overnight M15,next M15 before 10:00,16:00-16:15 London,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-A,core,EURUSD,,bid,reference M5,NY,Prior regular 00-16 day + evening + comparison bodies where required + 06:00-08:30 M5 map frozen before 08:30,fourth M5 after N before 11:00,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-B,core,EURUSD,,bid,reference M5,NY,Prior regular 00-16 day + evening + comparison bodies where required + 06:00-08:30 M5 map frozen before 08:30,fourth M5 after M before 11:00,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-C,core,EURUSD,,bid,reference M5,NY,Prior regular 00-16 day + evening + comparison bodies where required + full in-window triples,same hour only from 03 / 10 / 14,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-D,core,EURUSD,,bid,reference M15,NY,Prior regular 00-16 day + evening + comparison bodies where required + 20 M15 19:00-midnight and midnight open,next M15 before 05:00,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-E,core,EURUSD,,bid,reference M15,NY,Prior regular 00-16 day + evening + comparison bodies where required + four M15 07:30-08:30 and opening print,next M15 before 11:00,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-F,core,EURUSD,,bid,reference M5,NY,Prior regular 00-16 day + evening + comparison bodies where required + 06:00-08:30 M5 map frozen before 08:30,fourth M5 after M before 11:00,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-G,core,EURUSD,,bid,reference M5 H1,NY,Prior regular 00-16 day + evening + comparison bodies where required + 06:00-08:30 M5 map frozen before 08:30 + old H1 triples ending 00:00-06:00,inside S before 10:30,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-H,core,EURUSD,GBPUSD,bid,reference M5 + paired M5,NY matched UTC,Prior regular 00-16 day + evening + comparison bodies where required + 06:00-08:30 M5 map frozen before 08:30 + peer S through N by A publication,A timing unchanged: fourth M5 after N before 11:00,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+CASH,core,EURUSD,,calendar,common marks,UTC,panel calendar only,no entry,marks only,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+C00,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+C01,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+C02,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+C03,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+C04,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+C05,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+C06,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+C07,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+C08,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+UNANIMOUS,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+AGREE2,core,EURUSD,,bid,H1,UTC,201 completed observed H1,next contiguous H1 only,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+IE-S,core,EURUSD,,bid,H4 M15,UTC,120 H4 with 16 complete M15 each + 201 H1,U + 900s before O end + 6h,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+TM-B50,core,EURUSD,,bid,H4 M15,UTC,120 full W1 and H4 each + 201 H1 + 240 M15 M5 each,fourth following M15,full + terminal,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+TM-E0,core,EURUSD,,bid,London day M15,London,120 full W1 and H4 each + 201 H1 + 240 M15 M5 each + 20 regular London weekdays and 28 overnight M15,after reclaim within next M15 before 10:00,16:00-16:15 London,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-A0,core,EURUSD,,bid,reference M5,NY,Prior regular 00-16 day + evening + comparison bodies where required + 06:00-08:30 M5 map frozen before 08:30,fourth M5 after N before 11:00,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-B50-ICT,core,EURUSD,,bid,reference M5,NY,Prior regular 00-16 day + evening + comparison bodies where required + 06:00-08:30 M5 map frozen before 08:30,fourth M5 after M before 11:00,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-C+1h,core,EURUSD,,bid,reference M5,NY,Prior regular 00-16 day + evening + comparison bodies where required + full in-window triples,same hour only from 04 / 11 / 15,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+ICT-G-return,core,EURUSD,,bid,reference M5 H1,NY,Prior regular 00-16 day + evening + comparison bodies where required + 06:00-08:30 M5 map frozen before 08:30 + old H1 triples ending 00:00-06:00,recovery inside S before 10:30,16:00-16:15 NY,BLOCKED,BLOCKED,BLOCKED,BLOCKED
+T12_D,withheld,EURUSD,,midpoint,D1,venue,253 sessions + active history,native session and pattern expiry,native + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD
+MR20_D,withheld,EURUSD,,midpoint,D1,venue,253 sessions + active history,native session and pattern expiry,native + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD
+MIX50_D,withheld,EURUSD,,midpoint,D1,venue,253 sessions + active history,native session and pattern expiry,native + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD
+EWPB_D124,withheld,EURUSD,,midpoint,D1,venue,253 sessions + active history,native session and pattern expiry,native + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD
+EW_FULL_V1,withheld,EURUSD,,midpoint,D1 H4 H1,venue,253 per frame + active history,native expiry and parent recheck,native incl 72h + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD
+TRL_BRK3_E1,withheld,EURUSD,,midpoint,H4,venue,253 per frame + active line history up to 600 + 390 for angle where applicable,native schedule and entry life,native + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD
+TRL_FXR_M,withheld,EURUSD,,midpoint,H4,venue,253 per frame + active line history up to 600 + 390 for angle where applicable,native schedule and entry life,native + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD
+TRL_BRK2_E1,withheld,EURUSD,,midpoint,H4,venue,253 per frame + active line history up to 600 + 390 for angle where applicable,native schedule and entry life,native + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD
+TRL_BNC_E1,withheld,EURUSD,,midpoint,H4,venue,253 per frame + active line history up to 600 + 390 for angle where applicable,native schedule and entry life,native + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD
+TRL_BRK3_E1_D1,withheld,EURUSD,,midpoint,H4 D1,venue,253 per frame + active line history up to 600 + 390 for angle where applicable,native schedule and entry life,native + terminal,WITHHELD,WITHHELD,WITHHELD,WITHHELD

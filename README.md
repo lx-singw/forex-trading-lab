@@ -1,6 +1,6 @@
 # Forex Demo Lab
 
-**21 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Sprint 02 passed G0 for offline definitions](docs/strategy-program/s02/README.md).
+**21 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Sprint 03 closed Phase 0](docs/strategy-program/s03/README.md). G0 passed for definitions. No historical data qualified.
 [All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
 
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.
