@@ -2,7 +2,7 @@
 
 [Program](README.md) · [Roadmap](ROADMAP.md) · [Test obligations](STRATEGIES.md) · [Evidence records](RECORDS.md)
 
-**21 December 2026 · [G0 passed for P23-G0.1](s02/README.md) and [G1 passed for invented simulation](s09/G1.md).** S10 can proceed on invented inputs only. All later gates remain pending. A passing gate requires version-bound evidence, a reviewer, a dated decision, and an explicit list of actions it releases. A code merge cannot authorize a data read. A performance screen cannot authorize a trade. Keep the [parking decision](PARKED.md) in force throughout.
+**21 December 2026 · [G0 passed for P23-G0.1](s02/README.md) and [G1 passed for invented simulation](s09/G1.md).** [S10](s10/README.md) reconciled the four invented control cells. G2 requires two additional JEA-A paths and the full synthetic comparison in S11. All gates after G1 remain pending. A passing gate requires version-bound evidence, a reviewer, a dated decision, and an explicit list of actions it releases. A code merge cannot authorize a data read. A performance screen cannot authorize a trade. Keep the [parking decision](PARKED.md) in force throughout.
 
 ## 1. Gate register
 

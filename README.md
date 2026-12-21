@@ -1,6 +1,6 @@
 # Forex Demo Lab
 
-**21 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 1 closed at Sprint 09](docs/strategy-program/s09/README.md). G1 passed for invented simulation. S10 covers CASH and C00 on invented inputs.
+**21 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 2, Sprint 10 complete](docs/strategy-program/s10/README.md). CASH and frozen C00 verified on invented inputs. Next is JEA-A and G2.
 [All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
 
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.

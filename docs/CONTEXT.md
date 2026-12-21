@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **21 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-S09 closed Phase 1](strategy-program/s09/README.md). G1 passed with 100 process interruptions and 78 reconciled synthetic postings. S10 covers invented CASH and frozen C00. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-S10 complete](strategy-program/s10/README.md). Four synthetic CASH and C00 cells reconciled. S11 adds JEA-A and addresses G2. No market access or trading is authorized by this handoff.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's

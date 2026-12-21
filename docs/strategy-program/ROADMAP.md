@@ -40,6 +40,8 @@ These are functions to assign, not assumed staff. Use a different reviewer for d
 
 ## Phase 2 · First complete comparison
 
+**21 December 2026 · [Sprint 10 complete](s10/README.md).** Four synthetic control cells reconciled, including [native and adapted behaviour](s10/RECONCILIATION.md). G2 remains pending for S11.
+
 | Sprint | Lead | Needs | Deliverable and demonstration |
 | --- | --- | --- | --- |
 | S10 | E | G1 | Add CASH and frozen C00 on invented inputs. Compare native reference behavior first, then account for every deliberate adaptation. Match flat cash and independently calculated C00 trades |
@@ -96,7 +98,7 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. S10 can build CASH and frozen C00 on invented inputs under the [G1 decision](s09/G1.md). After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
+- **Next work**. S11 adds JEA-A to [CASH and C00](s10/README.md) for the first six-path invented demonstration and G2 review. After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. Reforecast at S04, S11 and S27 using actual cycle time, rework and measured replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.
