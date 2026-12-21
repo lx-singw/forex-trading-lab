@@ -1,0 +1,115 @@
+variant,obligation,test
+CL/E01/01,1.5 pips passes,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+CL/E01/02,1.6 rejected,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+CL/E01/03,no retry on recovery,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+CL/E02/01,bid only buy,execution.ExecutionTests.test_bid_or_ask_only_then_exact_or_cross
+CL/E02/02,ask only sell,execution.ExecutionTests.test_bid_or_ask_only_then_exact_or_cross
+CL/E02/03,exact touches,execution.ExecutionTests.test_bid_or_ask_only_then_exact_or_cross
+CL/E02/04,one tick crosses,execution.ExecutionTests.test_bid_or_ask_only_then_exact_or_cross
+CL/E02/05,distinct activation and fill,execution.ExecutionTests.test_bid_or_ask_only_then_exact_or_cross
+CL/E03/01,during delay,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+CL/E03/02,source or receipt at readiness,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+CL/E03/03,after expiry,settlement.SettlementTests.test_original_fourth_close_and_late_receipt
+CL/E03/04,fourth close tie expires,settlement.SettlementTests.test_original_fourth_close_and_late_receipt
+CL/E04/01,same quote entry and stop,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+CL/E04/02,spread widens after activation,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+CL/E04/03,fill before slipped stop,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+CL/E05/01,gap through both targets,execution.ExecutionTests.test_overshoot_only_books_capped_exit_prices
+CL/E05/02,overshoot capped per leg,execution.ExecutionTests.test_overshoot_only_books_capped_exit_prices
+CL/E05/03,reverse identical OHLC path,ledgers.LedgerTests.test_identical_ohlc_distinct_split_outcomes
+CL/E05/04,no phantom peak,execution.ExecutionTests.test_overshoot_only_books_capped_exit_prices
+CL/E07/01,A worked examples,prices.PriceTests.test_cl_full_cash_matrix
+CL/E07/02,base and adverse,prices.PriceTests.test_cl_full_cash_matrix
+CL/E07/03,long and short,prices.PriceTests.test_cl_full_cash_matrix
+CL/E07/04,gross,prices.PriceTests.test_cl_full_cash_matrix
+CL/E07/05,opening and residual fees,prices.PriceTests.test_cl_full_cash_matrix
+CL/E07/06,carry,prices.PriceTests.test_cl_full_cash_matrix
+CL/E07/07,cash and equity,prices.PriceTests.test_cl_full_cash_matrix
+CL/E09/01,partial before Wednesday roll,ledgers.LedgerTests.test_wednesday_partial_and_weekend_gap
+CL/E09/02,partial after,ledgers.LedgerTests.test_wednesday_partial_and_weekend_gap
+CL/E09/03,remaining lots charged once,ledgers.LedgerTests.test_wednesday_partial_and_weekend_gap
+CL/E09/04,weekend gap,ledgers.LedgerTests.test_wednesday_partial_and_weekend_gap
+CL/E09/05,pre-gap reference and excess loss,ledgers.LedgerTests.test_wednesday_partial_and_weekend_gap
+CL/E10/01,simultaneous signals,priority.PriorityTests.test_deterministic_competition
+CL/E10/02,duplicate receipt,priority.PriorityTests.test_claim_reservation_partial_and_release
+CL/E10/03,competing parent,priority.PriorityTests.test_claim_reservation_partial_and_release
+CL/E10/04,pending and partial occupancy,priority.PriorityTests.test_claim_reservation_partial_and_release
+CL/E10/05,release event cannot reenter,priority.PriorityTests.test_claim_reservation_partial_and_release
+JEA/X01/01,exact readiness,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+JEA/X01/02,old source late receipt,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+JEA/X01/03,clock overlap unresolved,execution.ExecutionTests.test_overlapping_clock_is_unknown
+JEA/X01/04,no stale fill,execution.ExecutionTests.test_activation_cannot_backdate_to_an_old_source
+JEA/X02/01,1.5 pips passes,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+JEA/X02/02,1.6 rejected,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+JEA/X02/03,wider quote after commitment still binds,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+JEA/X04/01,simultaneous attempts,priority.PriorityTests.test_deterministic_competition
+JEA/X04/02,overlapping origins,priority.PriorityTests.test_release_and_rejection_keep_losers_spent
+JEA/X04/03,deterministic priority,priority.PriorityTests.test_deterministic_competition
+JEA/X04/04,no retry or reentry on release,priority.PriorityTests.test_no_promotion_after_spread_or_size_failure
+JEA/X06/01,short ask-only stop,execution.ExecutionTests.test_short_side_only_widening_uses_frozen_stop
+JEA/X06/02,long overshoot capped,prices.PriceTests.test_jea_short_stop_and_cap
+JEA/X06/03,no phantom peak,prices.PriceTests.test_jea_short_stop_and_cap
+JEA/X07/01,same candle opposite stop and target order,ledgers.LedgerTests.test_target_and_stop_order_for_full_exits
+JEA/X07/02,reject bar-only inference,ledgers.LedgerTests.test_ohlc_alone_unresolved
+JEA/X16/01,protection beats forced close,ledgers.LedgerTests.test_protection_before_forced
+JEA/X16/02,no eligible final quote unresolved,ledgers.LedgerTests.test_missing_settlement_cannot_borrow
+JEA/X16/03,no next partition close,ledgers.LedgerTests.test_missing_settlement_cannot_borrow
+IE/X01/01,exact two seconds after U rejected,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+IE/X01/02,first strictly later on both clocks,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+IE/X02/01,old source late receipt,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+IE/X02/02,bounds straddle readiness,execution.ExecutionTests.test_overlapping_clock_is_unknown
+IE/X02/03,unknown neither fill nor clean miss,execution.ExecutionTests.test_overlapping_clock_is_unknown
+IE/X03/01,15 points allowed,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+IE/X03/02,16 consumes,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+IE/X03/03,no retry on compression,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+IE/X15/01,simultaneous parents,priority.PriorityTests.test_deterministic_competition
+IE/X15/02,rejection and exit ties,priority.PriorityTests.test_release_and_rejection_keep_losers_spent
+IE/X15/03,one reservation,priority.PriorityTests.test_no_promotion_after_spread_or_size_failure
+IE/X15/04,no runner-up duplicate hedge or reuse,priority.PriorityTests.test_release_and_rejection_keep_losers_spent
+IE/X18/01,stop beats forced close,ledgers.LedgerTests.test_protection_before_forced
+IE/X18/02,missing quote through cutoff invalidates with liability,ledgers.LedgerTests.test_missing_settlement_cannot_borrow
+TM/X01/01,exact two seconds cannot activate or execute,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+TM/X01/02,first strictly later eligible,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+TM/X02/01,old source late receipt,execution.ExecutionTests.test_both_clocks_must_be_strictly_later
+TM/X02/02,straddling clock bounds unresolved,execution.ExecutionTests.test_overlapping_clock_is_unknown
+TM/X03/01,bid reaches buy during delay,execution.ExecutionTests.test_missed_entry_target_and_early_clock
+TM/X03/02,record miss without retroactive fill,execution.ExecutionTests.test_missed_entry_target_and_early_clock
+TM/X05/01,target before working fill cancels,execution.ExecutionTests.test_missed_entry_target_and_early_clock
+TM/X05/02,record missed move without profit,execution.ExecutionTests.test_missed_entry_target_and_early_clock
+TM/X06/01,15 points allowed,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+TM/X06/02,16 consumes,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+TM/X06/03,no retry after narrowing,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+TM/X07/01,post-activation spread widening,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+TM/X07/02,honor crossing and protect,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+TM/X08/01,positive d,prices.PriceTests.test_tm_room
+TM/X08/02,g equals 2d passes,prices.PriceTests.test_tm_room
+TM/X08/03,one point less fails,prices.PriceTests.test_tm_room
+TM/X08/04,no farther target,execution.ExecutionTests.test_room_one_point_short_cannot_retry_with_a_farther_target
+TM/X17/01,simultaneous origins while free,priority.PriorityTests.test_deterministic_competition
+TM/X17/02,same-quote release blocks,priority.PriorityTests.test_release_and_rejection_keep_losers_spent
+TM/X17/03,no runner-up promotion,priority.PriorityTests.test_no_promotion_after_spread_or_size_failure
+TM/V02/01,same extremes target before stop,ledgers.LedgerTests.test_target_and_stop_order_for_full_exits
+TM/V02/02,reverse order,ledgers.LedgerTests.test_target_and_stop_order_for_full_exits
+TM/V02/03,OHLC only unresolved,ledgers.LedgerTests.test_ohlc_alone_unresolved
+TM/V10/01,protection beats final close,ledgers.LedgerTests.test_protection_before_forced
+TM/V10/02,no eligible quote invalid,ledgers.LedgerTests.test_missing_settlement_cannot_borrow
+TM/V10/03,no next-period borrowing,ledgers.LedgerTests.test_missing_settlement_cannot_borrow
+ICT/X01/01,evidence 08:50:01.000,execution.ExecutionTests.test_s04_strict_readiness_and_bid_only
+ICT/X01/02,quote 08:50:03.000 too early,execution.ExecutionTests.test_s04_strict_readiness_and_bid_only
+ICT/X02/01,receipt clears delay but source does not,execution.ExecutionTests.test_s04_strict_readiness_and_bid_only
+ICT/X02/02,no activation,execution.ExecutionTests.test_s04_strict_readiness_and_bid_only
+ICT/X03/01,bid only on active buy,execution.ExecutionTests.test_s04_strict_readiness_and_bid_only
+ICT/X03/02,pending until qualifying ask cancellation or expiry,execution.ExecutionTests.test_s04_strict_readiness_and_bid_only
+ICT/X04/01,15 points allowed,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+ICT/X04/02,16 consumes,execution.ExecutionTests.test_first_decision_spread_cap_no_retry
+ICT/X05/01,post-activation widening,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+ICT/X05/02,honor fill without retrospective rejection,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+ICT/X06/01,jump past limit and stop,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+ICT/X06/02,fill at limit then slipped stop on same quote,execution.ExecutionTests.test_wide_crossing_and_immediate_stop
+ICT/X07/01,overshoot capped at objective,execution.ExecutionTests.test_overshoot_only_books_capped_exit_prices
+ICT/X07/02,no phantom equity peak,execution.ExecutionTests.test_overshoot_only_books_capped_exit_prices
+ICT/X14/01,stop tied with 16:00 close,ledgers.LedgerTests.test_all_22_ledgers_and_78_postings
+ICT/X14/02,protection first,ledgers.LedgerTests.test_all_22_ledgers_and_78_postings
+ICT/X14/03,one settlement,ledgers.LedgerTests.test_all_22_ledgers_and_78_postings
+ICT/X15/01,missing 16:00 to 16:15 closing quote,ledgers.LedgerTests.test_all_22_ledgers_and_78_postings
+ICT/X15/02,retain unresolved exposure,ledgers.LedgerTests.test_all_22_ledgers_and_78_postings

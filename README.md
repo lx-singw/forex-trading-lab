@@ -1,6 +1,6 @@
 # Forex Demo Lab
 
-**21 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 1, Sprint 07 complete](docs/strategy-program/s07/README.md). Exact accounting matched all 78 synthetic postings. G1 remains pending.
+**21 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 1, Sprint 08 complete](docs/strategy-program/s08/README.md). Simulated execution matched all 78 synthetic postings. G1 remains pending.
 [All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
 
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.

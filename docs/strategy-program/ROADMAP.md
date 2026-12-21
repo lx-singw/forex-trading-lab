@@ -27,7 +27,7 @@ These are functions to assign, not assumed staff. Use a different reviewer for d
 
 ## Phase 1 · Common simulation foundations
 
-**21 December 2026 · [Sprint 07 complete](s07/README.md).** The funding book matched 78 postings across the 22 [S04 ledger paths](s04/WITNESSES.md). S08 is next. G1 requires the implemented simulator and recovery checks through S09.
+**21 December 2026 · [Sprint 08 complete](s08/README.md).** The integrated execution engine matched 78 postings across the 22 [S04 ledger paths](s04/WITNESSES.md). S09 is next for durable recovery, replay equivalence and G1.
 
 | Sprint | Lead | Needs | Deliverable and demonstration |
 | --- | --- | --- | --- |
@@ -96,7 +96,7 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. S08 will integrate the [S06 publication rules](s06/CONTRACT.md) and [S07 funding book](s07/CONTRACT.md) under the [event priorities](s02/PRIORITY.md). After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
+- **Next work**. S09 must recover the [S08 simulator](s08/CONTRACT.md) across interruptions and reconcile each transition against the [G1 requirements](GATES.md). After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. Reforecast at S04, S11 and S27 using actual cycle time, rework and measured replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.

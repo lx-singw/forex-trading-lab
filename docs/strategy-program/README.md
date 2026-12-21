@@ -1,6 +1,6 @@
 # Forex Demo Lab · the 23-strategy program
 
-**21 December 2026 · Phase 1 · 7 of 36 sprints complete · G0 passed for definitions · G1 pending**
+**21 December 2026 · Phase 1 · 8 of 36 sprints complete · G0 passed for definitions · G1 pending**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
@@ -13,6 +13,8 @@
 [Sprint 06 added causal calendars, bars and pivots](s06/README.md). All 50 synthetic tests passed. The [verification map](s06/coverage.csv) links the 19 assigned source cases and their 66 variants to named tests.
 
 [Sprint 07 implemented exact accounting and funding](s07/README.md). All 78 postings matched the independent Sprint 04 ledgers. The [funding contract](s07/CONTRACT.md) describes sizing, margin, reservations, rollover, drawdown and loss pauses. The [verification map](s07/coverage.csv) covers 10 source cases and 45 variants.
+
+[Sprint 08 integrated simulated execution](s08/README.md). The [execution contract](s08/CONTRACT.md) covers market and limit orders, immediate protection, exits and settlement. All 78 synthetic postings matched. The [verification map](s08/coverage.csv) covers 38 source cases and 114 variants.
 
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
@@ -71,4 +73,4 @@ The first useful demonstration is **JEA-A, CASH and C00 on an invented tape**. R
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 1, S08](ROADMAP.md#phase-1--common-simulation-foundations). Integrate simulated attempts, protection, partial exits and settlement with chart and funding events. The sprint identifiers belong only to this program.
+Next is [Phase 1, S09](ROADMAP.md#phase-1--common-simulation-foundations). Test durable recovery at critical transitions, compare replay histories and assess G1. The sprint identifiers belong only to this program.
