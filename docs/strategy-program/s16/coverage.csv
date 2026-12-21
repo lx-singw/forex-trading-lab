@@ -1,0 +1,104 @@
+variant,obligation,test
+IE/A01/01,K 1180 L 1100 I 1186 U 1099,pair.ComparisonTests.test_a01_walkthrough_shared_key
+IE/A01/02,IE-S and IE-A share key,pair.ComparisonTests.test_a01_walkthrough_shared_key
+IE/A02/01,first L 1060 equals E rejects,turn.TurnTests.test_a02_bad_first_pullback_cannot_be_replaced
+IE/A02/02,later pivot 1100 cannot replace,turn.TurnTests.test_a02_bad_first_pullback_cannot_be_replaced
+IE/A03/01,wick above K with no closing break through U,path.PathTests.test_a03_wick_above_k_without_break
+IE/A03/02,IE-S possible,path.PathTests.test_a03_wick_above_k_without_break
+IE/A03/03,no I for IE-A/B/C,path.PathTests.test_a03_wick_above_k_without_break
+IE/A04/01,K broken on L confirmation too early,turn.TurnTests.test_a04_break_through_confirmation_removes_every_branch
+IE/A04/02,reject pair including IE-S,turn.TurnTests.test_a04_break_through_confirmation_removes_every_branch
+IE/A05/01,U before I in same bar can trigger IE-S,path.PathTests.test_a05_trap_in_breaking_quarter_before_its_close
+IE/A05/02,later close cannot repair IE-A,path.PathTests.test_a05_trap_in_breaking_quarter_before_its_close
+IE/A06/01,I published on first L breach too late for IE-A,path.PathTests.test_a06_first_breach_precedes_break_proof
+IE/A06/02,IE-S may qualify,path.PathTests.test_a06_first_breach_precedes_break_proof
+IE/A07/01,L equality neutral,path.PathTests.test_a07_equality_and_ask_only_penetration_do_not_trigger
+IE/A07/02,first bid one point through triggers,path.PathTests.test_a07_equality_and_ask_only_penetration_do_not_trigger
+IE/A07/03,ask-only upper breach cannot trigger short,path.PathTests.test_a07_equality_and_ask_only_penetration_do_not_trigger
+IE/A08/01,reclaim L within one second cancels,path.PathTests.test_a08_reclaim_then_rebreach_cannot_restart
+IE/A08/02,rebreak at three seconds no retry,path.PathTests.test_a08_reclaim_then_rebreach_cannot_restart
+IE/A08/03,IE-C still possible below K,path.PathTests.test_a08_reclaim_then_rebreach_cannot_restart
+IE/B01/01,complete F low 1112 close 1184 width 20 qualifies,pair.ComparisonTests.test_b01_one_defense_same_terms_risk_and_cash
+IE/B01/02,same U and order terms as IE-A,pair.ComparisonTests.test_b01_one_defense_same_terms_risk_and_cash
+IE/B02/01,F low 1100 allowed exact L,turn.TurnTests.test_b02_both_band_endpoints
+IE/B02/02,F low 1120 allowed upper edge,turn.TurnTests.test_b02_both_band_endpoints
+IE/B03/01,sole low 1121 no defense,turn.TurnTests.test_b03_one_point_wide_preserves_a_only
+IE/B03/02,IE-A may proceed,turn.TurnTests.test_b03_one_point_wide_preserves_a_only
+IE/B04/01,D 79 gives width 19,turn.TurnTests.test_b04_floor_the_quarter_never_widen
+IE/B04/02,D 3 gives zero and rejects,turn.TurnTests.test_b04_floor_the_quarter_never_widen
+IE/B05/01,band dip on I cannot supply separate F,turn.TurnTests.test_b05_break_itself_cannot_defend
+IE/B06/01,F already open when I published invalid,turn.TurnTests.test_b06_underway_at_break_or_tied_close
+IE/B06/02,F closes exactly at K invalid,turn.TurnTests.test_b06_underway_at_break_or_tied_close
+IE/B07/01,low 1099 breaches before close 1190,turn.TurnTests.test_b07_one_point_through_is_a_breach
+IE/B07/02,no retroactive F,turn.TurnTests.test_b07_one_point_through_is_a_breach
+IE/B08/01,two qualifying defenses retain first F and one attempt,turn.TurnTests.test_b08_first_defense_survives_repetition_and_requires_prior_proof
+IE/B08/02,F first known on U fails,turn.TurnTests.test_b08_first_defense_survives_repetition_and_requires_prior_proof
+IE/C01/01,P 1040 unique Q 1000 N 1055,outer.OuterTests.test_c01_publish_block_with_whole_origin
+IE/C01/02,"publish [1000,1040] after O and all children final",outer.OuterTests.test_c01_publish_block_with_whole_origin
+IE/C02/01,Q child 1 lacks predecessor,outer.OuterTests.test_c02_edge_children_or_incomplete_confirmation
+IE/C02/02,child 15 awaits child 16 finality,outer.OuterTests.test_c02_edge_children_or_incomplete_confirmation
+IE/C02/03,child 16 lacks successor,outer.OuterTests.test_c02_edge_children_or_incomplete_confirmation
+IE/C03/01,two children at Y reject,outer.OuterTests.test_c03_one_extreme_child_can_contain_several_prints
+IE/C03/02,two quotes at Y in Q preserve uniqueness,outer.OuterTests.test_c03_one_extreme_child_can_contain_several_prints
+IE/C04/01,P low above E rejects,outer.OuterTests.test_c04_z_and_separation_independent_of_a
+IE/C04/02,N low at Z rejects,outer.OuterTests.test_c04_z_and_separation_independent_of_a
+IE/C04/03,IE-A independent,outer.OuterTests.test_c04_z_and_separation_independent_of_a
+IE/C05/01,exact Z touch after N before I consumes,depth.DepthTests.test_c05_first_exact_touch_before_i_is_permanent
+IE/C05/02,later recovery cannot refresh,depth.DepthTests.test_c05_first_exact_touch_before_i_is_permanent
+IE/C06/01,U 1099 minimum 1041 return 1180 misses,depth.DepthTests.test_c06_one_point_short_then_recovery_to_k
+IE/C06/02,later contact cannot revive,depth.DepthTests.test_c06_one_point_short_then_recovery_to_k
+IE/C07/01,jump from above L to 1038 sets simultaneous U/W then wait,depth.DepthTests.test_c07_simultaneous_u_w_still_needs_a_delayed_quote
+IE/C07/02,jump to 1000 invalidates all unfilled plans,depth.DepthTests.test_c07_simultaneous_u_w_still_needs_a_delayed_quote
+IE/C08/01,reclaim L below K then Z allows IE-C,depth.DepthTests.test_c08_c_survives_a_cancellation_or_fill
+IE/C08/02,IE-A cancelled,depth.DepthTests.test_c08_c_survives_a_cancellation_or_fill
+IE/C08/03,IE-A already filled,depth.DepthTests.test_c08_c_survives_a_cancellation_or_fill
+IE/C09/01,W exactly U+60m late,depth.DepthTests.test_c09_first_u_fixes_both_contact_and_entry_expiry
+IE/C09/02,timely W but late decision misses,depth.DepthTests.test_c09_first_u_fixes_both_contact_and_entry_expiry
+IE/C09/03,later U no clock reset,depth.DepthTests.test_c09_first_u_fixes_both_contact_and_entry_expiry
+IE/C10/01,W 1040 then 1041 during delay cancels,depth.DepthTests.test_c10_escape_cancels_once_but_paid_ask_may_exceed_z
+IE/C10/02,1036/1046 allows ask plus slip above bid block,depth.DepthTests.test_c10_escape_cancels_once_but_paid_ask_may_exceed_z
+IE/G03/01,40 eligible H4 with neighbors included,outer.OuterTests.test_g03_fortieth_center_has_older_neighbors
+IE/G03/02,41 excluded,outer.OuterTests.test_g03_fortieth_center_has_older_neighbors
+IE/G04/01,partial session equality spends extreme before O,outer.OuterTests.test_g04_partial_session_bids_still_retire_levels
+IE/G04/02,partial cannot form pivot,outer.OuterTests.test_g04_partial_session_bids_still_retire_levels
+IE/G05/01,two surviving highs,outer.OuterTests.test_g05_nearest_target_is_frozen_before_room
+IE/G05/02,nearer below 3R rejects,outer.OuterTests.test_g05_nearest_target_is_frozen_before_room
+IE/G05/03,no substitution,outer.OuterTests.test_g05_nearest_target_is_frozen_before_room
+IE/G06/01,long fails on open at E,outer.OuterTests.test_g06_strict_open_extreme_and_close
+IE/G06/02,low equal E,outer.OuterTests.test_g06_strict_open_extreme_and_close
+IE/G06/03,close equal E,outer.OuterTests.test_g06_strict_open_extreme_and_close
+IE/G07/01,break below E and reach T before recovery,outer.OuterTests.test_g07_both_sides_reject_even_after_recovery
+IE/G07/02,reject both directions despite close,outer.OuterTests.test_g07_both_sides_reject_even_after_recovery
+IE/G08/01,Y revisited after O ends before publication,outer.OuterTests.test_g08_proof_delay_can_spend_y_or_t
+IE/G08/02,retire every unfilled branch,outer.OuterTests.test_g08_proof_delay_can_spend_y_or_t
+IE/G09/01,08:00:01 publication excludes partial child high,outer.OuterTests.test_g09_partial_first_quarter_and_fixed_expiry
+IE/G09/02,08:15 earliest start,outer.OuterTests.test_g09_partial_first_quarter_and_fixed_expiry
+IE/G09/03,14:00 unchanged expiry,outer.OuterTests.test_g09_partial_first_quarter_and_fixed_expiry
+IE/G10/01,scheduled break within six hours,outer.OuterTests.test_g10_calendar_and_data_failures_are_distinct
+IE/G10/02,exclude parent prospectively,outer.OuterTests.test_g10_calendar_and_data_failures_are_distinct
+IE/G10/03,distinguish corrupt data,outer.OuterTests.test_g10_calendar_and_data_failures_are_distinct
+IE/G11/01,U at 14:00 expires for 08:00 parent,path.PathTests.test_g11_parent_expiry_precedes_u_and_cannot_remove_a_position
+IE/G11/02,existing position stays protected,path.PathTests.test_g11_parent_expiry_precedes_u_and_cannot_remove_a_position
+IE/X04/01,positive d,accounts.AccountTests.test_x04_exact_three_r_and_one_point_short
+IE/X04/02,g equals 3d passes,accounts.AccountTests.test_x04_exact_three_r_and_one_point_short
+IE/X04/03,one point short rejects before risk,accounts.AccountTests.test_x04_exact_three_r_and_one_point_short
+IE/X05/01,1096/1106 buy 1108 H999 G1600,accounts.AccountTests.test_x05_base_decision_quote_and_reflection
+IE/X05/02,1504/1514 sell 1502 H1611 G1010,accounts.AccountTests.test_x05_base_decision_quote_and_reflection
+IE/X06/01,base and adverse after slip,accounts.AccountTests.test_x06_independent_size_after_entry_slippage
+IE/X06/02,A 0.21 and 0.19,accounts.AccountTests.test_x06_independent_size_after_entry_slippage
+IE/X06/03,C 0.43 and 0.37,accounts.AccountTests.test_x06_independent_size_after_entry_slippage
+IE/X07/01,base long bid 999 stop 997 net -24.78,accounts.AccountTests.test_x07_base_stop_and_gap
+IE/X07/02,bid 900 gap 898 net -45.57 before carry,accounts.AccountTests.test_x07_base_stop_and_gap
+IE/X08/01,long 1048 bid 900 gap net -67.51,accounts.AccountTests.test_x08_deeper_entry_gap_loss_and_target_cap
+IE/X08/02,1650 capped 1600 net +234.35,accounts.AccountTests.test_x08_deeper_entry_gap_loss_and_target_cap
+IE/X08/03,no phantom peak,accounts.AccountTests.test_x08_deeper_entry_gap_loss_and_target_cap
+IE/X09/01,ask-only stop 1599/1611,accounts.AccountTests.test_x09_short_ask_only_stop_even_above_entry_spread_cap
+IE/X09/02,base cover 1613 despite bid below Y,accounts.AccountTests.test_x09_short_ask_only_stop_even_above_entry_spread_cap
+IE/X09/03,no entry spread veto,accounts.AccountTests.test_x09_short_ask_only_stop_even_above_entry_spread_cap
+IE/X10/01,Wednesday UTC debit 1.89 once,accounts.AccountTests.test_x10_wednesday_charge_precedes_coincident_stop
+IE/X10/02,long ordinary stop net -26.67 with fees,accounts.AccountTests.test_x10_wednesday_charge_precedes_coincident_stop
+IE/V02/01,identical bid OHLC opposite T and U order,path.PathTests.test_v02_same_bid_bar_different_target_and_breach_order
+IE/V02/02,quote outcomes diverge,path.PathTests.test_v02_same_bid_bar_different_target_and_breach_order
+IE/V03/01,B trigger without A fails,pair.ComparisonTests.test_v03_bad_subsets_rejected_and_skip_releases_later_capacity
+IE/V03/02,A without S fails,pair.ComparisonTests.test_v03_bad_subsets_rejected_and_skip_releases_later_capacity
+IE/V03/03,B fills while A busy permitted with separate accounts,pair.ComparisonTests.test_v03_bad_subsets_rejected_and_skip_releases_later_capacity

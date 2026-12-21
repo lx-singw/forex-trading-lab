@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). Eight candidates have passed synthetic checks and 15 remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). Eleven candidates have passed synthetic checks and 12 remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -134,15 +134,21 @@ The [S15 endpoint path](s15/CONTRACT.md#ict-endpoint-path) preserves the first V
 
 ### [IE-A · Da Vinci](../inter-equity/strategies/A.md) · IE/A01–A08
 
+The [S16 walkthrough](s16/CONTRACT.md#first-breach-and-defense) shows the shared recovery and the break requirement that distinguishes A from IE-S.
+
 - After the first valid K/L pair require a later M15 close through K, published strictly before the first bid breach U of L. Apply the common early-break disqualification through L confirmation. From U through the delayed quote stay beyond L but safe of the outer Y. Protect beyond Y and aim for the opposing H4 swing with 3R room. Share these exits with B and C.
 - Trace K 1180, L 1100, break close 1186 and U at 1099. If U publishes the break, A misses while the simpler S control can act. A quick recovery across L cancels A and a second breach cannot restart it.
 
 ### [IE-B · Additional defense](../inter-equity/strategies/B.md) · IE/B01–B08
 
+The [S16 capacity example](s16/CONTRACT.md#capacity-after-a-skip) verifies a later B fill while A holds the earlier position.
+
 - Filter A's raw opportunities. Require a separate whole M15 defense starting with the break known and published strictly before U. Its adverse extreme must approach L from the safe side within floor(one quarter of the K–L distance), endpoints included, with width at least one point. Require a close strictly beyond K. Retain A's original decision at U and every order term.
 - With L 1100 and K 1180, lows 1100 and 1120 pass the location check and 1121 fails. A defense published on U fails. Multiple defenses give one opportunity. Assert identical orders and fills on shared signals under identical account state.
 
 ### [IE-C · Deeper liquidity block](../inter-equity/strategies/C.md) · IE/C01–C10
+
+The [S16 deeper block checks](s16/CONTRACT.md#deeper-contact-and-no-retries) cover the first contact and the original one-hour clock through execution.
 
 - Require exactly one of the 16 H4 children to set Y, at index 2–15. Use its preceding child's adverse edge Z and following child's separation. Check freshness from that following child. Retain A through U, without B's defense. Wait for first contact W inside the block. Returning across L is permitted, reaching K ends the wait. Require uninterrupted safe contact through decision and both W and entry strictly within 60 minutes of U.
 - A jump to 1038 can set U and W together on the worked 1000–1040 block. A jump to 1000 invalidates it. A bounce to 1041 during processing misses. Prove a C entry remains possible after A's failed decision. Keep the same outer Y stop.
