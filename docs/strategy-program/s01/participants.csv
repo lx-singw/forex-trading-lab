@@ -1,0 +1,24 @@
+id,title,family,order,sweep,chapter,example,entry_cases,shared_cases,execution_cases,study_cases
+CL-A,Four-hour pullback to a fifteen-minute order block,F2,Limit,No,docs/comlucro/strategies/A.md,docs/comlucro/strategies/A.md#worked-chart-both-directions,A01-A04,S01-S12,E01-E13,V01-V07
+CL-B,Four-hour pullback with a fifteen-minute Fibonacci entry,F2,Limit,No,docs/comlucro/strategies/B.md,docs/comlucro/strategies/B.md#worked-chart,B01-B04,S01-S12,E01-E13,V01-V07
+CL-C,"Hourly direction, five-minute sweep and gap",F6,Limit,Yes,docs/comlucro/strategies/C.md,docs/comlucro/strategies/C.md#worked-example-and-counterexample,C01-C04,S01-S12,E01-E13,V01-V07
+JEA-A,Direct entry at the first return,F1,Limit,No,docs/jeafx/strategies/A.md,docs/jeafx/strategies/A.md#a-four-bar-example-a-reviewer-can-reconstruct,A01-A06,G01-G12,X01-X16,V01-V08
+JEA-B,"Confirm the turn, then wait for a second price",F2,Limit,No,docs/jeafx/strategies/B.md,docs/jeafx/strategies/B.md#walk-through-the-same-h4-opportunity-as-a,B01-B06,G01-G12,X01-X16,V01-V08
+JEA-C,"A slowing approach, a sweep and a reversal",F7,Market,Yes,docs/jeafx/strategies/C.md,docs/jeafx/strategies/C.md#4-a-complete-short-calculation,C01-C06,G01-G12,X01-X16,V01-V08
+JEA-D,A weekly plan with a daily zone and an intraday trigger,F2,Market,No,docs/jeafx/strategies/D.md,docs/jeafx/strategies/D.md#worked-long-and-short,D01-D06,G01-G12,X01-X16,V01-V08
+IE-A,Da Vinci,F3,Market,Yes,docs/inter-equity/strategies/A.md,docs/inter-equity/strategies/A.md#two-invented-decisions,A01-A08,G01-G12,X01-X18,V01-V08
+IE-B,Engineered liquidity and inducement,F3,Market,Yes,docs/inter-equity/strategies/B.md,docs/inter-equity/strategies/B.md#worked-purchase-and-sale,B01-B08,G01-G12,X01-X18,V01-V08
+IE-C,Liquidity-block precision entries,F3,Market,Yes,docs/inter-equity/strategies/C.md,docs/inter-equity/strategies/C.md#worked-purchase,C01-C10,G01-G12,X01-X18,V01-V08
+TM-A,Swing Failure Pattern,F4,Market,Yes,docs/trader-mayne/strategies/A.md,docs/trader-mayne/strategies/A.md#worked-purchase-and-sale,A01-A08,G01-G12,X01-X18,V01-V10
+TM-B,Structure and Optimal Trade Entry,F6,Limit,Yes,docs/trader-mayne/strategies/B.md,docs/trader-mayne/strategies/B.md#3-check-both-directions,B01-B08,G01-G12,X01-X18,V01-V10
+TM-C,Breaker-block reversal,F8,Limit,No,docs/trader-mayne/strategies/C.md,docs/trader-mayne/strategies/C.md#worked-sale,C01-C08,G01-G12,X01-X18,V01-V10
+TM-D,Five-minute entry after displacement,F2,Limit,No,docs/trader-mayne/strategies/D.md,docs/trader-mayne/strategies/D.md#two-decisions-from-the-same-three-candles,D01-D08,G01-G12,X01-X18,V01-V10
+TM-E,Power of Three,F4,Market,Yes,docs/trader-mayne/strategies/E.md,docs/trader-mayne/strategies/E.md#worked-day,E01-E08,G01-G12,X01-X18,V01-V10
+ICT-A,2022 mentorship model,F6,Limit,Yes,docs/ict/strategies/A.md,docs/ict/strategies/A.md#two-readings-of-the-same-turn,A01-A08,Q01-Q12,X01-X20,V01-V12
+ICT-B,Optimal Trade Entry,F2,Limit,No,docs/ict/strategies/B.md,docs/ict/strategies/B.md#a-buyer-and-seller-with-the-same-retracement,B01-B08,Q01-Q12,X01-X20,V01-V12
+ICT-C,Silver Bullet,F1,Limit,No,docs/ict/strategies/C.md,docs/ict/strategies/C.md#concrete-window-and-counterexamples,C01-C08,Q01-Q12,X01-X20,V01-V12
+ICT-D,Judas Swing,F5,Market,Yes,docs/ict/strategies/D.md,docs/ict/strategies/D.md#why-the-same-day-can-produce-opposite-conclusions,D01-D08,Q01-Q12,X01-X20,V01-V12
+ICT-E,Power of Three,F7,Market,Yes,docs/ict/strategies/E.md,docs/ict/strategies/E.md#from-a-small-range-to-an-expensive-purchase,E01-E08,Q01-Q12,X01-X20,V01-V12
+ICT-F,Breaker block,F6,Limit,Yes,docs/ict/strategies/F.md,docs/ict/strategies/F.md#a-practical-difference-between-two-retests,F01-F08,Q01-Q12,X01-X20,V01-V12
+ICT-G,Turtle Soup,F3,Market,Yes,docs/ict/strategies/G.md,docs/ict/strategies/G.md#one-rushed-entry-and-a-slower-alternative,G01-G08,Q01-Q12,X01-X20,V01-V12
+ICT-H,SMT divergence,F6,Limit,Yes,docs/ict/strategies/H.md,docs/ict/strategies/H.md#check-the-sign-before-looking-at-outcomes,H01-H08,Q01-Q12,X01-X20,V01-V12

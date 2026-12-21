@@ -1,0 +1,58 @@
+id,candidate,reference,focus,source
+CL-A>CASH,CL-A,CASH,Participation versus inactivity,docs/comlucro/STUDY.md#L84
+CL-A>C00,CL-A,C00,Policy versus adapted hourly baseline,docs/comlucro/STUDY.md#L84
+CL-B>CASH,CL-B,CASH,Participation versus inactivity,docs/comlucro/STUDY.md#L84
+CL-B>C00,CL-B,C00,Policy versus adapted hourly baseline,docs/comlucro/STUDY.md#L84
+CL-C>CASH,CL-C,CASH,Participation versus inactivity,docs/comlucro/STUDY.md#L84
+CL-C>C00,CL-C,C00,Policy versus adapted hourly baseline,docs/comlucro/STUDY.md#L84
+JEA-A>CASH,JEA-A,CASH,Participation versus inactivity,docs/jeafx/STUDY.md#L105
+JEA-A>C00,JEA-A,C00,Policy versus adapted hourly baseline,docs/jeafx/STUDY.md#L105
+JEA-B>CASH,JEA-B,CASH,Participation versus inactivity,docs/jeafx/STUDY.md#L105
+JEA-B>C00,JEA-B,C00,Policy versus adapted hourly baseline,docs/jeafx/STUDY.md#L105
+JEA-B>JEA-A,JEA-B,JEA-A,Wait for a confirmed second base versus the first return,docs/jeafx/STUDY.md#L105
+JEA-C>CASH,JEA-C,CASH,Participation versus inactivity,docs/jeafx/STUDY.md#L105
+JEA-C>C00,JEA-C,C00,Policy versus adapted hourly baseline,docs/jeafx/STUDY.md#L105
+JEA-D>CASH,JEA-D,CASH,Participation versus inactivity,docs/jeafx/STUDY.md#L105
+JEA-D>C00,JEA-D,C00,Policy versus adapted hourly baseline,docs/jeafx/STUDY.md#L105
+IE-A>CASH,IE-A,CASH,Participation versus inactivity,docs/inter-equity/STUDY.md#L92
+IE-A>C00,IE-A,C00,Policy versus adapted hourly baseline,docs/inter-equity/STUDY.md#L92
+IE-A>IE-S,IE-A,IE-S,Require a participation break,docs/inter-equity/STUDY.md#L92
+IE-B>CASH,IE-B,CASH,Participation versus inactivity,docs/inter-equity/STUDY.md#L92
+IE-B>C00,IE-B,C00,Policy versus adapted hourly baseline,docs/inter-equity/STUDY.md#L92
+IE-B>IE-A,IE-B,IE-A,Require an additional defense before the breach,docs/inter-equity/STUDY.md#L92
+IE-C>CASH,IE-C,CASH,Participation versus inactivity,docs/inter-equity/STUDY.md#L92
+IE-C>C00,IE-C,C00,Policy versus adapted hourly baseline,docs/inter-equity/STUDY.md#L92
+IE-C>IE-A,IE-C,IE-A,Wait for the deeper block,docs/inter-equity/STUDY.md#L92
+TM-A>CASH,TM-A,CASH,Participation versus inactivity,docs/trader-mayne/STUDY.md#L84
+TM-A>C00,TM-A,C00,Policy versus adapted hourly baseline,docs/trader-mayne/STUDY.md#L84
+TM-B>CASH,TM-B,CASH,Participation versus inactivity,docs/trader-mayne/STUDY.md#L84
+TM-B>C00,TM-B,C00,Policy versus adapted hourly baseline,docs/trader-mayne/STUDY.md#L84
+TM-B>TM-B50,TM-B,TM-B50,Require the narrower depth band,docs/trader-mayne/STUDY.md#L84
+TM-C>CASH,TM-C,CASH,Participation versus inactivity,docs/trader-mayne/STUDY.md#L84
+TM-C>C00,TM-C,C00,Policy versus adapted hourly baseline,docs/trader-mayne/STUDY.md#L84
+TM-D>CASH,TM-D,CASH,Participation versus inactivity,docs/trader-mayne/STUDY.md#L84
+TM-D>C00,TM-D,C00,Policy versus adapted hourly baseline,docs/trader-mayne/STUDY.md#L84
+TM-E>CASH,TM-E,CASH,Participation versus inactivity,docs/trader-mayne/STUDY.md#L84
+TM-E>C00,TM-E,C00,Policy versus adapted hourly baseline,docs/trader-mayne/STUDY.md#L84
+TM-E>TM-E0,TM-E,TM-E0,Require a separate turn after reclaim,docs/trader-mayne/STUDY.md#L84
+ICT-A>CASH,ICT-A,CASH,Participation versus inactivity,docs/ict/STUDY.md#L74
+ICT-A>C00,ICT-A,C00,Policy versus adapted hourly baseline,docs/ict/STUDY.md#L74
+ICT-A>ICT-A0,ICT-A,ICT-A0,Require body strength and closing location,docs/ict/STUDY.md#L74
+ICT-B>CASH,ICT-B,CASH,Participation versus inactivity,docs/ict/STUDY.md#L74
+ICT-B>C00,ICT-B,C00,Policy versus adapted hourly baseline,docs/ict/STUDY.md#L74
+ICT-B>ICT-B50-ICT,ICT-B,ICT-B50-ICT,Use the retracement rule versus the midpoint,docs/ict/STUDY.md#L74
+ICT-C>CASH,ICT-C,CASH,Participation versus inactivity,docs/ict/STUDY.md#L74
+ICT-C>C00,ICT-C,C00,Policy versus adapted hourly baseline,docs/ict/STUDY.md#L74
+ICT-C>ICT-C+1h,ICT-C,ICT-C+1h,Use the original windows versus one hour later,docs/ict/STUDY.md#L74
+ICT-D>CASH,ICT-D,CASH,Participation versus inactivity,docs/ict/STUDY.md#L74
+ICT-D>C00,ICT-D,C00,Policy versus adapted hourly baseline,docs/ict/STUDY.md#L74
+ICT-E>CASH,ICT-E,CASH,Participation versus inactivity,docs/ict/STUDY.md#L74
+ICT-E>C00,ICT-E,C00,Policy versus adapted hourly baseline,docs/ict/STUDY.md#L74
+ICT-F>CASH,ICT-F,CASH,Participation versus inactivity,docs/ict/STUDY.md#L74
+ICT-F>C00,ICT-F,C00,Policy versus adapted hourly baseline,docs/ict/STUDY.md#L74
+ICT-G>CASH,ICT-G,CASH,Participation versus inactivity,docs/ict/STUDY.md#L74
+ICT-G>C00,ICT-G,C00,Policy versus adapted hourly baseline,docs/ict/STUDY.md#L74
+ICT-G>ICT-G-return,ICT-G,ICT-G-return,Act during the breach versus waiting for recovery,docs/ict/STUDY.md#L74
+ICT-H>CASH,ICT-H,CASH,Participation versus inactivity,docs/ict/STUDY.md#L74
+ICT-H>C00,ICT-H,C00,Policy versus adapted hourly baseline,docs/ict/STUDY.md#L74
+ICT-H>ICT-A,ICT-H,ICT-A,Require timely peer disagreement,docs/ict/STUDY.md#L74

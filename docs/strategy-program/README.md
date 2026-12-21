@@ -1,6 +1,8 @@
 # Forex Demo Lab · the 23-strategy program
 
-**21 December 2026 · Planning only · 0 of 36 proposed sprints complete**
+**21 December 2026 · Phase 0 · 1 of 36 sprints complete · G0 pending**
+
+[Sprint 01 froze the inventory](s01/README.md) for all 23 policies, the control accounts and 57 directed questions. [Three rule conflicts](s01/README.md#open-issues-for-s02) await S02 review.
 
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
@@ -59,4 +61,4 @@ The first useful demonstration is **JEA-A, CASH and C00 on an invented tape**. R
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Begin with [S01](ROADMAP.md#phase-0--scope-and-specifications) when implementation is commissioned. The sprint identifiers belong only to this plan. This planning change does not mark S01 or a historical research gate as passed.
+Next in [Phase 0](ROADMAP.md#phase-0--scope-and-specifications) is S02 specification review. S03 is a separate metadata-only review. Neither has started. The sprint identifiers belong only to this program.
