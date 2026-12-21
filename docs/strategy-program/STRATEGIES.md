@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). Six candidates have passed synthetic checks and 17 remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). Eight candidates have passed synthetic checks and 15 remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -116,10 +116,14 @@ The [S13 weekly record](s13/CONTRACT.md#weekly-change-and-market-retest) verifie
 
 ### [TM-D · M5 displacement and midpoint](../trader-mayne/strategies/D.md) · TM/D01–D08
 
+The [S15 Mayne path](s15/CONTRACT.md#mayne-origin-and-gap-clock) separates the first contact, the break and the third candle. The [timing comparison](s15/CONTRACT.md#timing-comparisons-and-settlement) isolates the earlier gap and the later near edge.
+
 - Use the common H4 block and the first in-zone M5 contact V. Reject a break on V. Require the first crossing close in the next six bars to pass Mayne strength. Freeze the adverse extreme through the bar before the break. Both the break and its immediate successor must hold it. On the successor's publication rest at the three-bar gap midpoint for six M5 buckets. Protect beyond the frozen extreme and retain H4 T.
 - Reject a weak first crossing despite later strength, a zero median or a wick tie at the gap. The 1360–1481 gap gives 1420 for a buy. The reflected 1519–1640 gap gives 1580 for a sale. Compare earliest activation with CL-C and ICT-A on an aligned synthetic break.
 
 ### [ICT-B · Optimal Trade Entry](../ict/strategies/B.md) · ICT/B01–B08
+
+The [S15 endpoint path](s15/CONTRACT.md#ict-endpoint-path) preserves the first V. The [matched accounts](s15/CONTRACT.md#four-independent-fill-outcomes) use independent limits and costs.
 
 - From 08:30 use the first M5 close through K ending by 10:30. Require a valid opening side and ICT strength. Freeze U from J's center through the preceding bar and V on the break. Require the break to hold U. Measure 62% back from V, round directionally, retain the 62–79% band and check all bids after the first V. Protect beyond U. Gap and raid are optional.
 - U/V of 1180/1410 produce 1267. The mirror produces 1733. Reject a premature return inside the break candle or a rounded level outside the band. Compare to the independently priced midpoint control, including a path that reaches only the midpoint.

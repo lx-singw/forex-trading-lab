@@ -1,0 +1,73 @@
+variant,obligation,test
+TM/D01/01,aggregate consecutive M5 triples,shift.ShiftTests.test_d01_same_raw_triples_as_m15
+TM/D01/02,match all four M15 OHLC and boundaries,shift.ShiftTests.test_d01_same_raw_triples_as_m15
+TM/D02/01,V closes above K rejects,shift.ShiftTests.test_d02_visit_break_consumes
+TM/D02/02,later break cannot rescue,shift.ShiftTests.test_d02_visit_break_consumes
+TM/D03/01,weak first qualifying close consumes,shift.ShiftTests.test_d03_weak_first_consumes
+TM/D03/02,ignore later strong displacement,shift.ShiftTests.test_d03_weak_first_consumes
+TM/D04/01,median 10 body 170 range 210 passes size and share,shift.ShiftTests.test_d04_body_and_close
+TM/D04/02,close 1500 high 1530 passes location,shift.ShiftTests.test_d04_body_and_close
+TM/D05/01,zero median of ten bodies rejects,shift.ShiftTests.test_d05_zero_median_or_range
+TM/D05/02,nonpositive range rejects,shift.ShiftTests.test_d05_zero_median_or_range
+TM/D06/01,N low 1360 equals P high no gap,shift.ShiftTests.test_d06_gap_finality
+TM/D06/02,N low 1480 midpoint 1420 after N final,shift.ShiftTests.test_d06_gap_finality
+TM/D07/01,odd gap 1360-1481 buy rounds down 1420,shift.ShiftTests.test_d07_odd_gap_both_sides
+TM/D07/02,reflected gap 1519-1640 sell rounds up 1580,shift.ShiftTests.test_d07_odd_gap_both_sides
+TM/D08/01,M equals Y invalid,shift.ShiftTests.test_d08_extreme_frozen_before_m
+TM/D08/02,N below Y invalid,shift.ShiftTests.test_d08_extreme_frozen_before_m
+TM/D08/03,later gap cannot repair,shift.ShiftTests.test_d08_extreme_frozen_before_m
+ICT/B01/01,first strong break without raid can qualify,ote.PathTests.test_b01_neither_raid_nor_gap_required
+ICT/B01/02,no gap required unlike ICT-A,ote.PathTests.test_b01_neither_raid_nor_gap_required
+ICT/B02/01,K wick neutral before crossing close,morning.MorningTests.test_b02_wick_does_not_consume_but_first_crossing_does
+ICT/B02/02,first crossing close opening beyond K fails,morning.MorningTests.test_b02_wick_does_not_consume_but_first_crossing_does
+ICT/B03/01,M retouches U before V rejects despite endpoint order,morning.MorningTests.test_b03_retouch_u_inside_m
+ICT/B04/01,U 1180 V 1410 buy 1267,morning.MorningTests.test_b04_directional_rounding_from_fixed_wicks
+ICT/B04/02,U 1820 V 1590 sell 1733,morning.MorningTests.test_b04_directional_rounding_from_fixed_wicks
+ICT/B05/01,tiny leg rounds to origin rejects,morning.MorningTests.test_b05_no_clamp_after_rounding
+ICT/B05/02,rounds outside interval rejects,morning.MorningTests.test_b05_no_clamp_after_rounding
+ICT/B05/03,no clamping or new depth,morning.MorningTests.test_b05_no_clamp_after_rounding
+ICT/B06/01,X reached after first V within M already spent,morning.MorningTests.test_b06_first_v_return_spends_without_reset
+ICT/B06/02,second V cannot reset,morning.MorningTests.test_b06_first_v_return_spends_without_reset
+ICT/B07/01,V extended after M leaves ICT-B fixed,ote.PathTests.test_b07_later_extension_then_lowest_ask_1280
+ICT/B07/02,midpoint reached but 62% missed,ote.PathTests.test_b07_later_extension_then_lowest_ask_1280
+ICT/B07/03,ICT-B50-ICT own fill and risk,ote.PathTests.test_b07_later_extension_then_lowest_ask_1280
+ICT/B08/01,ICT-B50-ICT same leg midpoint without OTE band,morning.MorningTests.test_b08_half_same_move_independent_depth_and_spend
+ICT/B08/02,exclude unrelated TM-B50 filter,morning.MorningTests.test_b08_half_same_move_independent_depth_and_spend
+TM/G04/01,right neighbor ends at J open,map.MapTests.test_g04_freeze_before_j
+TM/G04/02,publication after J too late,map.MapTests.test_g04_freeze_before_j
+TM/G04/03,no revision,map.MapTests.test_g04_freeze_before_j
+TM/G05/01,wick above H without earlier close,map.MapTests.test_g05_wick_spends_freshness_only
+TM/G05/02,structural reference possible,map.MapTests.test_g05_wick_spends_freshness_only
+TM/G05/03,untouched target spent,map.MapTests.test_g05_wick_spends_freshness_only
+TM/G06/01,J opens past H,map.MapTests.test_g06_first_strict_crossing_spends_h
+TM/G06/02,close equal H,map.MapTests.test_g06_first_strict_crossing_spends_h
+TM/G06/03,block never cleared,map.MapTests.test_g06_first_strict_crossing_spends_h
+TM/G06/04,all reject,map.MapTests.test_g06_first_strict_crossing_spends_h
+TM/G07/01,two prior down candles,map.MapTests.test_g07_last_opposing_candle_no_fallback
+TM/G07/02,last qualifier from R,map.MapTests.test_g07_last_opposing_candle_no_fallback
+TM/G07/03,no fallback after location failure,map.MapTests.test_g07_last_opposing_candle_no_fallback
+TM/G08/01,T centered J+5 in time,map.MapTests.test_g08_last_allowed_target_center
+TM/G08/02,J+6 too late,map.MapTests.test_g08_last_allowed_target_center
+TM/G09/01,return to b while T neighbor forms,map.MapTests.test_g09_return_through_target_proof
+TM/G09/02,buy area already spent,map.MapTests.test_g09_return_through_target_proof
+TM/G10/01,midpoint touch rejects,map.MapTests.test_g10_midpoint_and_objective_contact
+TM/G10/02,T touched before return rejects,map.MapTests.test_g10_midpoint_and_objective_contact
+TM/G11/01,exact 48 hours since T,map.MapTests.test_g11_deadlines_precede_prices
+TM/G11/02,scheduled break,map.MapTests.test_g11_deadlines_precede_prices
+TM/G11/03,distinct expiry reasons without extension,map.MapTests.test_g11_deadlines_precede_prices
+TM/G12/01,preceding reference publishes one second into candidate,shift.ShiftTests.test_g12_close_only_fixed_ten
+TM/G12/02,count fixed ten only on completed evidence,shift.ShiftTests.test_g12_close_only_fixed_ten
+ICT/Q05/01,right neighbor ends 08:30,morning.MorningTests.test_q05_cutoff_is_strict_for_the_whole_window
+ICT/Q05/02,exclude from 08:30 snapshot,morning.MorningTests.test_q05_cutoff_is_strict_for_the_whole_window
+ICT/Q07/01,latest J lacks K,morning.MorningTests.test_q07_unmatched_latest_j_cannot_resurrect_an_older_pair
+ICT/Q07/02,no fallback to older pair,morning.MorningTests.test_q07_unmatched_latest_j_cannot_resurrect_an_older_pair
+ICT/Q07/03,morning routes end,morning.MorningTests.test_q07_unmatched_latest_j_cannot_resurrect_an_older_pair
+ICT/Q07/04,C D E independent,morning.MorningTests.test_q07_unmatched_latest_j_cannot_resurrect_an_older_pair
+ICT/Q08/01,pre-open bid through J invalidates,morning.MorningTests.test_q08_integrity_uses_unpublished_pre_open_quotes
+ICT/Q08/02,unpublished bucket pivot unavailable,morning.MorningTests.test_q08_integrity_uses_unpublished_pre_open_quotes
+ICT/Q09/01,final comparison body published after M begins,morning.MorningTests.test_q09_fixed_ten_include_late_predecessor
+ICT/Q09/02,use fixed ten known at evaluation,morning.MorningTests.test_q09_fixed_ten_include_late_predecessor
+ICT/Q09/03,no sample shift,morning.MorningTests.test_q09_fixed_ten_include_late_predecessor
+ICT/Q10/01,median 40 body 80 quartile equality passes,morning.MorningTests.test_q10_body_and_close_boundaries
+ICT/Q10/02,body 79 fails,morning.MorningTests.test_q10_body_and_close_boundaries
+ICT/Q10/03,zero median fails,morning.MorningTests.test_q10_body_and_close_boundaries

@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S14 complete](strategy-program/s14/README.md). CL-A and CL-B passed the synthetic gap and equal exit checks. S15 covers TM-D, ICT-B and the B50-ICT control. Historical comparison remains blocked.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S15 complete](strategy-program/s15/README.md). TM-D, ICT-B and B50-ICT passed gap timing, endpoint and rounding checks on invented inputs. S16 covers IE-A, IE-B, IE-C and IE-S. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.
