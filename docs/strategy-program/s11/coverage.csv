@@ -1,0 +1,42 @@
+variant,obligation,test
+JEA/A01/01,H4 separation then delay at 1280/1290,direct.DirectTests.test_a01_context_and_readiness
+JEA/A01/02,H4 demand buy L 1080 stop 979 target D1 supply 1600,direct.DirectTests.test_a01_context_and_readiness
+JEA/A02/01,ten-tick spread short bid 1320 ask stop 1431 target 810,direct.DirectTests.test_a02_short_mirror
+JEA/A02/02,recompute 111-tick risk,direct.DirectTests.test_a02_short_mirror
+JEA/A03/01,bid visit 1080/1090,direct.DirectTests.test_a03_continuous_visit
+JEA/A03/02,1072/1082 unfilled,direct.DirectTests.test_a03_continuous_visit
+JEA/A03/03,1070/1080 only buy fill,direct.DirectTests.test_a03_continuous_visit
+JEA/A04/01,visit 1080/1090,direct.DirectTests.test_a04_no_second_visit
+JEA/A04/02,1081/1091 spends visit,direct.DirectTests.test_a04_no_second_visit
+JEA/A04/03,1050/1060 cannot fill later,direct.DirectTests.test_a04_no_second_visit
+JEA/A05/01,processing visit retires before activation,direct.DirectTests.test_a05_commitment_changes_priority
+JEA/A05/02,committed jump fills and stops on same quote,direct.DirectTests.test_a05_commitment_changes_priority
+JEA/A06/01,no visit expires,direct.DirectTests.test_a06_expiry_and_vetoes
+JEA/A06/02,first visit at expiry too late,direct.DirectTests.test_a06_expiry_and_vetoes
+JEA/A06/03,target before visit retires,direct.DirectTests.test_a06_expiry_and_vetoes
+JEA/A06/04,spread improvement cannot undo rejection,direct.DirectTests.test_a06_expiry_and_vetoes
+JEA/G03/01,K and P just before departure,zones.ZoneTests.test_g03_strict_snapshot
+JEA/G03/02,tie,zones.ZoneTests.test_g03_strict_snapshot
+JEA/G03/03,just after,zones.ZoneTests.test_g03_strict_snapshot
+JEA/G03/04,newest eligible P frozen strictly before,zones.ZoneTests.test_g03_strict_snapshot
+JEA/G04/01,wick through K,zones.ZoneTests.test_g04_first_close
+JEA/G04/02,equal close,zones.ZoneTests.test_g04_first_close
+JEA/G04/03,one tick beyond,zones.ZoneTests.test_g04_first_close
+JEA/G04/04,earlier break spends continuation,zones.ZoneTests.test_g04_first_close
+JEA/G05/01,zero shared width,zones.ZoneTests.test_g05_shared_width_and_launch
+JEA/G05/02,one tick shared,zones.ZoneTests.test_g05_shared_width_and_launch
+JEA/G05/03,positive-range doji,zones.ZoneTests.test_g05_shared_width_and_launch
+JEA/G05/04,outside departure rejected,zones.ZoneTests.test_g05_shared_width_and_launch
+JEA/G06/01,body W minus one vs W,zones.ZoneTests.test_g06_departure_and_separation
+JEA/G06/02,separation overlaps,zones.ZoneTests.test_g06_departure_and_separation
+JEA/G06/03,touches,zones.ZoneTests.test_g06_departure_and_separation
+JEA/G06/04,clears by one tick,zones.ZoneTests.test_g06_departure_and_separation
+JEA/G07/01,open range partial approach remains fresh,zones.ZoneTests.test_g07_touch_before_publication
+JEA/G07/02,base touch before publication spends,zones.ZoneTests.test_g07_touch_before_publication
+JEA/G08/01,multiple fresh targets,zones.ZoneTests.test_g08_opposite_target_before_room
+JEA/G08/02,edge tie,zones.ZoneTests.test_g08_opposite_target_before_room
+JEA/G08/03,nearest fails room while farther passes,zones.ZoneTests.test_g08_opposite_target_before_room
+JEA/G08/04,nearest consumed before selection,zones.ZoneTests.test_g08_opposite_target_before_room
+JEA/X05/01,900/915 gap,direct.DirectTests.test_x05_gap_exceeds_planned_loss
+JEA/X05/02,fill 1080 then stop 898,direct.DirectTests.test_x05_gap_exceeds_planned_loss
+JEA/X05/03,base 0.22 net -41.58 exceeds planned loss 24.20,direct.DirectTests.test_x05_gap_exceeds_planned_loss

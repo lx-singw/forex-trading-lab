@@ -4,7 +4,7 @@
 
 **All previous projects are parked, including Tori.** This is a read-only inventory of the committed lab at `343f1a0ba`. Leave the unfinished [Sprint 247 work](PARKED.md) untouched in place. The proposed program can compare a fixed rule through a new, isolated adapter when its inputs, timing and economics can be verified. Do not run an older study, amend its budget, unlock a fixture-only runner, complete its backlog or wait for it to progress. If a comparison would require that work, show it as unavailable and explain why.
 
-**21 December 2026 · [S10 verified CASH and frozen C00 on invented inputs](s10/README.md).** See the [native and adapted traces](s10/RECONCILIATION.md), including the three archived floating-point exceptions. Historical eligibility is unchanged.
+**21 December 2026 · [S10 verified CASH and frozen C00 on invented inputs](s10/README.md).** See the [native and adapted traces](s10/RECONCILIATION.md), including the three archived floating-point exceptions. [S11](s11/CONTRACT.md#c00-bridge-to-the-frozen-reference) reconciled both controls alongside JEA-A. Historical eligibility is unchanged.
 
 ## What the comparison should answer
 

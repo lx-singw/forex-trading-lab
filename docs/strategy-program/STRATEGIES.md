@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. All items are planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). The other 22 strategy implementations remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Formal acceptance is still pending for every source case.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers the 13 assigned JEA cases. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -69,6 +69,8 @@ The family describes the final entry sequence. Each proposal retains its own cha
 **Rest at a newly formed area before its first return.** Share detection of first contact and executable touches. Keep formation geometry and cancellation rules separate.
 
 ### [JEA-A · Direct H4 entry](../jeafx/strategies/A.md) · JEA/A01–A06
+
+The [S11 acceptance record](s11/CONTRACT.md) traces the original key through both costs, a missed visit, a gap and recovery. Pairing with JEA-B remains due at S13.
 
 - Publish the H4 base after separation and lock the nearest fresh D1 opposing zone. Before any return, activate at the near boundary. Protect beyond the whole base. The order gets one continuous bid visit. A return before activation or exit from the interval without a fill consumes it.
 - Prove that bids/asks 1080/1090, 1072/1082, 1070/1080 fill a buy at 1080 only on the third quote. A bounce to 1081/1091 immediately after the first quote cancels it. Reconcile stop 979 and objective 1600. Preserve that same parent for JEA-B even if A has already exited.

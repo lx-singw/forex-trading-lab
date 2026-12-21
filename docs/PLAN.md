@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**21 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 2, P23-S10 complete](strategy-program/s10/README.md). S11 compares JEA-A with CASH and adapted C00 on invented inputs and addresses G2. Historical comparison remains blocked.
+**21 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 2 closed at P23-S11](strategy-program/s11/README.md). G2 passed for six synthetic paths. Phase 3 starts with ICT-C and its delayed control in S12. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.

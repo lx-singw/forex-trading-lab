@@ -1,6 +1,6 @@
 # Forex Demo Lab · the 23-strategy program
 
-**21 December 2026 · Phase 2 · 10 of 36 sprints complete · G0 and G1 passed for offline work**
+**21 December 2026 · Phase 2 closed · 11 of 36 sprints complete · G0, G1 and G2 passed for offline work**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
@@ -18,7 +18,9 @@
 
 [Sprint 09 closed Phase 1](s09/README.md). The [G1 review](s09/G1.md) confirmed recovery across 100 process interruptions and exact agreement across three replay schedules for all 78 postings. The [recovery contract](s09/CONTRACT.md) and [verification map](s09/coverage.csv) cover 17 cases and 93 variants.
 
-[Sprint 10 implemented CASH and C00](s10/README.md). The [reference contract](s10/CONTRACT.md) and [reconciliation](s10/RECONCILIATION.md) document the frozen tick behaviour, four invented cells, common adaptations and binary arithmetic exceptions. G2 remains pending.
+[Sprint 10 implemented CASH and C00](s10/README.md). The [reference contract](s10/CONTRACT.md) and [reconciliation](s10/RECONCILIATION.md) document the frozen tick behaviour, four invented cells, common adaptations and binary arithmetic exceptions.
+
+[Sprint 11 closed Phase 2](s11/README.md). The [G2 review](s11/G2.md) accepted JEA-A, CASH and C00 under both costs on the same invented inputs. The [hand trace](s11/CONTRACT.md) reconciles a bid-only miss, a gap loss, 18 daily closes and recovery. The [verification map](s11/coverage.csv) covers 13 source cases and 41 variants.
 
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
@@ -68,7 +70,7 @@ Twenty-three separate projects would repeat the hardest accounting and timing wo
 | F7 · Expansion after recovery | 2 | JEA-C, ICT-E | S23 |
 | F8 · Failed larger area and opposite retest | 1 | TM-C | S24 |
 
-The first useful demonstration is **JEA-A, CASH and C00 on an invented tape**. Review the first missed limit, a losing gap, all costs and a restart before multiplying the number of rules. Then prove why the three superficially similar range trades TM-E, ICT-D and ICT-E disagree on the very same price path. Complete all 23 before any performance-led selection.
+The [first demonstration](s11/README.md) covers JEA-A, CASH and C00 on an invented tape. Later family checks must prove why the three superficially similar range trades TM-E, ICT-D and ICT-E disagree on the very same price path. Complete all 23 before any performance-led selection.
 
 ## What success looks like
 
@@ -77,4 +79,4 @@ The first useful demonstration is **JEA-A, CASH and C00 on an invented tape**. R
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 2, S11](ROADMAP.md#phase-2--first-complete-comparison). Implement JEA-A and reconcile six invented account paths for G2. The sprint identifiers belong only to this program.
+Next is [Phase 3, S12](ROADMAP.md#phase-3--complete-the-eight-families). Implement ICT-C and its delayed C+1h comparison on invented inputs. The sprint identifiers belong only to this program.

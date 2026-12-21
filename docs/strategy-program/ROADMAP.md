@@ -40,7 +40,7 @@ These are functions to assign, not assumed staff. Use a different reviewer for d
 
 ## Phase 2 · First complete comparison
 
-**21 December 2026 · [Sprint 10 complete](s10/README.md).** Four synthetic control cells reconciled, including [native and adapted behaviour](s10/RECONCILIATION.md). G2 remains pending for S11.
+**Closed 21 December 2026 at [Sprint 11](s11/README.md).** [Sprint 10](s10/README.md) reconciled the [native and adapted controls](s10/RECONCILIATION.md). [G2 passed](s11/G2.md) with JEA-A and both controls under two costs. All six synthetic accounts reconciled through restart.
 
 | Sprint | Lead | Needs | Deliverable and demonstration |
 | --- | --- | --- | --- |
@@ -98,8 +98,8 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. S11 adds JEA-A to [CASH and C00](s10/README.md) for the first six-path invented demonstration and G2 review. After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
+- **Next work**. Phase 3 starts with S12, ICT-C and delayed C+1h. [G2](s11/G2.md) also clears the prerequisites for S13, S14, S16, S18, S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
-- **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. Reforecast at S04, S11 and S27 using actual cycle time, rework and measured replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
+- **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. The [S11 capacity review](s11/G2.md#review-findings-and-capacity) measured about 521 in-memory account deliveries per second and 44 including a journal restart per cell. Reforecast at S27 using actual cycle time, rework and replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.
 - **Closure**. Use [the sprint record](RECORDS.md) at every increment, including blocked work. Record review, issues, verification and residual risk, then commit intended changes and push to main under project rules. Preserve paused work at every step.

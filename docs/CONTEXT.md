@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **21 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-S10 complete](strategy-program/s10/README.md). Four synthetic CASH and C00 cells reconciled. S11 adds JEA-A and addresses G2. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-S11 closed Phase 2](strategy-program/s11/README.md). Six synthetic JEA-A, CASH and C00 paths passed G2. S12 covers ICT-C and delayed C+1h. No market access or trading is authorized by this handoff.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's
