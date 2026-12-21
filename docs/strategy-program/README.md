@@ -1,6 +1,6 @@
 # Forex Demo Lab · the 23-strategy program
 
-**21 December 2026 · Phase 1 · 5 of 36 sprints complete · G0 passed for definitions · G1 pending**
+**21 December 2026 · Phase 1 · 6 of 36 sprints complete · G0 passed for definitions · G1 pending**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
@@ -9,6 +9,8 @@
 [Sprint 04 established 50 synthetic scenarios](s04/README.md), including [hand-posted account ledgers](s04/WITNESSES.md). All 356 source cases have future test or audit assignments. The harness detected a deliberately wrong cash balance. Simulator acceptance is pending.
 
 [Sprint 05 implemented the offline sequencer](s05/README.md). The [input contract](s05/CONTRACT.md) defines event identities, clock order, finality and replay fingerprints. Only the built-in invented demonstration is admitted.
+
+[Sprint 06 added causal calendars, bars and pivots](s06/README.md). All 50 synthetic tests passed. The [verification map](s06/coverage.csv) links the 19 assigned source cases and their 66 variants to named tests.
 
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
@@ -67,4 +69,4 @@ The first useful demonstration is **JEA-A, CASH and C00 on an invented tape**. R
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 1, S06](ROADMAP.md#phase-1--common-simulation-foundations). Build calendars, bars and pivots using only evidence available at each publication. S06 has not started. The sprint identifiers belong only to this program.
+Next is [Phase 1, S07](ROADMAP.md#phase-1--common-simulation-foundations). Reconcile exact money, margin, position size, reservations, rollover, drawdown and pause rules against the hand-posted ledgers. The sprint identifiers belong only to this program.

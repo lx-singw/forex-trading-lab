@@ -1,0 +1,67 @@
+variant,obligation,test
+CL/S01/01,reveal each bar,pipeline.PipelineTests.test_each_prefix_and_last_neighbor_change
+CL/S01/02,alter second right neighbor,pivots.PivotTests.test_s04_late_finality_and_changed_suffix
+CL/S01/03,two final neighbors required,pipeline.PipelineTests.test_each_prefix_and_last_neighbor_change
+CL/S02/01,equal high,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+CL/S02/02,equal low,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+CL/S02/03,dual extreme,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+CL/S02/04,unordered last four,pivots.StructureTests.test_last_four_keep_center_order
+CL/S02/05,preserve rejection reason,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+CL/S03/01,wick only,pivots.StructureTests.test_cl_close_only_mirrored
+CL/S03/02,no closing break,pivots.StructureTests.test_cl_close_only_mirrored
+CL/S03/03,equal close at high 1,pivots.StructureTests.test_cl_close_only_mirrored
+CL/S03/04,mirror sells,pivots.StructureTests.test_cl_close_only_mirrored
+CL/S05/01,empty decision hour blocks,chart.GridTests.test_no_partial_or_unexplained_substitutes
+CL/S05/02,weekend cancels unfilled,chart.GridTests.test_partial_session_preserves_prices_and_break
+CL/S05/03,no pattern across break,chart.GridTests.test_partial_session_preserves_prices_and_break
+CL/S11/01,before,chart.GridTests.test_every_observation_once_per_utc_frame
+CL/S11/02,at,chart.GridTests.test_every_observation_once_per_utc_frame
+CL/S11/03,after,chart.GridTests.test_every_observation_once_per_utc_frame
+CL/S11/04,same millisecond distinct sequences,chart.GridTests.test_every_observation_once_per_utc_frame
+CL/S11/05,exactly once across four grids,chart.GridTests.test_every_observation_once_per_utc_frame
+JEA/G01/01,center alone,pivots.PivotTests.test_s04_late_finality_and_changed_suffix
+JEA/G01/02,one and two right neighbors,pivots.PivotTests.test_s04_late_finality_and_changed_suffix
+JEA/G01/03,second neighbor altered,pipeline.PipelineTests.test_each_prefix_and_last_neighbor_change
+JEA/G01/04,no confirmation before final publication,pipeline.PipelineTests.test_each_prefix_and_last_neighbor_change
+JEA/G02/01,equal high,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+JEA/G02/02,equal low,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+JEA/G02/03,dual outside candle,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+JEA/G02/04,consecutive same-type pivots,pivots.StructureTests.test_last_four_keep_center_order
+JEA/G02/05,no reordering latest four,pivots.StructureTests.test_last_four_keep_center_order
+JEA/G09/01,10:10,chart.GridTests.test_every_observation_once_per_utc_frame
+JEA/G09/02,10:15,chart.GridTests.test_every_observation_once_per_utc_frame
+JEA/G09/03,10:30,chart.GridTests.test_every_observation_once_per_utc_frame
+JEA/G09/04,H4 boundary,chart.GridTests.test_every_observation_once_per_utc_frame
+JEA/G09/05,same millisecond distinct events,chart.GridTests.test_every_observation_once_per_utc_frame
+JEA/G09/06,independent M10 M15 H4,chart.GridTests.test_every_observation_once_per_utc_frame
+JEA/G10/01,New York spring and autumn,civil.VenueTests.test_jea_g10_sunday_reopen_and_short_long_weekends
+JEA/G10/02,Sunday open,chart.VenueTests.test_120_complete_weeks_with_no_sunday_stub
+JEA/G10/03,holiday,chart.VenueTests.test_holiday_shortened_and_regular_weeks
+JEA/G10/04,H4 crossing D1 boundary,chart.VenueTests.test_new_york_close_does_not_split_or_leak_a_utc_h4
+JEA/G10/05,D1 and W1 without duplicates or future data,chart.VenueTests.test_holiday_shortened_and_regular_weeks
+JEA/G11/01,scheduled closure preserves valid obligations,chart.GridTests.test_partial_session_preserves_prices_and_break
+JEA/G11/02,partial child,chart.GridTests.test_partial_session_preserves_prices_and_break
+JEA/G11/03,missing quotes,chart.GridTests.test_no_partial_or_unexplained_substitutes
+JEA/G11/04,late revision,chart.GridTests.test_delayed_proof_publishes_once_without_future_prices
+JEA/G11/05,no fabricated bars,chart.GridTests.test_no_partial_or_unexplained_substitutes
+IE/G01/01,second H4 neighbor ended but unpublished before O,pipeline.PipelineTests.test_delayed_h4_publication_cannot_rewrite_origin_or_quarter
+IE/G01/02,late publication cannot rescue origin,pivots.PivotTests.test_ie_origin_and_visits
+IE/G02/01,equal lows,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+IE/G02/02,dual H4 outside candle,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+IE/G02/03,earlier valid pivot still subject to visits,pivots.PivotTests.test_rejected_later_center_cannot_erase_an_earlier_visit
+IE/G12/01,quarter-hour boundary quote belongs to new bucket,pipeline.PipelineTests.test_delayed_h4_publication_cannot_rewrite_origin_or_quarter
+IE/G12/02,no prior pivot use,pipeline.PipelineTests.test_delayed_h4_publication_cannot_rewrite_origin_or_quarter
+TM/G01/01,smaller neighbor plus tied neighbor rejects high,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+TM/G01/02,mirror low,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+TM/G02/01,outside highest and lowest of three,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+TM/G02/02,exclude both labels,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+TM/G03/01,center 40 back eligible with neighbors and publication,pivots.PivotTests.test_eligible_center_lookback
+TM/G03/02,41 excluded,pivots.PivotTests.test_eligible_center_lookback
+TM/V03/01,mismatched London and New York daylight weekends,civil.CivilClockTests.test_tm_v03_independent_offsets_at_both_transitions
+TM/V03/02,independent local schedules and UTC conversions,civil.CivilClockTests.test_tm_v03_independent_offsets_at_both_transitions
+ICT/Q04/01,New York 10:00 on 5 and 12 March 2026,civil.CivilClockTests.test_ict_q04_new_york_london_and_johannesburg
+ICT/Q04/02,UTC 15:00 then 14:00,civil.CivilClockTests.test_ict_q04_new_york_london_and_johannesburg
+ICT/Q04/03,Johannesburg 17:00 then 16:00,civil.CivilClockTests.test_ict_q04_new_york_london_and_johannesburg
+ICT/Q06/01,equal highs,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+ICT/Q06/02,dual outside candle,pivots.PivotTests.test_neighbor_ties_and_outside_candles
+ICT/Q06/03,exclude ambiguous center,pivots.PivotTests.test_neighbor_ties_and_outside_candles
