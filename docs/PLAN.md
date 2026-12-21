@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**21 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S12 complete](strategy-program/s12/README.md). ICT-C and delayed C+1h passed their synthetic checks. S13 covers JEA-B and JEA-D. Historical comparison remains blocked.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S13 complete](strategy-program/s13/README.md). JEA-A and JEA-B were compared on common H4 origins. JEA-D passed its separate weekly checks. S14 covers CL-A and CL-B. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.

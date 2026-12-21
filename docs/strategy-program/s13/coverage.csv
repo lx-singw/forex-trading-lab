@@ -1,0 +1,46 @@
+variant,obligation,test
+JEA/B01/01,same H4 parent M15 break 06:30 separation through 07:00,pair.PairTests.test_b01_common_origin_and_costs
+JEA/B01/02,no contact fill,pair.PairTests.test_b01_common_origin_and_costs
+JEA/B01/03,post-publication L 1100 stop 1029 target 1600,pair.PairTests.test_b01_common_origin_and_costs
+JEA/B02/01,"k 1260 retest only new M15 area [1300,1370]",pair.PairTests.test_b02_reflected_ask_translations
+JEA/B02/02,bid 1300 ask stop 1381 target 810,pair.PairTests.test_b02_reflected_ask_translations
+JEA/B03/01,freeze pre-t publications,child.ChildTests.test_b03_frozen_pair
+JEA/B03/02,pivot confirmed during t excluded,child.ChildTests.test_b03_frozen_pair
+JEA/B03/03,pivot pending at t start excluded,child.ChildTests.test_b03_frozen_pair
+JEA/B04/01,break on t rejects,child.ChildTests.test_b04_first_break_clock
+JEA/B04/02,t+1 lacks base,child.ChildTests.test_b04_first_break_clock
+JEA/B04/03,t+2 eligible for separation,child.ChildTests.test_b04_first_break_clock
+JEA/B04/04,t+8 eligible for separation,child.ChildTests.test_b04_first_break_clock
+JEA/B04/05,t+9 late,child.ChildTests.test_b04_first_break_clock
+JEA/B05/01,base misses H4 by tick,child.ChildTests.test_b05_overlap_and_first_failure
+JEA/B05/02,point overlap only,child.ChildTests.test_b05_overlap_and_first_failure
+JEA/B05/03,e touches base,child.ChildTests.test_b05_overlap_and_first_failure
+JEA/B05/04,first close past k consumes without replacement,child.ChildTests.test_b05_overlap_and_first_failure
+JEA/B06/01,JEA-A already exposed with JEA-B absent,pair.PairTests.test_b06_a_loss_before_b_ready
+JEA/B06/02,JEA-B waiting,pair.PairTests.test_b06_a_loss_before_b_ready
+JEA/B06/03,superseding H4,pair.PairTests.test_b06_superseded_monitor_still_records_return
+JEA/B06/04,retain original parents and independent first visits,pair.PairTests.test_b06_superseded_monitor_still_records_return
+JEA/D01/01,"D1 [1050,1160] k 1240 H4 at 12:00:01",week.WeeklyTests.test_d01_weekly_to_first_contiguous_hour
+JEA/D01/02,exclude H1 12:00 in progress,week.WeeklyTests.test_d01_weekly_to_first_contiguous_hour
+JEA/D01/03,H1 13:00 hold buy 1282 stop 1049 target 2100,week.WeeklyTests.test_d01_weekly_to_first_contiguous_hour
+JEA/D02/01,"D1 [1840,1950] k 1760",week.WeeklyTests.test_d02_short_uses_ask_protection_and_target
+JEA/D02/02,sell 1728 stop 1961 target 910,week.WeeklyTests.test_d02_short_uses_ask_protection_and_target
+JEA/D02/03,gross risk 233 ticks,week.WeeklyTests.test_d02_short_uses_ask_protection_and_target
+JEA/D03/01,Friday revision invalidates affected comparison,week.WeeklyTests.test_d03_incomplete_and_revised_week
+JEA/D03/02,incomplete week blocks selection,week.WeeklyTests.test_d03_incomplete_and_revised_week
+JEA/D03/03,publication past reopening cannot backdate,week.WeeklyTests.test_d03_reopening_is_exclusive
+JEA/D04/01,first two weekly IDs share unvisited D1 origin,week.WeeklyTests.test_d04_repeat_review_single_use_origin
+JEA/D04/02,contact spends origin,week.WeeklyTests.test_d04_repeat_review_single_use_origin
+JEA/D04/03,third review cannot refresh,week.WeeklyTests.test_d04_repeat_review_single_use_origin
+JEA/D05/01,H4 sixth bar eligible,week.WeeklyTests.test_d05_six_turns_four_hours
+JEA/D05/02,seventh too late,week.WeeklyTests.test_d05_six_turns_four_hours
+JEA/D05/03,H1 touch before publication lost,week.WeeklyTests.test_d05_missed_and_failed_retest
+JEA/D05/04,failed first hold final despite later success,week.WeeklyTests.test_d05_missed_and_failed_retest
+JEA/D06/01,exact 3R passes room,week.WeeklyTests.test_d06_slipped_room_cutoff
+JEA/D06/02,one tick short fails,week.WeeklyTests.test_d06_slipped_room_cutoff
+JEA/D06/03,slippage changes room at entry,week.WeeklyTests.test_d06_slipped_room_cutoff
+JEA/D06/04,no exit just for 3R,week.WeeklyTests.test_d06_weekend_reopening_and_no_automatic_3r
+JEA/D06/05,weekend financing and reopening protection,week.WeeklyTests.test_d06_weekend_reopening_and_no_automatic_3r
+JEA/X11/01,Wednesday triple base 0.10 long debit 0.90 once,week.WeeklyTests.test_x11_exact_carry_and_cash
+JEA/X11/02,target net +80.20,week.WeeklyTests.test_x11_exact_carry_and_cash
+JEA/X11/03,normal stop -25.10,week.WeeklyTests.test_x11_exact_carry_and_cash

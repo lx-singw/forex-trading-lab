@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). The other 21 candidate implementations remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). Four candidates have passed synthetic checks and 19 remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers the 13 assigned JEA cases and [S12](s12/coverage.csv) covers 12 ICT cases. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -70,7 +70,7 @@ The family describes the final entry sequence. Each proposal retains its own cha
 
 ### [JEA-A · Direct H4 entry](../jeafx/strategies/A.md) · JEA/A01–A06
 
-The [S11 acceptance record](s11/CONTRACT.md) traces the original key through both costs, a missed visit, a gap and recovery. Pairing with JEA-B remains due at S13.
+The [S11 acceptance record](s11/CONTRACT.md) traces the original key through both costs, a missed visit, a gap and recovery. The [S13 comparison](s13/CONTRACT.md#same-h4-opportunity) preserves each original key through both accounts.
 
 - Publish the H4 base after separation and lock the nearest fresh D1 opposing zone. Before any return, activate at the near boundary. Protect beyond the whole base. The order gets one continuous bid visit. A return before activation or exit from the interval without a fill consumes it.
 - Prove that bids/asks 1080/1090, 1072/1082, 1070/1080 fill a buy at 1080 only on the third quote. A bounce to 1081/1091 immediately after the first quote cancels it. Reconcile stop 979 and objective 1600. Preserve that same parent for JEA-B even if A has already exited.
@@ -98,10 +98,14 @@ The [S12 acceptance record](s12/CONTRACT.md) covers all six New York hours, pre-
 
 ### [JEA-B · M15 confirmation and second base](../jeafx/strategies/B.md) · JEA/B01–B06
 
+The [S13 paired account record](s13/CONTRACT.md#independent-funding-and-missed-trades) includes A stopping out before B can act, one-sided fills and independent missed trades.
+
 - Observe JEA-A's first H4 bid contact in M15 bar t. Freeze the opposing pivot before t starts. The first later break must be t+2 through t+8 with a two-bar base beginning no earlier than t, overlapping H4 by at least one tick of width. Require next-bar separation. Rest at the new base for at most four subsequent M15 buckets, first continuous visit only. Protect beyond that base, retain the D1 target.
 - A first break at t+1 consumes the opportunity. A break at t+8 can separate at t+9 within the earlier parent deadline. Expect 1100, 1029 and 1600 on the linked buy. Count every common first visit even when another parent supersedes one branch.
 
 ### [JEA-D · Weekly plan and hourly hold](../jeafx/strategies/D.md) · JEA/D01–D06
+
+The [S13 weekly record](s13/CONTRACT.md#weekly-change-and-market-retest) verifies changing reviews, first retest timing, market room, overnight fees and weekend gap settlement.
 
 - Require complete W1 and final D1 publication before reopening. Freeze the weekly direction, one fresh D1 zone and opposing D1 target. On first contact use the pre-contact H4 pivot and first break in the next six H4 bars. Require the first H1 retest in four eligible hours after publication to close on the intended side. Attempt market in the next contiguous hour, before week end, with 3R room and a stop beyond the daily zone.
 - Publication at 12:00:01 excludes the 12:00 H1 bar. An early retest during the delay or first failed hold ends the attempt. Verify two reviews can share an unused origin, a spent one cannot return, and an open trade survives a new review with financing and weekend gap handling.
