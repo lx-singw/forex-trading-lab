@@ -1,0 +1,94 @@
+variant,obligation,test
+CL/E08/01,10000 reference,latch.LatchTests.test_exact_threshold_and_protected_recovery
+CL/E08/02,9900 latches,latch.LatchTests.test_exact_threshold_and_protected_recovery
+CL/E08/03,9960 recovery,latch.LatchTests.test_exact_threshold_and_protected_recovery
+CL/E08/04,restart,latch.LatchTests.test_exact_threshold_and_protected_recovery
+CL/E08/05,next UTC midnight,latch.LatchTests.test_exact_threshold_and_protected_recovery
+CL/E08/06,protection retained,latch.LatchTests.test_exact_threshold_and_protected_recovery
+CL/E11/01,both sides of activation,crash.CrashTests.test_partials_financing_and_latch
+CL/E11/02,fill,crash.CrashTests.test_partials_financing_and_latch
+CL/E11/03,first partial,crash.CrashTests.test_partials_financing_and_latch
+CL/E11/04,expiry,crash.CrashTests.test_formation_review_visit_and_expiry
+CL/E11/05,financing,crash.CrashTests.test_partials_financing_and_latch
+CL/E11/06,pause,crash.CrashTests.test_partials_financing_and_latch
+CL/E11/07,final exit,crash.CrashTests.test_partials_financing_and_latch
+CL/E11/08,exact subsequent events,equivalence.EquivalenceTests.test_all_ledgers_at_every_boundary
+CL/E12/01,corrupt state,integrity.IntegrityTests.test_truncation_reordering_and_false_seal
+CL/E12/02,wrong rule,integrity.IntegrityTests.test_plan_source_and_revision_bound_before_replay
+CL/E12/03,wrong source,integrity.IntegrityTests.test_plan_source_and_revision_bound_before_replay
+CL/E12/04,conflicting duplicate,failures.FailureTests.test_conflicting_identity_and_crossed_sides
+CL/E12/05,clock reversal,failures.FailureTests.test_clock_faults_while_exposed
+CL/E12/06,retain fault and halt,failures.FailureTests.test_clock_faults_while_exposed
+CL/E13/01,session closure,failures.FailureTests.test_session_close_without_executable_side
+CL/E13/02,missed liquidation,failures.FailureTests.test_session_close_without_executable_side
+CL/E13/03,unresolved margin,failures.FailureTests.test_margin_liability_at_failed_deadline
+CL/E13/04,missing closing side,failures.FailureTests.test_session_close_without_executable_side
+CL/E13/05,liability survives partition,failures.FailureTests.test_session_close_without_executable_side
+JEA/X12/01,10000 reference,latch.LatchTests.test_exact_threshold_and_protected_recovery
+JEA/X12/02,9900 latches and cancels,latch.LatchTests.test_pause_blocks_flat_risk_and_spent_origins
+JEA/X12/03,9970 recovery,latch.LatchTests.test_exact_threshold_and_protected_recovery
+JEA/X12/04,restart,latch.LatchTests.test_exact_threshold_and_protected_recovery
+JEA/X12/05,next UTC date,latch.LatchTests.test_exact_threshold_and_protected_recovery
+JEA/X12/06,no new trade and protection retained,latch.LatchTests.test_pause_blocks_flat_risk_and_spent_origins
+JEA/X14/01,formation,crash.CrashTests.test_formation_review_visit_and_expiry
+JEA/X14/02,review,crash.CrashTests.test_formation_review_visit_and_expiry
+JEA/X14/03,first visit,crash.CrashTests.test_formation_review_visit_and_expiry
+JEA/X14/04,activation,crash.CrashTests.test_activation_fill_protection_and_stop
+JEA/X14/05,trigger,crash.CrashTests.test_activation_fill_protection_and_stop
+JEA/X14/06,pause,crash.CrashTests.test_partials_financing_and_latch
+JEA/X14/07,financing,crash.CrashTests.test_partials_financing_and_latch
+JEA/X14/08,final settlement,crash.CrashTests.test_commit_sync_and_seal
+JEA/X14/09,same events and ledger without rearming,equivalence.EquivalenceTests.test_all_ledgers_at_every_boundary
+JEA/X15/01,broken checkpoint,integrity.IntegrityTests.test_truncation_reordering_and_false_seal
+JEA/X15/02,changed data,integrity.IntegrityTests.test_plan_source_and_revision_bound_before_replay
+JEA/X15/03,clock,integrity.IntegrityTests.test_plan_source_and_revision_bound_before_replay
+JEA/X15/04,cost version,integrity.IntegrityTests.test_plan_source_and_revision_bound_before_replay
+JEA/X15/05,uncertain position,failures.FailureTests.test_missing_or_repriced_exit_with_correct_cash
+JEA/X15/06,refuse and preserve evidence,integrity.IntegrityTests.test_truncation_reordering_and_false_seal
+IE/X11/01,Friday to Monday restart,equivalence.EquivalenceTests.test_weekend_gap
+IE/X11/02,one Friday unit Saturday midnight,equivalence.EquivalenceTests.test_weekend_gap
+IE/X11/03,zero weekend,equivalence.EquivalenceTests.test_weekend_gap
+IE/X11/04,charges once before open,equivalence.EquivalenceTests.test_weekend_gap
+IE/X13/01,open loss latches,equivalence.EquivalenceTests.test_floating_latch_recovery
+IE/X13/02,protection through recovery,equivalence.EquivalenceTests.test_floating_latch_recovery
+IE/X13/03,restart,equivalence.EquivalenceTests.test_floating_latch_recovery
+IE/X13/04,next reference before debit,equivalence.EquivalenceTests.test_floating_latch_recovery
+IE/X16/01,redelivery around fill,equivalence.EquivalenceTests.test_redelivery_through_latch
+IE/X16/02,charge,equivalence.EquivalenceTests.test_redelivery_through_latch
+IE/X16/03,pause,equivalence.EquivalenceTests.test_redelivery_through_latch
+IE/X16/04,stop,equivalence.EquivalenceTests.test_redelivery_through_latch
+IE/X16/05,same cash prices cursor checks quantity and parent state,equivalence.EquivalenceTests.test_redelivery_through_latch
+IE/X17/01,conflicting price,failures.FailureTests.test_conflicting_identity_and_crossed_sides
+IE/X17/02,crossed quote,failures.FailureTests.test_conflicting_identity_and_crossed_sides
+IE/X17/03,corrupt latch,integrity.IntegrityTests.test_changed_live_state_and_recovered_latch
+IE/X17/04,unreconciled fill,failures.FailureTests.test_missing_or_repriced_exit_with_correct_cash
+IE/X17/05,block exposure without reset,failures.FailureTests.test_conflicting_identity_and_crossed_sides
+TM/X15/01,floating loss latches,equivalence.EquivalenceTests.test_floating_latch_recovery
+TM/X15/02,protection through recovery,equivalence.EquivalenceTests.test_floating_latch_recovery
+TM/X15/03,restart across midnight,equivalence.EquivalenceTests.test_floating_latch_recovery
+TM/X15/04,each financing and reset once,equivalence.EquivalenceTests.test_floating_latch_recovery
+TM/X18/01,crash at reservation,crash.CrashTests.test_time_exit_and_unresolved
+TM/X18/02,activation,crash.CrashTests.test_time_exit_and_unresolved
+TM/X18/03,fill,crash.CrashTests.test_time_exit_and_unresolved
+TM/X18/04,charge,crash.CrashTests.test_time_exit_and_unresolved
+TM/X18/05,cutoff,crash.CrashTests.test_time_exit_and_unresolved
+TM/X18/06,exit,crash.CrashTests.test_time_exit_and_unresolved
+TM/X18/07,exact ledger,equivalence.EquivalenceTests.test_all_ledgers_at_every_boundary
+TM/X18/08,conflicting identity blocks exposure,failures.FailureTests.test_conflicting_identity_and_crossed_sides
+ICT/X17/01,restart in processing,failures.FailureTests.test_pending_time_and_expiry_survive
+ICT/X17/02,pending expiry,failures.FailureTests.test_pending_time_and_expiry_survive
+ICT/X17/03,unchanged decision and expiry,failures.FailureTests.test_pending_time_and_expiry_survive
+ICT/X17/04,one reservation,failures.FailureTests.test_pending_time_and_expiry_survive
+ICT/X18/01,restart after fill before exit,equivalence.EquivalenceTests.test_ict_redelivery
+ICT/X18/02,redelivery,equivalence.EquivalenceTests.test_ict_redelivery
+ICT/X18/03,one fill and exit,equivalence.EquivalenceTests.test_ict_redelivery
+ICT/X18/04,fees once,equivalence.EquivalenceTests.test_ict_redelivery
+ICT/X18/05,protection retained,equivalence.EquivalenceTests.test_ict_redelivery
+ICT/X19/01,comparator Wednesday triple,equivalence.EquivalenceTests.test_comparator_carry
+ICT/X19/02,weekend zero,equivalence.EquivalenceTests.test_comparator_carry
+ICT/X19/03,no duplicate reset,equivalence.EquivalenceTests.test_comparator_carry
+ICT/X19/04,retain gap risk,equivalence.EquivalenceTests.test_comparator_carry
+ICT/X20/01,broken clock mapping,failures.FailureTests.test_clock_faults_while_exposed
+ICT/X20/02,missing state,integrity.IntegrityTests.test_truncation_reordering_and_false_seal
+ICT/X20/03,unresolved margin intervention,failures.FailureTests.test_margin_liability_at_failed_deadline
+ICT/X20/04,preserve liabilities and block,failures.FailureTests.test_margin_liability_at_failed_deadline

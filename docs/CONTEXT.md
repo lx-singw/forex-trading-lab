@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **21 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-S08 complete](strategy-program/s08/README.md). Simulated execution matched all 78 postings in 22 synthetic ledgers. S09 covers durable recovery and replay equivalence. G1 remains pending. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-S09 closed Phase 1](strategy-program/s09/README.md). G1 passed with 100 process interruptions and 78 reconciled synthetic postings. S10 covers invented CASH and frozen C00. No market access or trading is authorized by this handoff.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's

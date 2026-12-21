@@ -1,12 +1,12 @@
 # Forex Demo Lab · the 23-strategy program
 
-**21 December 2026 · Phase 1 · 8 of 36 sprints complete · G0 passed for definitions · G1 pending**
+**21 December 2026 · Phase 1 closed · 9 of 36 sprints complete · G0 and G1 passed for offline work**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
 [Sprint 03 reviewed availability, eligibility and exposure](s03/README.md). No source or interval met the evidence requirements. The [coverage matrix](s03/coverage.csv) records 168 blocked core cells and 40 withheld conditional cells. No historical comparison ran.
 
-[Sprint 04 established 50 synthetic scenarios](s04/README.md), including [hand-posted account ledgers](s04/WITNESSES.md). All 356 source cases have future test or audit assignments. The harness detected a deliberately wrong cash balance. Simulator acceptance is pending.
+[Sprint 04 established 50 synthetic scenarios](s04/README.md), including [hand-posted account ledgers](s04/WITNESSES.md). All 356 source cases have test or audit assignments. The harness detected a deliberately wrong cash balance.
 
 [Sprint 05 implemented the offline sequencer](s05/README.md). The [input contract](s05/CONTRACT.md) defines event identities, clock order, finality and replay fingerprints. Only the built-in invented demonstration is admitted.
 
@@ -15,6 +15,8 @@
 [Sprint 07 implemented exact accounting and funding](s07/README.md). All 78 postings matched the independent Sprint 04 ledgers. The [funding contract](s07/CONTRACT.md) describes sizing, margin, reservations, rollover, drawdown and loss pauses. The [verification map](s07/coverage.csv) covers 10 source cases and 45 variants.
 
 [Sprint 08 integrated simulated execution](s08/README.md). The [execution contract](s08/CONTRACT.md) covers market and limit orders, immediate protection, exits and settlement. All 78 synthetic postings matched. The [verification map](s08/coverage.csv) covers 38 source cases and 114 variants.
+
+[Sprint 09 closed Phase 1](s09/README.md). The [G1 review](s09/G1.md) confirmed recovery across 100 process interruptions and exact agreement across three replay schedules for all 78 postings. The [recovery contract](s09/CONTRACT.md) and [verification map](s09/coverage.csv) cover 17 cases and 93 variants.
 
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
@@ -73,4 +75,4 @@ The first useful demonstration is **JEA-A, CASH and C00 on an invented tape**. R
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 1, S09](ROADMAP.md#phase-1--common-simulation-foundations). Test durable recovery at critical transitions, compare replay histories and assess G1. The sprint identifiers belong only to this program.
+Next is [Phase 2, S10](ROADMAP.md#phase-2--first-complete-comparison). Reproduce CASH and the frozen native C00 on invented inputs, then reconcile adaptations. The sprint identifiers belong only to this program.

@@ -2,7 +2,7 @@
 
 [Program](README.md) · [Policy packets](STRATEGIES.md) · [Comparators](COMPARATORS.md) · [Data contract](DATA.md) · [Verification](GATES.md)
 
-**Implementation status.** [Sprint 05](s05/README.md) introduced the [offline package](../../src/forex_demo_lab/program23/__init__.py), isolated tests and separate command for invented data. The [S05 input contract](s05/CONTRACT.md) governs synthetic delivery. [Sprint 06](s06/README.md) added the [calendar and publication contract](s06/CONTRACT.md) for bid bars, confirmed pivots and paired timing. [Sprint 07](s07/README.md) implemented the [synthetic funding book](s07/CONTRACT.md). [Sprint 08](s08/README.md) integrated [simulated execution and settlement](s08/CONTRACT.md). Durable recovery and G1 acceptance remain ahead. Keep the existing CLI, settings, compiled artifacts and parked sources untouched. Pin libraries and runtime versions before qualification. Preserve the dependency-free runtime where possible. Isolate statistical dependencies in a reviewed analysis environment.
+**Implementation status.** [Sprint 05](s05/README.md) introduced the [offline package](../../src/forex_demo_lab/program23/__init__.py), isolated tests and separate command for invented data. The [S05 input contract](s05/CONTRACT.md) governs synthetic delivery. [Sprint 06](s06/README.md) added the [calendar and publication contract](s06/CONTRACT.md) for bid bars, confirmed pivots and paired timing. [Sprint 07](s07/README.md) implemented the [synthetic funding book](s07/CONTRACT.md). [Sprint 08](s08/README.md) integrated [simulated execution and settlement](s08/CONTRACT.md). [Sprint 09](s09/README.md) added [durable recovery](s09/CONTRACT.md) and passed [G1](s09/G1.md) for invented inputs. Keep the existing CLI, settings, compiled artifacts and parked sources untouched. Pin libraries and runtime versions before qualification. Preserve the dependency-free runtime where possible. Isolate statistical dependencies in a reviewed analysis environment.
 
 ## 1. Separate the moving parts
 
@@ -37,7 +37,7 @@ A lineage key for an opportunity follows the actual chart origin across variants
 
 ## 3. Replay and state evolution
 
-Apply [P23-G0.1](s02/DEFINITIONS.md) and the [per-account ledger](s02/adaptations.csv). They fix the comparison rules, including rollover, integer hourly levels and the meaning of the ICT/H08 injection. Implementation and replay acceptance remain ahead.
+Apply [P23-G0.1](s02/DEFINITIONS.md) and the [per-account ledger](s02/adaptations.csv). They fix the comparison rules, including rollover, integer hourly levels and the meaning of the ICT/H08 injection. Phase 1 verified common simulation and replay. Family implementation and historical admission remain ahead.
 
 1. **Admit and order.** Validate [coverage](DATA.md) and monotonic sequence. A scheduled break differs from a missing quote interval. Drop only exact redelivery of the same ID. Reject conflicting content, ambiguous material ordering or late changes that invalidate a published fact. A tie-breaking software sort cannot repair unknown market order.
 2. **Process all due clock events.** Close entry windows, expire commitments and apply cutoffs before an equal-time quote. Advance every UTC rollover, even during closures. Capture the pre-charge reference, settle financing, test the loss latch and preserve remaining protection. Track session boundaries in their own clocks.
