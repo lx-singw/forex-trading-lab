@@ -59,7 +59,9 @@ This is the first reviewable product. It exercises a genuine first-return rule b
 
 **22 December 2026 · [S15 complete](s15/README.md).** TM-D, ICT-B and B50-ICT passed the [gap, endpoint and price checks](s15/CONTRACT.md).
 
-**22 December 2026 · [S16 complete](s16/README.md).** IE-A, IE-B, IE-C and IE-S passed the [shared recovery, defense, deeper contact and capacity checks](s16/CONTRACT.md). S17 continues F3.
+**22 December 2026 · [S16 complete](s16/README.md).** IE-A, IE-B, IE-C and IE-S passed the [shared recovery, defense, deeper contact and capacity checks](s16/CONTRACT.md).
+
+**22 December 2026 · [S17 complete](s17/README.md).** ICT-G and G-return completed F3 on invented inputs. The [comparison](s17/CONTRACT.md) covers old gap freshness, contact timing and strict recovery. S18 starts F4.
 
 Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each member needs its own acceptance record, including both directions, invalidation, expiry, missed action and funded accounting. Passing one member cannot release a sibling.
 
@@ -108,7 +110,7 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. Continue Phase 3 with S17, ICT-G and G-return. [S16](s16/README.md) supplies the Inter Equity policies for S27. [S15](s15/README.md) clears S17 and S20 and supplies one prerequisite for S22. [S14](s14/README.md) contributes to S21. [S13](s13/README.md) contributes to S23. [S12](s12/README.md) contributes to S19. [G2](s11/G2.md) clears S18, S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
+- **Next work**. Continue Phase 3 with S18, TM-A, TM-E and E0. [S17](s17/README.md) and [S16](s16/README.md) supply the F3 policies for S27. [S15](s15/README.md) clears S20 and supplies one prerequisite for S22. [S14](s14/README.md) contributes to S21. [S13](s13/README.md) contributes to S23. [S12](s12/README.md) contributes to S19. [G2](s11/G2.md) clears S18, S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. The [S11 capacity review](s11/G2.md#review-findings-and-capacity) measured about 521 in-memory account deliveries per second and 44 including a journal restart per cell. Reforecast at S27 using actual cycle time, rework and replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.

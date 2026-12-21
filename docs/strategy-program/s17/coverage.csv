@@ -1,0 +1,17 @@
+variant,obligation,test
+ICT/G01/01,old H1 gap touched before 08:30 spent,gap.GapTests.test_g01_first_post_formation_touch_spends_despite_new_m5_gap
+ICT/G01/02,new M5 gap alone insufficient,gap.GapTests.test_g01_first_post_formation_touch_spends_despite_new_m5_gap
+ICT/G02/01,nearest area frozen,gap.GapTests.test_g02_nearest_latest_tie_and_no_substitution
+ICT/G02/02,most recent wins ties,gap.GapTests.test_g02_nearest_latest_tie_and_no_substitution
+ICT/G02/03,bad contact no substitution,gap.GapTests.test_g02_nearest_latest_tie_and_no_substitution
+ICT/G03/01,first quote through J inside gap starts processing,contact.ContactTests.test_g03_direct_breach_starts_processing_without_boundary_fill
+ICT/G03/02,no assumed boundary fill,contact.ContactTests.test_g03_direct_breach_starts_processing_without_boundary_fill
+ICT/G04/01,jump past far edge rejects without retroactive fill,contact.ContactTests.test_g04_jump_through_frozen_gap_cannot_substitute
+ICT/G05/01,J recovery before contact retires,contact.ContactTests.test_g05_recovery_or_later_bucket_ends_first_raid
+ICT/G05/02,later-bar contact too late,contact.ContactTests.test_g05_recovery_or_later_bucket_ends_first_raid
+ICT/G06/01,near-edge escape during delay misses ICT-G,pair.PairTests.test_g06_near_escape_misses_immediate_but_permits_return
+ICT/G06/02,ICT-G-return still possible,pair.PairTests.test_g06_near_escape_misses_immediate_but_permits_return
+ICT/G07/01,deeper S low after fill leaves original stop beyond old gap unchanged,pair.PairTests.test_g07_unfinished_low_cannot_rewrite_entry_or_protection
+ICT/G08/01,ICT-G-return recovery ask 1240 base buy 1242,accounts.AccountTests.test_g08_two_decisions_one_anchor_and_separate_risk
+ICT/G08/02,ICT-G earlier buy 1202,accounts.AccountTests.test_g08_two_decisions_one_anchor_and_separate_risk
+ICT/G08/03,shared stop 1149 recompute sizes,accounts.AccountTests.test_g08_two_decisions_one_anchor_and_separate_risk
