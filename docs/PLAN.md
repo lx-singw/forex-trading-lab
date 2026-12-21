@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**21 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 1, P23-S04 complete](strategy-program/s04/README.md). S05 is next for offline inputs and event ordering. Historical comparison remains blocked.
+**21 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 1, P23-S05 complete](strategy-program/s05/README.md). S06 is next for causal calendars, bars and pivots. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.

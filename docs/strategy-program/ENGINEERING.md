@@ -2,7 +2,7 @@
 
 [Program](README.md) · [Policy packets](STRATEGIES.md) · [Comparators](COMPARATORS.md) · [Data contract](DATA.md) · [Verification](GATES.md)
 
-**Design proposal only.** Extend the existing [Python package](../../pyproject.toml) through a new offline namespace, provisionally `src/forex_demo_lab/program23/`, with isolated tests, versioned research configurations and a separate command surface. Keep the existing CLI, settings, compiled artifacts and parked sources untouched. Libraries and runtime versions must be pinned before qualification. Preserve the current dependency-free runtime where possible. Isolate any statistical dependency in a reviewed analysis environment.
+**Implementation status.** [Sprint 05](s05/README.md) introduced the [offline package](../../src/forex_demo_lab/program23/__init__.py), isolated tests and separate command for invented data. The [S05 input contract](s05/CONTRACT.md) describes the implemented subset. The remaining components are planned. Keep the existing CLI, settings, compiled artifacts and parked sources untouched. Pin libraries and runtime versions before qualification. Preserve the dependency-free runtime where possible. Isolate statistical dependencies in a reviewed analysis environment.
 
 ## 1. Separate the moving parts
 
