@@ -1,0 +1,62 @@
+# Forex Demo Lab · the 23-strategy program
+
+**21 December 2026 · Planning only · 0 of 36 proposed sprints complete**
+
+**Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
+
+## One program, eight entry families, 23 independent decisions
+
+Build **one comparison system**. Give each family a workstream and each policy its own linked specification, fixtures, release decision and account. A change to the meaning of a quote, a fee or a calendar must apply consistently across the comparison. A change to Marco's extra defense must be detectable in IE-B alone.
+
+Twenty-three separate projects would repeat the hardest accounting and timing work. Eight generic strategy implementations would obscure genuine differences. Even two rules that submit identical orders on shared signals can end up holding different trades. [The original comparison](../STRATEGY-COMPARISON-23.md) explains why. The five research folders remain the sources for the lab interpretations. Results would concern these precise interpretations.
+
+| Question | Working document | Output required |
+| --- | --- | --- |
+| What has stopped? | [Parked work](PARKED.md) | Boundary, preservation and restart rule |
+| What do we build next? | [Phases and 36 sprints](ROADMAP.md) | Dependencies, deliverables, owners and milestones |
+| What exactly counts as each strategy? | [23 strategy work packets](STRATEGIES.md) | Per-rule behavior, contrasts and source cases |
+| How will it work? | [Engineering design](ENGINEERING.md) | Interfaces, clocks, order lifecycle, funding and restart |
+| What can represent the old lab? | [Comparator register](COMPARATORS.md) | Frozen control definitions, adaptations and exclusions |
+| Which history can we use? | [Data qualification](DATA.md) | Permission, exposure, time coverage, warmup and partitions |
+| How do we compare everything? | [Experiment and reporting plan](EVALUATION.md) | Cell schedule, pairwise matrices, 57 test slots and decision rules |
+| When do we stop? | [Quality and release gates](GATES.md) | Independent checks and evidence required for every transition |
+| What must still be agreed? | [Decisions and risks](DECISIONS.md) | Proposed defaults, open choices, deadlines and failure handling |
+| How will we record progress? | [Delivery records](RECORDS.md) | Copyable tickets, manifests, review and closing checklists |
+
+## Delivery map
+
+| Phase | Sprints | Review point | What can proceed |
+| --- | --- | --- | --- |
+| 0 · Scope | S01–03 | G0 | Resolve rule conflicts and inventory access limits |
+| 1 · Simulator | S04–09 | G1 | Verify money, event ordering and recovery on invented paths |
+| 2 · First comparison | S10–11 | G2 | Review a complete three-account demonstration |
+| 3 · Family builds | S12–24 | Per-policy acceptance | Require individual decisions for every rule and matched control |
+| 4 · Integration | S25–30 | G3, G4 | Prove the whole comparison works on invented data |
+| 5 · Development | S31–33 | GD, GC, GE | Qualify development inputs, count opportunities, then measure outcomes |
+| 6 · Validation | S34–36 | GV, GR, GF | Authorize one sealed run, check integrity and decide each claim |
+
+**S01–30 can proceed without market observations.** The last six sprints depend on qualified evidence and scoped authorization. The [roadmap](ROADMAP.md) shows which activities can run concurrently and [the gate register](GATES.md) spells out when to stop.
+
+## Strategy coverage
+
+| Entry decision | Count | Policies | Planned integration |
+| --- | ---: | --- | --- |
+| F1 · First return | 2 | JEA-A, ICT-C | S11–12 |
+| F2 · Directional break and pullback | 6 | JEA-B, JEA-D, CL-A, CL-B, TM-D, ICT-B | S13–15 |
+| F3 · During the breach | 4 | IE-A, IE-B, IE-C, ICT-G | S16–17 |
+| F4 · Recover toward the unvisited side | 2 | TM-A, TM-E | S18 |
+| F5 · Ordered breach of both sides | 1 | ICT-D | S19 |
+| F6 · Sweep, shift and passive retest | 5 | ICT-A, ICT-H, ICT-F, CL-C, TM-B | S20–22 |
+| F7 · Expansion after recovery | 2 | JEA-C, ICT-E | S23 |
+| F8 · Failed larger area and opposite retest | 1 | TM-C | S24 |
+
+The first useful demonstration is **JEA-A, CASH and C00 on an invented tape**. Review the first missed limit, a losing gap, all costs and a restart before multiplying the number of rules. Then prove why the three superficially similar range trades TM-E, ICT-D and ICT-E disagree on the very same price path. Complete all 23 before any performance-led selection.
+
+## What success looks like
+
+- **Software**. Reproduce every source case, every funded path and every rejection from original inputs. Pass an independent audit of timing, units and restart behavior. This can progress with synthetic data.
+- **Evidence**. Qualify history independently. Compare 23 new policies, 12 core references and seven matched controls in separate accounts. With two cost profiles and two partitions that makes **168 planned cells**. Ten conditional frozen references bring the ceiling on one compatible calendar to **208**. Preserve unavailable cells and their reasons.
+- **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
+- **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
+
+Begin with [S01](ROADMAP.md#phase-0--scope-and-specifications) when implementation is commissioned. The sprint identifiers belong only to this plan. This planning change does not mark S01 or a historical research gate as passed.

@@ -1,5 +1,8 @@
 # Proposed milestones
 
+**21 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md).
+[Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
+
 3 December 2026. Sprint 246 tests collector clock continuity.
 A forward pilot needs a valid UTC mapping for each clock
 segment. Preserve discontinuities and sampling gaps in evidence.

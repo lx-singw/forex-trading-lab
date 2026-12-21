@@ -1,0 +1,99 @@
+# Phases, sprints and dependencies
+
+[Program](README.md) · [Release requirements](GATES.md) · [Work packets](STRATEGIES.md) · [Record templates](RECORDS.md)
+
+**Proposed sequence.** S01–S36 are local to this plan. Use `P23-Snn` on records so there is no conflict with the paused lab sprint series. No prior sprint resumes. Each row is a reviewable increment with a named accountable role. Split a large one into lettered increments before starting it if needed. Its exit criteria and downstream dependencies stay intact.
+
+| Code | Accountable role | Responsibility |
+| --- | --- | --- |
+| P | Research lead | Scope, source interpretations, decisions, trial register |
+| E | Simulation engineer | Event engine, accounts, reproducible runs and controls |
+| F | Family implementer | Signal logic, scenarios and trace to a rule |
+| D | Data steward | Rights, provenance, clocks, exposure and sealed partitions |
+| Q | Independent verifier | Expected outcomes, failure injection, reproducibility and gate review |
+| A | Analyst | Paired statistics, evidence limitations and final comparison |
+
+These are functions to assign, not assumed staff. Use a different reviewer for decisive gates. With one developer, work sequentially and arrange independent review before release. A recorded dependency refers to accepted work, including prerequisites inherited through it. Gate meanings and failure paths are in [GATES](GATES.md).
+
+## Phase 0 · Scope and specifications
+
+| Sprint | Lead | Needs | Deliverable and demonstration |
+| --- | --- | --- | --- |
+| S01 | P | Owner commissions build | Freeze inventory, boundaries and source revisions. Recover 23 policies, eight families, 12 references, seven matched and ten conditional rows, without touching earlier work |
+| S02 | P | S01 | Resolve specification conflicts, define common adaptations, metric units and hypothesis IDs. Independent recount yields 42 core rows and 57 questions. **G0** |
+| S03 | D | S01 | Produce a metadata-only access and exposure matrix, including publication overlap, warmup, paired history and blocked intervals. Demonstrate rejection of a renamed excluded file. A reasoned no-source finding is acceptable here |
+
+## Phase 1 · Common simulation foundations
+
+| Sprint | Lead | Needs | Deliverable and demonstration |
+| --- | --- | --- | --- |
+| S04 | Q | G0 | Author tiny invented tapes and expected ledgers independently. Index the 356 original cases by collection, identify shared cases and assign a future test or audit to each. Prove the harness catches a deliberately wrong total |
+| S05 | E | S04 | Build immutable inputs, sequencer, watermarks, fingerprints, event keys and run modes. Reject contradictory redelivery, receipt inversion and prohibited paths before reading payloads |
+| S06 | E | S05 | Produce causal calendars, bars and pivots. Verify time changes, shortened sessions, simultaneous publications, delayed evidence and a peer known too late |
+| S07 | E | S05 | Implement exact money, margin, quantity, reservations, rollover, drawdown and pause. Reconcile long, short, zero-size and split-size hand calculations, including overnight loss |
+| S08 | E | S06, S07 | Integrate market and passive attempts, partial exits, forced exits and settlement. A single OHLC shape with two ordered tapes gives two predicted outcomes. A through-stop fill is protected immediately |
+| S09 | Q | S08 | Crash at each critical transition, recover from durable state, rerun with other chunk sizes and reconcile every event. Missing protection or a missing terminal quote blocks a completed result. **G1** |
+
+## Phase 2 · First complete comparison
+
+| Sprint | Lead | Needs | Deliverable and demonstration |
+| --- | --- | --- | --- |
+| S10 | E | G1 | Add CASH and frozen C00 on invented inputs. Compare native reference behavior first, then account for every deliberate adaptation. Match flat cash and independently calculated C00 trades |
+| S11 | F | S10 | Implement JEA-A end to end. Hand-trace H4 separation, daily target, a missed bid-only visit, a fill, gap and restart. Produce the three-account, two-cost demonstration with reconciled daily results. **G2** |
+
+This is the first reviewable product. It exercises a genuine first-return rule before a second variation is built. If the explanation of one lost trade cannot be reconstructed, repair the shared system here.
+
+## Phase 3 · Complete the eight families
+
+Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each member needs its own acceptance record, including both directions, invalidation, expiry, missed action and funded accounting. Passing one member cannot release a sibling.
+
+| Sprint | Lead | Needs | Deliverable and demonstration |
+| --- | --- | --- | --- |
+| S12 | F | G2 | F1 ICT-C and delayed C+1h. Build ICT common bias and target. Prove hour boundaries and remaining reward after a missed gap |
+| S13 | F | G2 | F2 JEA-B and JEA-D. Pair A/B at the same origin and show an A loss before B is ready. Test D's weekly change and market retest separately |
+| S14 | F | G2 | F2 CL-A and CL-B. Resolve gap and no-gap branches before account filters. Demonstrate both rejecting and the two equal exits on a valid size |
+| S15 | F | S12 | F2 TM-D and ICT-B with B50-ICT. Establish Mayne's H4 map and ICT morning map separately. Verify gap timing, endpoint path and different retracement rounding |
+| S16 | F | G2 | F3 IE-A, IE-B, IE-C and S. Test common outer recovery, defense subset, deeper contact, no retry and changed capacity after a skip |
+| S17 | F | S15 | F3 ICT-G and G-return. Contrast breach-time action with confirmed recovery, old gap freshness and the evidence delay on a contact quote |
+| S18 | F | G2 | F4 TM-A, TM-E and E0. Prove weekly opening exception, untouched target and London exit across daylight changes |
+| S19 | F | S12, S18 | F5 ICT-D. Require both sides in order and recovery through the correct midnight level. Reverse the breach order and check disagreement with TM-E |
+| S20 | F | S15 | F6 ICT-A, ICT-H and A0. Test one raid with timely, absent, late and contradictory peer evidence. Compare raw A/H and separate funded paths |
+| S21 | F | S14, S20 | F6 ICT-F and CL-C. Verify intervening candle vs gap and the gap already complete vs confirmed one candle later. Check short split protection |
+| S22 | F | S15, S20 | F6 TM-B and Mayne B50. Isolate depth at the sweep from the eventual breaker price. Compare common origins with D |
+| S23 | F | S13, S19 | F7 JEA-C and ICT-E. Check M10 slowing and the New York box independently. Demonstrate why the far edge has three different jobs across E, Judas and TM-E |
+| S24 | F | S22 | F8 TM-C. Break the original block, test both sides on a retest and simultaneous competing origins. Reconcile TM-B/C/D direction and opportunity keys |
+
+## Phase 4 · Controls, comparison and independent acceptance
+
+| Sprint | Lead | Needs | Deliverable and demonstration |
+| --- | --- | --- | --- |
+| S25 | E | G2 | Reconstruct C01–C08 and the two frozen voting rules. Reconcile indicators, abstentions, warmup, ties, timing, exits and funding against invented native traces |
+| S26 | P | S03, S25 | Decide each of ten wider references and record the archive inventory. Use only metadata and invented paths for parity, capacity and calendar compatibility. GD decides actual development admission. Explain each exclusion. No legacy changes |
+| S27 | Q | S16, S17, S21, S23, S24, S26 | Integrate 23 policies and seven diagnostics with 12 references. Prove cross-family isolation, all source checks applicable here, separate accounts, negative cases and control parity. **G3** |
+| S28 | A | G2 | Build the statistical reference and report generator from invented account ledgers. Verify enumeration, common dates, known means, zero variance, Holm boundary and a missing comparator |
+| S29 | E | S27, S28 | Run two artificial partitions end to end, all core rows and admitted extensions. Verify matrix completeness, deterministic sharding, forbidden-access tests, disk/time estimates and audit exports |
+| S30 | Q | S29, S03 | Rebuild independently on clean inputs, exercise blind rerun and recovery, reconcile tests including all study-level cases, check leak and permission failures, and sign a release candidate. **G4** |
+
+## Phase 5 · Qualify the study, then examine development only
+
+| Sprint | Lead | Needs | Deliverable and demonstration |
+| --- | --- | --- | --- |
+| S31 | D | G4 and permitted source review | Qualify permitted development including paired coverage, clocks, warmup and exits. Check validation metadata and separation only. Defer price-dependent holdout checks to S35. **GD** for the full scope, or a separately authorized development-only subset, or stop |
+| S32 | D | GD and count scope | Produce authorized development feasibility counts only. Reconcile event funnels and minimum plausible sample size. Keep blocked and rare policies. Do not change dates using observed results. **GC** |
+| S33 | A | GC and development scope | Run the registered development cells only. Reconcile fills, rejections, paired outcomes and robustness. Log every issue and any new trial. **GE** or return to the affected build gate |
+
+## Phase 6 · Freeze, validate once and decide
+
+| Sprint | Lead | Needs | Deliverable and demonstration |
+| --- | --- | --- | --- |
+| S34 | P | GE | Reconcile full trial history, lock source, calendar, tests, runtime and outputs. Rehearse with a dummy holdout and obtain recorded release authorization independent of the analysis. **GV** |
+| S35 | D | GV | Execute the sealed validation batch once, including price-dependent quality checks. Close access, account for every cell and attest output hashes before reporting. A failed or exposed run retains its evidence status. **GR** |
+| S36 | A | S35 disposition | Report the complete comparison or a documented invalidation. Independent review reproduces summaries from sealed outputs. Decide reject, inconclusive or further independent research for each claim. **GF** |
+
+## Scheduling and control of scope
+
+- **First queue**. Start S01, then S02. S03 may proceed in parallel as desk review. After S05, clocks and money can proceed independently. After G2, separate implementation lanes can take S12, S13, S14, S16, S18, S25 and S28. Serialize modifications to common timing and funding.
+- **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
+- **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. Reforecast at S04, S11 and S27 using actual cycle time, rework and measured replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
+- **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.
+- **Closure**. Use [the sprint record](RECORDS.md) at every increment, including blocked work. Record review, issues, verification and residual risk, then commit intended changes and push to main under project rules. Preserve paused work at every step.

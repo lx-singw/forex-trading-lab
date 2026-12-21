@@ -1,5 +1,8 @@
 # Forex Demo Lab
 
+**21 December 2026 · Current priority** — [Plan the 23 strategies across eight entry families](docs/strategy-program/README.md).
+[All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
+
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.
 [Sprint 194 results](docs/trendline/RESULTS-194.md)
 
