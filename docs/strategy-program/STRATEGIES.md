@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). [TM-A and TM-E passed S18](s18/README.md). [ICT-D passed S19](s19/README.md). [ICT-A and ICT-H passed S20](s20/README.md). [ICT-F and CL-C passed S21](s21/README.md). [TM-B and Mayne B50 passed S22](s22/README.md). Twenty candidates have passed synthetic checks and three remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). [TM-A and TM-E passed S18](s18/README.md). [ICT-D passed S19](s19/README.md). [ICT-A and ICT-H passed S20](s20/README.md). [ICT-F and CL-C passed S21](s21/README.md). [TM-B and Mayne B50 passed S22](s22/README.md). [JEA-C and ICT-E passed S23](s23/README.md). Twenty-two candidates have passed synthetic checks. TM-C remains planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. [S18](s18/coverage.csv) covers 16 TM entry cases and TM/X12. [S19](s19/coverage.csv) covers ICT/D01–D08. [S20](s20/coverage.csv) covers 16 ICT entry cases and ICT/X08, X09, X11, V02 and V03. [S21](s21/coverage.csv) covers CL/C01–C04 and ICT/F01–F08. [S22](s22/coverage.csv) covers TM/B01–B08, X04, X11, X13 and V05. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. [S18](s18/coverage.csv) covers 16 TM entry cases and TM/X12. [S19](s19/coverage.csv) covers ICT/D01–D08. [S20](s20/coverage.csv) covers 16 ICT entry cases and ICT/X08, X09, X11, V02 and V03. [S21](s21/coverage.csv) covers CL/C01–C04 and ICT/F01–F08. [S22](s22/coverage.csv) covers TM/B01–B08, X04, X11, X13 and V05. [S23](s23/coverage.csv) covers JEA/C01–C06 and ICT/E01–E08. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -231,6 +231,8 @@ The [S20 paired histories](s20/CONTRACT.md#four-peer-histories-on-the-same-raid)
 ## F7
 
 **Require a separate expansion through the opposite side after recovery.** Keep the first failed or weak crossing in the ledger. An earlier chart price cannot supply the later market fill.
+
+The [S23 checks](s23/CONTRACT.md) isolate the seven M10 closes and the four M15 quarters. The [far-edge comparison](s23/CONTRACT.md#three-uses-of-the-far-edge) shows why an exact early touch can leave all three accounts flat.
 
 ### [JEA-C · Slowdown, sweep and M10 expansion](../jeafx/strategies/C.md) · JEA/C01–C06
 

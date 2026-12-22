@@ -1,6 +1,6 @@
 # Forex Demo Lab · the 23-strategy program
 
-**22 December 2026 · Phase 3 · 22 of 36 sprints complete · G0, G1 and G2 passed for offline work**
+**22 December 2026 · Phase 3 · 23 of 36 sprints complete · G0, G1 and G2 passed for offline work**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
@@ -43,6 +43,8 @@
 [Sprint 21 implemented ICT-F and CL-C](s21/README.md). On the [same 09:00 break](s21/CONTRACT.md#the-same-0900-break) an early return can fill both before ICT-A has a gap. [Split sale checks](s21/CONTRACT.md#split-sale-protection) preserve the original stop on the remaining half through restart. The [verification map](s21/coverage.csv) covers 12 cases and 31 variants.
 
 [Sprint 22 implemented TM-B and Mayne B50](s22/README.md), completing F6. The [shared TM-D origin](s22/CONTRACT.md#one-h4-origin-and-two-clocks) shows where the M15 breaker and M5 gap diverge. [Two H4 origins](s22/CONTRACT.md#the-depth-filter-and-later-capacity) distinguish a depth rejection from a busy account. The [verification map](s22/coverage.csv) covers 12 cases and 30 variants.
+
+[Sprint 23 implemented JEA-C and ICT-E](s23/README.md), completing F7. Separate tests verify the M10 slowdown and New York box. [Three accounts on the same quotes](s23/CONTRACT.md#three-uses-of-the-far-edge) distinguish an untouched target, a prior breach and a later expansion. The [verification map](s23/coverage.csv) covers 14 cases and 40 variants.
 
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
@@ -101,4 +103,4 @@ The [first demonstration](s11/README.md) covers JEA-A, CASH and C00 on an invent
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 3, S23](ROADMAP.md#phase-3--complete-the-eight-families). Implement JEA-C and ICT-E on invented inputs. Check M10 slowing and the New York box independently. Compare the far boundary across ICT-E, ICT-D and TM-E. The sprint identifiers belong only to this program.
+Next is [Phase 3, S24](ROADMAP.md#phase-3--complete-the-eight-families). Implement TM-C on invented inputs. Test both retest directions and competing origins. Reconcile the direction and opportunity keys across TM-B, TM-C and TM-D. The sprint identifiers belong only to this program.

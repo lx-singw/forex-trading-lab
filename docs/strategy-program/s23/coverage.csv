@@ -1,0 +1,41 @@
+variant,obligation,test
+JEA/C01/01,seven-close short shelf and first visit E 140 F 20 W 42,slow.SlowTests.test_c01_seven_close_short_shelf_and_single_first_contact
+JEA/C01/02,base sell 1228 stop 1371 target 810,accounts.AccountTests.test_c01_slow_sale_translates_both_exit_prices_once
+JEA/C02/01,reflect seven closes and extremes then recompute magnitude,slow.SlowTests.test_c02_recompute_all_magnitudes_on_reflected_bids
+JEA/C02/02,buy 1182 stop 1039 target 1600,accounts.AccountTests.test_c02_slow_purchase_uses_ask_and_bid_protection
+JEA/C03/01,nested zone protrudes beyond H1,slow.SlowTests.test_c03_unique_refinement_and_no_repair_after_parent_only_contact
+JEA/C03/02,wrong M10 separation hour,slow.SlowTests.test_c03_unique_refinement_and_no_repair_after_parent_only_contact
+JEA/C03/03,first visit H1 only,slow.SlowTests.test_c03_unique_refinement_and_no_repair_after_parent_only_contact
+JEA/C03/04,no repair on second approach,slow.SlowTests.test_c03_unique_refinement_and_no_repair_after_parent_only_contact
+JEA/C04/01,E=0 fails,slow.SlowTests.test_c04_slowing_and_width_bounds_independently
+JEA/C04/02,F<0 fails,slow.SlowTests.test_c04_slowing_and_width_bounds_independently
+JEA/C04/03,2F=E passes,slow.SlowTests.test_c04_slowing_and_width_bounds_independently
+JEA/C04/04,2F>E fails,slow.SlowTests.test_c04_slowing_and_width_bounds_independently
+JEA/C04/05,2W=E passes,slow.SlowTests.test_c04_slowing_and_width_bounds_independently
+JEA/C04/06,2W>E fails,slow.SlowTests.test_c04_slowing_and_width_bounds_independently
+JEA/C05/01,single extreme fails,slow.SlowTests.test_c05_first_excursion_shelf_and_both_edges
+JEA/C05/02,equal high fails,slow.SlowTests.test_c05_first_excursion_shelf_and_both_edges
+JEA/C05/03,close on J fails,slow.SlowTests.test_c05_first_excursion_shelf_and_both_edges
+JEA/C05/04,both edges breached fails,slow.SlowTests.test_c05_first_excursion_shelf_and_both_edges
+JEA/C05/05,new high above t before confirmation fails,slow.SlowTests.test_c05_first_excursion_shelf_and_both_edges
+JEA/C05/06,pre-sweep shelf frozen,slow.SlowTests.test_c05_first_excursion_shelf_and_both_edges
+JEA/C06/01,weak first reversal consumes,slow.SlowTests.test_c06_first_break_body_and_deadline_and_stale_return
+JEA/C06/02,strong third close in time,slow.SlowTests.test_c06_first_break_body_and_deadline_and_stale_return
+JEA/C06/03,fourth close late,slow.SlowTests.test_c06_first_break_body_and_deadline_and_stale_return
+JEA/C06/04,stale return inside shelf rejects,timing.TimingTests.test_c06_return_to_k_only_disqualifies_at_the_attempt
+ICT/E01/01,08:30 price excluded from box,box.BoxTests.test_e01_four_complete_quarters_exclude_the_first_opening_quote
+ICT/E01/02,assign event to following interval,box.BoxTests.test_e01_four_complete_quarters_exclude_the_first_opening_quote
+ICT/E02/01,boundary before box final loses excursion,box.BoxTests.test_e02_excursion_must_follow_box_and_opening_availability
+ICT/E02/02,no retrospective repair,box.BoxTests.test_e02_excursion_must_follow_box_and_opening_availability
+ICT/E03/01,opposite edge touched before raid retires,box.BoxTests.test_e03_touching_far_edge_before_or_during_the_raid_ends_the_date
+ICT/E03/02,touch on raid retires,box.BoxTests.test_e03_touching_far_edge_before_or_during_the_raid_ends_the_date
+ICT/E04/01,S ends 10:00 eligible,box.BoxTests.test_e04_recovery_ending_at_ten_is_in_time_but_the_next_bar_is_late
+ICT/E04/02,10:15 too late,box.BoxTests.test_e04_recovery_ending_at_ten_is_in_time_but_the_next_bar_is_late
+ICT/E05/01,strong reclaim beyond opposite edge on S invalid,box.BoxTests.test_e05_even_a_strong_close_beyond_the_far_edge_on_s_cannot_expand
+ICT/E05/02,expansion must be separate,box.BoxTests.test_e05_even_a_strong_close_beyond_the_far_edge_on_s_cannot_expand
+ICT/E06/01,wick through far edge insufficient,box.BoxTests.test_e06_a_wick_can_precede_m_but_a_weak_crossing_cannot_be_replaced
+ICT/E06/02,weak first crossing close ends attempt,box.BoxTests.test_e06_a_wick_can_precede_m_but_a_weak_crossing_cannot_be_replaced
+ICT/E07/01,adverse boundary retouched after S rejects,box.BoxTests.test_e07_adverse_retest_or_loss_of_the_expansion_before_entry
+ICT/E07/02,valid expansion loses edge before entry rejects,timing.TimingTests.test_e07_post_publication_reentry_is_terminal_even_if_price_recovers
+ICT/E08/01,buy 1440 stop 1149 target 2000 room 560 below 582 rejects,accounts.AccountTests.test_e08_insufficient_room_after_expansion_despite_later_target
+ICT/E08/02,crossing bar ends 11:00 too late,box.BoxTests.test_e08_crossing_ending_at_eleven_leaves_no_market_bucket
