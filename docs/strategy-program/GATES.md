@@ -2,7 +2,7 @@
 
 [Program](README.md) · [Roadmap](ROADMAP.md) · [Test obligations](STRATEGIES.md) · [Evidence records](RECORDS.md)
 
-**21 December 2026 · [G0 passed for P23-G0.1](s02/README.md) and [G1 passed for invented simulation](s09/G1.md).** [G2 passed at S11](s11/G2.md) with six synthetic JEA-A, CASH and C00 paths. All gates after G2 remain pending. A passing gate requires version-bound evidence, a reviewer, a dated decision, and an explicit list of actions it releases. A code merge cannot authorize a data read. A performance screen cannot authorize a trade. Keep the [parking decision](PARKED.md) in force throughout.
+**22 December 2026 · [G0 passed for P23-G0.1](s02/README.md) and [G1 passed for invented simulation](s09/G1.md).** [G2 passed at S11](s11/G2.md) with six synthetic JEA-A, CASH and C00 paths. [G3 passed at S27](s27/G3.md) for the 42 core accounts on invented inputs. G4, data admission and all later gates remain pending. A passing gate requires version-bound evidence, a reviewer, a dated decision, and an explicit list of actions it releases. A code merge cannot authorize a data read. A performance screen cannot authorize a trade. Keep the [parking decision](PARKED.md) in force throughout.
 
 ## 1. Gate register
 

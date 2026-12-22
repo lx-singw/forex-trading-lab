@@ -1,0 +1,71 @@
+variant,obligation,test
+CL/S10/01,replace suffix,prefix.PrefixTests.test_cl_s10_truncated_and_replaced_suffixes
+CL/S10/02,truncate suffix,prefix.PrefixTests.test_cl_s10_truncated_and_replaced_suffixes
+CL/S10/03,compare prior states keys reasons levels orders and marks bytewise,prefix.PrefixTests.test_cl_s10_truncated_and_replaced_suffixes
+CL/S12/01,one grid short,history.HistoryTests.test_grid_and_common_start
+CL/S12/02,one comparator short,history.HistoryTests.test_short_comparator_and_unfunded_prefix
+CL/S12/03,common start,history.HistoryTests.test_grid_and_common_start
+CL/S12/04,no funded warmup trade,history.HistoryTests.test_short_comparator_and_unfunded_prefix
+CL/V01/01,native controls,parity.ParityTests.test_directions_costs_and_marks
+CL/V01/02,direction and abstention,parity.ParityTests.test_directions_costs_and_marks
+CL/V01/03,exits,parity.ParityTests.test_directions_costs_and_marks
+CL/V01/04,timing,parity.ParityTests.test_directions_costs_and_marks
+CL/V01/05,daily room,parity.ParityTests.test_daily_room_and_pause
+CL/V01/06,cost revision,parity.ParityTests.test_directions_costs_and_marks
+CL/V01/07,marks,parity.ParityTests.test_directions_costs_and_marks
+CL/V02/01,independent quote and fill trace,cash.CashTests.test_cl_v02
+CL/V02/02,fees and financing,cash.CashTests.test_cl_v02
+CL/V02/03,all events and equity marks,cash.CashTests.test_cl_v02
+CL/V04/01,pre-risk parent keys,funnels.FunnelTests.test_cl_v04
+CL/V04/02,H4 A B or neither,funnels.FunnelTests.test_cl_v04
+CL/V04/03,C failed reclaims,funnels.FunnelTests.test_cl_v04
+CL/V04/04,activation to fill cancel or expiry,funnels.FunnelTests.test_cl_v04
+JEA/G12/01,replace suffix,prefix.PrefixTests.test_jea_g12_changed_suffix_and_unfinished_h4
+JEA/G12/02,change unfinished bar,prefix.PrefixTests.test_jea_g12_changed_suffix_and_unfinished_h4
+JEA/G12/03,one warmup week short blocks common start,history.HistoryTests.test_week_short
+JEA/X08/01,25 budget examples A B C D,cash.CashTests.test_jea_x08
+JEA/X08/02,base lots 0.22 0.31 0.16 0.10,cash.CashTests.test_jea_x08
+JEA/X08/03,adverse 0.21 0.29 0.15 0.09,cash.CashTests.test_jea_x08
+JEA/X08/04,recompute market distances,cash.CashTests.test_jea_x08
+JEA/V01/01,native signals on identical prefixes,parity.ParityTests.test_directions_costs_and_marks
+JEA/V01/02,availability,parity.ParityTests.test_directions_costs_and_marks
+JEA/V01/03,risk room,parity.ParityTests.test_daily_room_and_pause
+JEA/V01/04,marks,parity.ParityTests.test_directions_costs_and_marks
+JEA/V01/05,profiles,parity.ParityTests.test_directions_costs_and_marks
+JEA/V02/01,independent fills fees marks and financing,cash.CashTests.test_jea_v02
+JEA/V02/02,rebuild cash net peak drawdown and final values,cash.CashTests.test_jea_v02
+JEA/V03/01,four parents,funnels.FunnelTests.test_jea_v03
+JEA/V03/02,A net 40 vs B 20,funnels.FunnelTests.test_jea_v03
+JEA/V03/03,filled average reverses per-parent rank,funnels.FunnelTests.test_jea_v03
+IE/V01/01,replace suffix at successive cutoffs,prefix.PrefixTests.test_ie_v01_successive_decision_prefixes
+IE/V01/02,identical prior states and decisions,prefix.PrefixTests.test_ie_v01_successive_decision_prefixes
+IE/V04/01,five invented rows,funnels.FunnelTests.test_ie_v04
+IE/V04/02,A +10 B +5 C +4,funnels.FunnelTests.test_ie_v04
+IE/V04/03,joint fills favor C over A by two,funnels.FunnelTests.test_ie_v04
+IE/V05/01,repeat block across accounts,funnels.FunnelTests.test_ie_v05
+IE/V05/02,interview replay,funnels.FunnelTests.test_ie_v05
+IE/V05/03,retain common identity without multiplying trials,funnels.FunnelTests.test_ie_v05
+TM/X09/01,all 20 cash rows,cash.CashTests.test_tm_x09
+TM/X09/02,A B C D E,cash.CashTests.test_tm_x09
+TM/X09/03,purchase and sale,cash.CashTests.test_tm_x09
+TM/X09/04,base and adverse,cash.CashTests.test_tm_x09
+TM/X09/05,market slip before sizing,cash.CashTests.test_tm_x09
+TM/V01/01,replace suffix at successive cutoffs,prefix.PrefixTests.test_tm_v01_references_charges_and_fills
+TM/V01/02,identical prior references decisions charges and fills,prefix.PrefixTests.test_tm_v01_references_charges_and_fills
+TM/V06/01,five keys,funnels.FunnelTests.test_tm_v06
+TM/V06/02,E +3 vs E0 +5,funnels.FunnelTests.test_tm_v06
+TM/V06/03,difference -2 despite higher E win fraction,funnels.FunnelTests.test_tm_v06
+TM/V07/01,same move A B D E,funnels.FunnelTests.test_tm_v07
+TM/V07/02,event and position links,funnels.FunnelTests.test_tm_v07
+TM/V07/03,no multiplication of cash or observations,funnels.FunnelTests.test_tm_v07
+ICT/Q12/01,identical OHLC reordered updates change decisions,prefix.IdentityTests.test_ict_q12_same_ohlc_opposite_order_changes_eligibility
+ICT/Q12/02,material uncertainty blocks qualification,prefix.IdentityTests.test_ict_q12_uncertain_order_or_reused_identity_blocks_qualification
+ICT/X10/01,32 ordinary stop and objective rows,cash.CashTests.test_ict_x10
+ICT/X10/02,A through H,cash.CashTests.test_ict_x10
+ICT/X10/03,base and adverse,cash.CashTests.test_ict_x10
+ICT/X10/04,mirrored sizes,cash.CashTests.test_ict_x10
+ICT/V01/01,replace future bars,prefix.PrefixTests.test_ict_v01_changed_bars_and_terminal_high
+ICT/V01/02,alter terminal high,prefix.PrefixTests.test_ict_v01_changed_bars_and_terminal_high
+ICT/V01/03,unchanged chart decisions intent times and fills,prefix.PrefixTests.test_ict_v01_changed_bars_and_terminal_high
+ICT/V05/01,invented hourly prefix,parity.ParityTests.test_directions_costs_and_marks
+ICT/V05/02,reconcile native decisions and each adaptation,parity.ParityTests.test_directions_costs_and_marks

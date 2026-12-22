@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **22 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-S26 complete](strategy-program/s26/README.md). Keep all ten conditional accounts withheld. Continue Phase 4 with S27 integration and G3 review of the 42 core accounts on invented inputs. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-S27 complete](strategy-program/s27/README.md). G3 passed for 42 synthetic accounts. Keep all ten conditional accounts withheld. Continue Phase 4 with S28 statistical checks and reports on invented ledgers. No market access or trading is authorized by this handoff.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's

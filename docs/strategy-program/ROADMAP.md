@@ -99,6 +99,8 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 **22 December 2026 · [S25 complete](s25/README.md).** The twelve incumbent accounts now have synthetic implementations. The [paired checks](s25/RECONCILIATION.md) distinguish native timing and costs from common execution. [S26](s26/README.md) records the [archive inventory](s26/ARCHIVE.md) and withholds all ten conditional references after [compatibility review](s26/REVIEW.md).
 
+**22 December 2026 · [S27 complete](s27/README.md).** [G3 passed](s27/G3.md) for the 42 core accounts on invented paths. The [account review](s27/accounts.csv) retains each candidate, control and matched variant separately under both costs.
+
 | Sprint | Lead | Needs | Deliverable and demonstration |
 | --- | --- | --- | --- |
 | S25 | E | G2 | Reconstruct C01–C08 and the two frozen voting rules. Reconcile indicators, abstentions, warmup, ties, timing, exits and funding against invented native traces |
@@ -126,8 +128,8 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. Continue Phase 4 with S27. Integrate all 42 core accounts on invented inputs, retain the [ten conditional decisions](s26/coverage.csv) and assess G3 independently. Serialize modifications to common timing and funding.
-- **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
-- **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. The [S11 capacity review](s11/G2.md#review-findings-and-capacity) measured about 521 in-memory account deliveries per second and 44 including a journal restart per cell. Reforecast at S27 using actual cycle time, rework and replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
+- **Next work**. Continue Phase 4 with S28. Verify the statistical reference and report generator on invented ledgers. Preserve the [ten conditional decisions](s26/coverage.csv). Serialize modifications to common timing and funding.
+- **Critical dependency**. The strategy branches converged at S27. S29 requires both G3 and S28. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
+- **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. The [S11 capacity review](s11/G2.md#review-findings-and-capacity) measured about 521 in-memory account deliveries per second and 44 including a journal restart per cell. The [S27 reforecast](s27/G3.md#capacity) measures the broader in-memory check under concurrent load. Reassess sharding, disk and recovery costs at S29. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.
 - **Closure**. Use [the sprint record](RECORDS.md) at every increment, including blocked work. Record review, issues, verification and residual risk, then commit intended changes and push to main under project rules. Preserve paused work at every step.
