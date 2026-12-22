@@ -1,6 +1,6 @@
 # Forex Demo Lab · the 23-strategy program
 
-**22 December 2026 · Phase 4 · 28 of 36 sprints complete · G0 through G3 passed for offline work**
+**22 December 2026 · Phase 4 · 29 of 36 sprints complete · G0 through G3 passed for offline work**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
@@ -54,7 +54,9 @@
 
 [Sprint 27 integrated all 42 core accounts](s27/README.md) on one invented funded interval at both costs. [G3 passed](s27/G3.md) with 333 cases and 975 variants due through strategy acceptance. At G3, 23 study cases remained.
 
-[Sprint 28 built the statistical reference and reports](s28/README.md) on invented ledgers. The [joint correction](s28/INFERENCE.md) retains all 57 slots. The [report contract](s28/CONTRACT.md) covers 1,326 unordered slots per cost, including withheld rows. Twelve study cases remain for S29–S30.
+[Sprint 28 built the statistical reference and reports](s28/README.md) on invented ledgers. The [joint correction](s28/INFERENCE.md) retains all 57 slots. The [report contract](s28/CONTRACT.md) covers 1,326 unordered slots per cost, including withheld rows. Twelve study cases remained at S28.
+
+[Sprint 29 rehearsed two artificial partitions](s29/README.md). [Serial and sharded replay](s29/CONTRACT.md) matched for all 168 core cells. The [original study views](s29/MATRIX.md), [worker restrictions](s29/ACCESS.md) and [checkpoint probes](s29/CAPACITY.md) support the next review. Nine study cases and 33 variants remain for S30.
 
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
@@ -113,4 +115,4 @@ The [first demonstration](s11/README.md) covers JEA-A, CASH and C00 on an invent
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 4, S29](ROADMAP.md#phase-4--controls-comparison-and-independent-acceptance). Rehearse both artificial partitions, including deterministic sharding and audit exports. G4 and all historical gates remain pending. The sprint identifiers belong only to this program.
+Next is [Phase 4, S30](ROADMAP.md#phase-4--controls-comparison-and-independent-acceptance). Independently rebuild and rerun the artificial studies, test recovery and review the G4 release candidate. G4 and all historical gates remain pending. The sprint identifiers belong only to this program.

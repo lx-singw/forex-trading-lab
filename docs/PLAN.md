@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 4, P23-S28 complete](strategy-program/s28/README.md). The invented-ledger checks cover zero variance, joint Holm correction and missing comparators. S29 rehearses both artificial partitions. Historical comparison remains blocked.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 4, P23-S29 complete](strategy-program/s29/README.md). Both artificial partitions reconciled against independently sharded runs. S30 covers clean reproduction, recovery and G4. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.

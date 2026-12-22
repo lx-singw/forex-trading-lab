@@ -2,7 +2,7 @@
 
 [Program](README.md) · [Study admission](DATA.md) · [Account registry](COMPARATORS.md) · [Engineering](ENGINEERING.md) · [Gates](GATES.md)
 
-**[S28 statistical reference](s28/README.md) complete on invented ledgers. No historical returns have been measured.** [G0](s02/DEFINITIONS.md#hypothesis-and-unit-freeze) fixes the question register and analysis design. The [report contract](s28/CONTRACT.md) and [numerical conventions](s28/INFERENCE.md) specify the offline implementation. Historical study authorization remains pending. Ask three different questions. Can each policy beat inactivity and the original baseline after costs? Do the specified extra conditions improve the whole account? How similar are the strategies' actual risks and results? The third question covers the whole field. Only the first two have proposed confirmatory tests.
+**[S28 statistical reference](s28/README.md) complete on invented ledgers. No historical returns have been measured.** [G0](s02/DEFINITIONS.md#hypothesis-and-unit-freeze) fixes the question register and analysis design. The [report contract](s28/CONTRACT.md) and [numerical conventions](s28/INFERENCE.md) specify the offline implementation. [S29](s29/README.md) exercises the [complete matrix](s29/MATRIX.md) on invented observations. Historical study authorization remains pending. Ask three different questions. Can each policy beat inactivity and the original baseline after costs? Do the specified extra conditions improve the whole account? How similar are the strategies' actual risks and results? The third question covers the whole field. Only the first two have proposed confirmatory tests.
 
 ## 1. Lock a comparison panel
 

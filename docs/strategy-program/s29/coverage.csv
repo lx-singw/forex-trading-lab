@@ -1,0 +1,12 @@
+variant,obligation,test
+CL/V03/01,native 60 cells,matrix.MatrixTests.test_cl_v03_inventory
+CL/V03/02,same dates and fingerprints,matrix.MatrixTests.test_cl_v03_common_bindings
+CL/V03/03,retain failed skipped flat and losing cells,matrix.MatrixTests.test_cl_v03_statuses
+JEA/V06/01,native 64 cells,matrix.MatrixTests.test_jea_v06_inventory
+JEA/V06/02,cash per profile,matrix.MatrixTests.test_jea_v06_cash
+JEA/V06/03,missing comparator,matrix.MatrixTests.test_jea_v06_missing
+JEA/V06/04,optional extensions,matrix.MatrixTests.test_jea_v06_extensions
+JEA/V06/05,48 control and six internal contrasts per panel,matrix.MatrixTests.test_jea_v06_pairs
+ICT/V08/01,daily outcomes plus charges and settlement,settled.SettledTests.test_ict_v08
+ICT/V08/02,match cash change,settled.SettledTests.test_ict_v08
+ICT/V08/03,no duplicate carried positions,settled.SettledTests.test_ict_v08
