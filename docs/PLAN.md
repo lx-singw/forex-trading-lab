@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S23 complete](strategy-program/s23/README.md). JEA-C and ICT-E passed separate M10 and New York box checks. Shared invented quotes distinguish ICT-E, ICT-D and TM-E. S24 covers TM-C. Historical comparison remains blocked.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3 complete through P23-S24](strategy-program/s24/README.md). TM-C completes the 23 candidates across eight entry families. Phase 4 starts with S25, C01–C08 and the two voting rules on invented inputs. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.

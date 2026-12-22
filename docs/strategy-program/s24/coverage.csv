@@ -1,0 +1,21 @@
+variant,obligation,test
+TM/C01/01,first-return F closes at old far edge no failure,chart.FailureTests.test_c01_close_on_far_edge_fails_even_with_strong_displacement
+TM/C02/01,first close inside consumes key,chart.FailureTests.test_c02_first_close_inside_consumes_even_with_a_later_full_break
+TM/C02/02,later H4 displacement unavailable,chart.FailureTests.test_c02_first_close_inside_consumes_even_with_a_later_full_break
+TM/C03/01,F opens beyond rejects,chart.FailureTests.test_c03_jump_from_the_original_side_requires_a_later_full_proof
+TM/C03/02,jump from valid open eligible only after finality,chart.FailureTests.test_c03_jump_from_the_original_side_requires_a_later_full_proof
+TM/C04/01,body below 1.5 times prior median fails,chart.FailureTests.test_c04_isolate_body_median_range_share_and_close_location
+TM/C04/02,body below 60% of range fails,chart.FailureTests.test_c04_isolate_body_median_range_share_and_close_location
+TM/C04/03,wick cannot substitute,chart.FailureTests.test_c04_isolate_body_median_range_share_and_close_location
+TM/C05/01,target touched in F retires,chart.FailureTests.test_c05_target_touch_in_f_cannot_promote_the_farther_surviving_pivot
+TM/C05/02,no substitution of farther surviving low,chart.FailureTests.test_c05_target_touch_in_f_cannot_promote_the_farther_surviving_pivot
+TM/C06/01,R 1000 sale 1150 stop 1391 target 1010,retest.RetestTests.test_c06_nearest_frozen_low_has_too_little_room
+TM/C06/02,140 room for 241 risk rejects,retest.RetestTests.test_c06_nearest_frozen_low_has_too_little_room
+TM/C07/01,R 500 sale 1150 stop 1391 target 510,retest.RetestTests.test_c07_wider_origin_activates_a_sale_after_proof_and_processing
+TM/C07/02,640 room for 241 risk permits later retest,retest.RetestTests.test_c07_wider_origin_activates_a_sale_after_proof_and_processing
+TM/C08/01,touch during F unavailable,retest.RetestTests.test_c08_in_bar_return_cannot_fill_and_sixth_end_expires_first
+TM/C08/02,after six H4 buckets expired,retest.RetestTests.test_c08_in_bar_return_cannot_fill_and_sixth_end_expires_first
+TM/C08/03,fresh timely retest of active order eligible,retest.RetestTests.test_c08_in_bar_return_cannot_fill_and_sixth_end_expires_first
+TM/X10/01,sale bid 1378 ask 1391,retest.RetestTests.test_x10_ask_stops_the_sale_at_the_frozen_price
+TM/X10/02,base cover 1393,retest.RetestTests.test_x10_ask_stops_the_sale_at_the_frozen_price
+TM/X10/03,no spread veto,retest.RetestTests.test_x10_ask_stops_the_sale_at_the_frozen_price

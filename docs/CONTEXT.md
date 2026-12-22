@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **22 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-S23 complete](strategy-program/s23/README.md). JEA-C and ICT-E complete the seventh entry family on invented inputs. Continue Phase 3 with TM-C in S24. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-S24 complete](strategy-program/s24/README.md). TM-C completes Phase 3 on invented inputs. Begin Phase 4 with C01–C08 and the frozen voting rules in S25. No market access or trading is authorized by this handoff.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's

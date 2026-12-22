@@ -1,6 +1,6 @@
 # Forex Demo Lab · the 23-strategy program
 
-**22 December 2026 · Phase 3 · 23 of 36 sprints complete · G0, G1 and G2 passed for offline work**
+**22 December 2026 · Phase 3 complete · 24 of 36 sprints complete · G0, G1 and G2 passed for offline work**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
@@ -46,6 +46,8 @@
 
 [Sprint 23 implemented JEA-C and ICT-E](s23/README.md), completing F7. Separate tests verify the M10 slowdown and New York box. [Three accounts on the same quotes](s23/CONTRACT.md#three-uses-of-the-far-edge) distinguish an untouched target, a prior breach and a later expansion. The [verification map](s23/coverage.csv) covers 14 cases and 40 variants.
 
+[Sprint 24 implemented TM-C](s24/README.md) and completed Phase 3. [Both retests](s24/CONTRACT.md#both-retests) and [competing origins](s24/CONTRACT.md#simultaneous-and-staggered-origins) passed on invented quotes. The [shared H4 comparison](s24/CONTRACT.md#direction-and-opportunity-keys) preserves earlier TM-B and TM-D exposure. The [entry inventory](s24/README.md#phase-3-coverage) covers 23 candidates and eight families.
+
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
 ## One program, eight entry families, 23 independent decisions
@@ -83,7 +85,7 @@ Twenty-three separate projects would repeat the hardest accounting and timing wo
 
 ## Strategy coverage
 
-| Entry decision | Count | Policies | Planned integration |
+| Entry decision | Count | Policies | Implementation sprints |
 | --- | ---: | --- | --- |
 | F1 · First return | 2 | JEA-A, ICT-C | S11–12 |
 | F2 · Directional break and pullback | 6 | JEA-B, JEA-D, CL-A, CL-B, TM-D, ICT-B | S13–15 |
@@ -94,7 +96,7 @@ Twenty-three separate projects would repeat the hardest accounting and timing wo
 | F7 · Expansion after recovery | 2 | JEA-C, ICT-E | S23 |
 | F8 · Failed larger area and opposite retest | 1 | TM-C | S24 |
 
-The [first demonstration](s11/README.md) covers JEA-A, CASH and C00 on an invented tape. Later family checks must prove why the three superficially similar range trades TM-E, ICT-D and ICT-E disagree on the very same price path. Complete all 23 before any performance-led selection.
+The [first demonstration](s11/README.md) covers JEA-A, CASH and C00 on an invented tape. [S23](s23/CONTRACT.md#three-uses-of-the-far-edge) shows when TM-E, ICT-D and ICT-E disagree on the same quotes. [S24](s24/CONTRACT.md#direction-and-opportunity-keys) shows how TM-B, TM-C and TM-D can share a setup and trade in opposite directions. Historical selection remains blocked.
 
 ## What success looks like
 
@@ -103,4 +105,4 @@ The [first demonstration](s11/README.md) covers JEA-A, CASH and C00 on an invent
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 3, S24](ROADMAP.md#phase-3--complete-the-eight-families). Implement TM-C on invented inputs. Test both retest directions and competing origins. Reconcile the direction and opportunity keys across TM-B, TM-C and TM-D. The sprint identifiers belong only to this program.
+Next is [Phase 4, S25](ROADMAP.md#phase-4--controls-comparison-and-independent-acceptance). Reconstruct C01–C08 and the frozen UNANIMOUS and AGREE2 votes. Reconcile their indicators, timing, abstentions, ties, funding and exits on invented native traces. The sprint identifiers belong only to this program.

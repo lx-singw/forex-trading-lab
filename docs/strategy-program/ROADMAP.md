@@ -75,6 +75,8 @@ This is the first reviewable product. It exercises a genuine first-return rule b
 
 **22 December 2026 · [S23 complete](s23/README.md).** JEA-C and ICT-E complete F7. [Separate timing checks](s23/CONTRACT.md#during-the-wait) and the [three-account comparison](s23/CONTRACT.md#three-uses-of-the-far-edge) verify the different entry rules on invented quotes.
 
+**22 December 2026 · [S24 and Phase 3 complete](s24/README.md).** TM-C completes F8. The [shared comparison](s24/CONTRACT.md#direction-and-opportunity-keys) preserves original H4 identities and opposite trade directions. All eight families have synthetic implementations. G3 remains scheduled for S27.
+
 Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each member needs its own acceptance record, including both directions, invalidation, expiry, missed action and funded accounting. Passing one member cannot release a sibling.
 
 | Sprint | Lead | Needs | Deliverable and demonstration |
@@ -122,7 +124,7 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. Continue Phase 3 with S24, TM-C and the comparison with TM-B and TM-D. [S22](s22/README.md) clears S24. [S23](s23/README.md) and [S21](s21/README.md) supply prerequisites for S27. [S18](s18/README.md) supplies the London comparison and [S12](s12/README.md) supplies the New York reference. [S17](s17/README.md) and [S16](s16/README.md) supply the F3 policies for S27. [G2](s11/G2.md) clears S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
+- **Next work**. Begin Phase 4 with S25, reconstructing C01–C08 and both frozen votes on invented inputs. [S24](s24/README.md#phase-3-coverage) completes the candidate prerequisites for S27. S26 remains outstanding before G3. [G2](s11/G2.md) clears S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. The [S11 capacity review](s11/G2.md#review-findings-and-capacity) measured about 521 in-memory account deliveries per second and 44 including a journal restart per cell. Reforecast at S27 using actual cycle time, rework and replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.
