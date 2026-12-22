@@ -6,7 +6,7 @@
 
 The [GD follow-up](gd/README.md) records [32 access routes](gd/routes.csv), [all 19 outstanding requirements](gd/proofs.csv), [capacity limits](gd/CAPACITY.md) and an isolated [restart rehearsal](gd/CUSTODY.md). The [qualification plan](gd/PLAN.md) assigns no dates.
 
-The [easyMarkets MT5 checks](gd-mt5/README.md) established both connected account classes and a shared server cache. They leave remote depth and original receipt timing unresolved. A request for [timestamps alone](gd-mt5/TIMING.md) can still synchronize protected history.
+The [easyMarkets MT5 checks](gd-mt5/README.md) established both connected account classes and a shared server cache. The [server review](gd-server/README.md) leaves remote depth and original receipt timing unresolved. A request for [timestamps alone](gd-mt5/TIMING.md) can still synchronize protected history. An invented example shows why Aplus-style minute bars cannot establish which price was touched first.
 
 The earlier evidence includes the [source register](s03/sources.csv), [window restrictions](s03/windows.csv), [publication overlap](s03/publications.csv) and [account requirements](s03/ELIGIBILITY.md). [G4](s30/G4.md) covers all eight families and core controls on invented records. No source request, market inspection, collection, date assignment, pilot restart or backtest follows from this plan.
 

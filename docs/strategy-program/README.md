@@ -66,6 +66,8 @@
 
 [GD-R2 checked easyMarkets demo and real sessions](gd-mt5/README.md). The shared cache did not establish paired tick coverage or original receipt timing. [Seven invented cases](gd-mt5/TIMING.md) show why this affects ICT-H. The [project rule](../../AGENTS.md) prohibits automated trades even on demo pending an after-cost edge on untouched validation and explicit subsequent approval.
 
+[GD-R3 reviewed server retrieval and Aplus](gd-server/README.md). Demo and real tick depth remain unknown on both pairs. Aplus records GBPUSD minute bars and EURUSD daily bars. Its tick volume and last quote cannot reconstruct the path inside a candle.
+
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
 ## One program, eight entry families, 23 independent decisions

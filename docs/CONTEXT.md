@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **22 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-GD-R2 reviewed both easyMarkets account types](strategy-program/gd-mt5/README.md). Shared file labels cannot establish paired quote history or delivery order. GD remains blocked before S32. No archive request sent or credits used. No login, market access, subset, counts or trading authorized by this handoff. Keep all ten conditional accounts withheld and validation metadata-only.
+Preserve local changes and evidence restrictions. [P23-GD-R3 recorded the easyMarkets server limits](strategy-program/gd-server/README.md). No remote transfer attempted. Aplus documents candle downloads. No historical tick exporter was found. The owner chose to keep the inquiry unsent. No credits used. GD remains blocked before S32. No login, market access, subset, counts or trading authorized by this handoff. Keep all ten conditional accounts withheld and validation metadata-only.
 
 **No automated trades, even on demo.** Under the [project rule](../AGENTS.md) the exact strategy must first show an after-cost edge on untouched chronological validation data. Subsequent explicit user approval is required for any demo deployment. Real trading remains unavailable.
 

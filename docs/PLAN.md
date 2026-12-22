@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [P23-GD-R2 easyMarkets review](strategy-program/gd-mt5/README.md) after S31. GD stays blocked before S32. Require documentation of bounded paired archives and original receipt timing before considering a new submission. Keep validation metadata-only.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [P23-GD-R3 server limits](strategy-program/gd-server/README.md) after S31. Keep the inquiry unsent and validation metadata-only. GD stays blocked before S32. Require documentation of bounded paired archives and original receipt timing before considering a new submission.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 The [qualification plan](strategy-program/gd/PLAN.md) still requires a new scoped decision and separate count authority. The [trading prohibition](../AGENTS.md) includes demo accounts. No research milestone activates broker orders.
