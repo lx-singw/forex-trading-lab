@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **22 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-S17 complete](strategy-program/s17/README.md). ICT-G Turtle Soup and G-return verified on invented inputs. Continue Phase 3 with TM-A, TM-E and E0 in S18. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-S18 complete](strategy-program/s18/README.md). TM-A, TM-E and E0 verified on invented inputs. Continue Phase 3 with ICT-D in S19. No market access or trading is authorized by this handoff.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's

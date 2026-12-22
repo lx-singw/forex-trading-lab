@@ -1,6 +1,6 @@
 # Forex Demo Lab · the 23-strategy program
 
-**22 December 2026 · Phase 3 · 17 of 36 sprints complete · G0, G1 and G2 passed for offline work**
+**22 December 2026 · Phase 3 · 18 of 36 sprints complete · G0, G1 and G2 passed for offline work**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
@@ -33,6 +33,8 @@
 [Sprint 16 implemented IE-A, IE-B, IE-C and IE-S](s16/README.md). The [shared recovery](s16/CONTRACT.md#shared-recovery) feeds four separate books. [An earlier skip](s16/CONTRACT.md#capacity-after-a-skip) leaves IE-B free to act while IE-A is still occupied. The [verification map](s16/coverage.csv) covers 44 cases and 103 variants.
 
 [Sprint 17 implemented ICT-G Turtle Soup and G-return](s17/README.md), completing F3 on invented inputs. The [worked sequence](s17/CONTRACT.md#worked-sequence) separates first breach, gap contact and strict recovery. The [verification map](s17/coverage.csv) covers eight cases and 16 variants.
+
+[Sprint 18 implemented TM-A, TM-E and E0](s18/README.md), completing F4 on invented inputs. The [weekly opening](s18/CONTRACT.md#weekly-opening-exception) and [London settlement](s18/CONTRACT.md#london-settlement-across-dst) follow separate local calendars. The [verification map](s18/coverage.csv) covers 17 cases and 42 variants.
 
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
@@ -91,4 +93,4 @@ The [first demonstration](s11/README.md) covers JEA-A, CASH and C00 on an invent
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 3, S18](ROADMAP.md#phase-3--complete-the-eight-families). Implement TM-A, TM-E and E0 on invented inputs. Verify the weekly opening exception, untouched target and London exit across daylight changes. The sprint identifiers belong only to this program.
+Next is [Phase 3, S19](ROADMAP.md#phase-3--complete-the-eight-families). Implement ICT-D on invented inputs. Check the order of both breaches and the midnight recovery against TM-E. The sprint identifiers belong only to this program.

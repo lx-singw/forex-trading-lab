@@ -1,0 +1,43 @@
+variant,obligation,test
+TM/A01/01,old low 1100 breached at 1050 with high below 1900,week.WeeklyTests.test_a01_only_completed_recovered_week_can_propose
+TM/A01/02,buy setup only after final close 1150,week.WeeklyTests.test_a01_only_completed_recovered_week_can_propose
+TM/A02/01,low 1100 no breach,week.WeeklyTests.test_a02_equal_extreme_and_equal_close_fail
+TM/A02/02,close 1100 no recovery,week.WeeklyTests.test_a02_equal_extreme_and_equal_close_fail
+TM/A03/01,outside close no signal,week.WeeklyTests.test_a03_reopening_reclaim_cannot_repair_last_close
+TM/A03/02,next-week return cannot repair,week.WeeklyTests.test_a03_reopening_reclaim_cannot_repair_last_close
+TM/A04/01,both extremes traded reject,week.WeeklyTests.test_a04_both_edges_or_bad_open_retire_the_key
+TM/A04/02,open outside rejects,week.WeeklyTests.test_a04_both_edges_or_bad_open_retire_the_key
+TM/A05/01,reopening bid 1090 veto before delay,open.OpeningTests.test_a05_lost_swing_or_spent_target_survives_no_recovery
+TM/A05/02,immediate recovery no retry,open.OpeningTests.test_a05_lost_swing_or_spent_target_survives_no_recovery
+TM/A06/01,safe reopening bid 1800 spread 10 target 1900 insufficient room,open.OpeningTests.test_a06_first_actionable_quote_reprices_room_once
+TM/A06/02,no previous-close entry,open.OpeningTests.test_a06_first_actionable_quote_reprices_room_once
+TM/A07/01,New York weekly boundary through US offset change,week.WeeklyTests.test_a07_sunday_hour_follows_new_york_and_holidays_omit_weeks
+TM/A07/02,exclude shortened holiday week without synthetic daily bar,week.WeeklyTests.test_a07_sunday_hour_follows_new_york_and_holidays_omit_weeks
+TM/A08/01,publication after following opening hour misses,week.WeeklyTests.test_a08_late_publication_preserves_the_map_without_extension
+TM/A08/02,no extension and preserve reference,week.WeeklyTests.test_a08_late_publication_preserves_the_map_without_extension
+TM/E01/01,Monday excluded,london.LondonTests.test_e01_weekdays_short_windows_and_unexplained_missing_bucket
+TM/E01/02,short London date excluded,london.LondonTests.test_e01_weekdays_short_windows_and_unexplained_missing_bucket
+TM/E01/03,interrupted 28-bar morning excluded,london.LondonTests.test_e01_weekdays_short_windows_and_unexplained_missing_bucket
+TM/E01/04,unexplained gap data failure,london.LondonTests.test_e01_weekdays_short_windows_and_unexplained_missing_bucket
+TM/E02/01,prior range 900-2100 close 1300 neutral,london.LondonTests.test_e02_civil_close_and_strict_outer_thirds
+TM/E02/02,1700 neutral,london.LondonTests.test_e02_civil_close_and_strict_outer_thirds
+TM/E02/03,1800 buys only,london.LondonTests.test_e02_civil_close_and_strict_outer_thirds
+TM/E03/01,median 900 width 450 passes,london.LondonTests.test_e03_exact_median_and_quiet_range
+TM/E03/02,451 fails,london.LondonTests.test_e03_exact_median_and_quiet_range
+TM/E04/01,first strict breach at 07:00 before publication lost,london.LondonTests.test_e04_unpublished_range_loses_first_breach_even_on_delivery_tie
+TM/E04/02,no backdated trigger,london.LondonTests.test_e04_unpublished_range_loses_first_breach_even_on_delivery_tie
+TM/E05/01,A0 touch neutral,london.LondonTests.test_e05_near_equality_then_reclaim_keeps_target_available_for_decision
+TM/E05/02,strict breach and reclaim,london.LondonTests.test_e05_near_equality_then_reclaim_keeps_target_available_for_decision
+TM/E05/03,TM-E0 after reclaim inside through decision in next M15 before 10:00,pair.PairTests.test_e05_last_decision_before_ten_needs_both_clocks_clear
+TM/E05/04,A1 reached first spends objective,london.LondonTests.test_e05_near_equality_then_reclaim_keeps_target_available_for_decision
+TM/E06/01,first breach closes outside rejects,london.LondonTests.test_e06_failed_first_bar_exhausts_the_attempt
+TM/E06/02,both edges trade on S rejects,london.LondonTests.test_e06_failed_first_bar_exhausts_the_attempt
+TM/E06/03,no later replacement,london.LondonTests.test_e06_failed_first_bar_exhausts_the_attempt
+TM/E07/01,first later close equals S high insufficient,london.LondonTests.test_e07_strict_close_only_within_two_later_candles
+TM/E07/02,strict second close eligible if timely,london.LondonTests.test_e07_strict_close_only_within_two_later_candles
+TM/E07/03,third too late,london.LondonTests.test_e07_strict_close_only_within_two_later_candles
+TM/E08/01,confirmation at 10:00 late,exit.LondonExitTests.test_e08_late_confirmation_and_effective_protection_before_clock
+TM/E08/02,London 16:00 exposure protection then exit strictly before 16:15,exit.LondonExitTests.test_e08_late_confirmation_and_effective_protection_before_clock
+TM/X12/01,long gap beyond 1900,open.OpeningTests.test_x12_gap_past_objective_caps_fill_and_peak
+TM/X12/02,target capped at 1900,open.OpeningTests.test_x12_gap_past_objective_caps_fill_and_peak
+TM/X12/03,no phantom peak,open.OpeningTests.test_x12_gap_past_objective_caps_fill_and_peak

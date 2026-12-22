@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). Twelve candidates have passed synthetic checks and 11 remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). [TM-A and TM-E passed S18](s18/README.md). Fourteen candidates have passed synthetic checks and nine remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. [S18](s18/coverage.csv) covers 16 TM entry cases and TM/X12. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -166,10 +166,14 @@ The [S17 worked sequence](s17/CONTRACT.md#worked-sequence) shows how the old gap
 
 ### [TM-A · Weekly Swing Failure Pattern](../trader-mayne/strategies/A.md) · TM/A01–A08
 
+The [S18 reopening examples](s18/CONTRACT.md#worked-reopening) cover both US offset changes, Friday publication and delayed evidence.
+
 - Before a regular week opens, freeze the nearest untouched weekly swing on each side. Require an inside open, strict one-sided breach, untouched opposite side and weekly close strictly back inside. Protect beyond the failed weekly extreme. Attempt market in the first 60 elapsed minutes of the next regular scheduled week. Every reopening bid through decision must remain inside.
 - On a 1100–1900 map, a low of 1050 and close of 1150 can qualify. A reopening bid of 1090 invalidates the buy. Reopening at 1800 can leave insufficient room. Check New York offset changes, holiday exclusions, late publication, carry and a gap through protection.
 
 ### [TM-E · London Power of Three](../trader-mayne/strategies/E.md) · TM/E01–E08
+
+The [S18 London comparison](s18/CONTRACT.md#one-reclaim-and-two-decisions) follows both decisions from a common reclaim through [local settlement](s18/CONTRACT.md#london-settlement-across-dst).
 
 - Tuesday–Friday, use the preceding regular London day's outer-third close. Freeze 28 full M15 candles from midnight to 07:00. Require positive width at most half the median of 20 prior regular weekday ranges. From 07:00 to before 10:00 require the first adverse breach, an inside close and a separate close through the reclaim candle's favorable extreme within two more bars. Remain strictly inside after recovery. Attempt market in the next M15 bucket before 10:00. Protect beyond the excursion and target the opposite edge.
 - At a prior median of 900, 450 passes and 451 fails. A third-bar confirmation or publication at 10:00 is too late. Compare with E0 at the first reclaim. Resolve protection before a 16:00 London liquidation and flag a missing close by 16:15.

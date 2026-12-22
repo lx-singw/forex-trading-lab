@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S17 complete](strategy-program/s17/README.md). ICT-G and G-return passed gap freshness, contact timing and recovery checks on invented inputs. S18 covers TM-A, TM-E and E0. Historical comparison remains blocked.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S18 complete](strategy-program/s18/README.md). TM-A, TM-E and E0 passed weekly opening, untouched target and London DST checks on invented inputs. S19 covers ICT-D. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.
