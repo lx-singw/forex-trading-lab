@@ -97,6 +97,8 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Phase 4 · Controls, comparison and independent acceptance
 
+**22 December 2026 · [S25 complete](s25/README.md).** The twelve incumbent accounts now have synthetic implementations. The [paired checks](s25/RECONCILIATION.md) distinguish native timing and costs from common execution. S26 precedes G3 integration.
+
 | Sprint | Lead | Needs | Deliverable and demonstration |
 | --- | --- | --- | --- |
 | S25 | E | G2 | Reconstruct C01–C08 and the two frozen voting rules. Reconcile indicators, abstentions, warmup, ties, timing, exits and funding against invented native traces |
@@ -124,7 +126,7 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. Begin Phase 4 with S25, reconstructing C01–C08 and both frozen votes on invented inputs. [S24](s24/README.md#phase-3-coverage) completes the candidate prerequisites for S27. S26 remains outstanding before G3. [G2](s11/G2.md) clears S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
+- **Next work**. Continue Phase 4 with S26. Review the ten conditional references using metadata and invented inputs only. [S24](s24/README.md#phase-3-coverage) and [S25](s25/README.md) cover candidate and incumbent prerequisites. S27 decides G3 after S26. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. The [S11 capacity review](s11/G2.md#review-findings-and-capacity) measured about 521 in-memory account deliveries per second and 44 including a journal restart per cell. Reforecast at S27 using actual cycle time, rework and replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.

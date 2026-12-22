@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **22 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-S24 complete](strategy-program/s24/README.md). TM-C completes Phase 3 on invented inputs. Begin Phase 4 with C01–C08 and the frozen voting rules in S25. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-S25 complete](strategy-program/s25/README.md). Phase 4 now has all 12 incumbent accounts on invented inputs. Continue with the S26 archive inventory and conditional reference review. No market access or trading is authorized by this handoff.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's
