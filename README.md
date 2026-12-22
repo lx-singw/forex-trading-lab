@@ -1,6 +1,6 @@
 # Forex Demo Lab
 
-**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Sprint 31 data review complete](docs/strategy-program/s31/README.md). Phase 5 is stopped at GD. No source or interval qualified. Validation stayed metadata-only. Sprint 32 counts and historical comparisons are blocked.
+**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Gate GD source review](docs/strategy-program/gd/README.md) after Sprint 31. Phase 5 remains blocked. No paired archive or interval qualified. Validation stayed metadata-only. Sprint 32 counts and historical comparisons are blocked.
 [All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
 
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.

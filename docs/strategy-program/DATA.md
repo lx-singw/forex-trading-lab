@@ -4,6 +4,8 @@
 
 **Historical comparison is blocked at [Gate GD](s31/GD.md).** [Sprint 31](s31/README.md) reconciled the [Sprint 03 review](s03/README.md) with the G4 baseline. No scoped development input qualified. Validation remained metadata-only. See the [current account decisions](s31/cells.csv), [quality requirements](s31/proofs.csv) and [custody review](s31/CUSTODY.md).
 
+The [GD follow-up](gd/README.md) records [32 access routes](gd/routes.csv), [all 19 outstanding requirements](gd/proofs.csv), [capacity limits](gd/CAPACITY.md) and an isolated [restart rehearsal](gd/CUSTODY.md). The [qualification plan](gd/PLAN.md) assigns no dates.
+
 The earlier evidence includes the [source register](s03/sources.csv), [window restrictions](s03/windows.csv), [publication overlap](s03/publications.csv) and [account requirements](s03/ELIGIBILITY.md). [G4](s30/G4.md) covers all eight families and core controls on invented records. No source request, market inspection, collection, date assignment, pilot restart or backtest follows from this plan.
 
 **[All previous work stays parked](PARKED.md), including Tori.** This program qualifies its own input independently. Use a new inventory of authorized, unexposed source candidates and an isolated reader. Record the limitations below without completing any earlier sprint, relying on its pending output or reopening its source search. If a conditional comparison needs a parked project to resume, leave that row unavailable.

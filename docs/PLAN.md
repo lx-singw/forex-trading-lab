@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [P23-S31 review complete, GD blocked](strategy-program/s31/GD.md). Phase 5 stops before S32. A new scoped submission and independent admission decision are required before any count release. Keep validation metadata-only.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [P23-GD-R1 qualification plan](strategy-program/gd/PLAN.md) after S31. GD stays blocked. Phase 5 stops before S32. A new scoped submission and independent admission decision are required before any count release. Keep validation metadata-only.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.

@@ -1,0 +1,20 @@
+id,owner,development,validation,decision_test,evidence
+A01,P,NO_DATA_GRANT,METADATA_ONLY,Bind purpose revision instruments accounts dates permitted actions and expiry,REQUEST.md
+A02,D,UNVERIFIED,UNVERIFIED,Get applicable contributor and provider rights for replay retention audit and reporting,REQUEST.md
+A03,P,UNVERIFIED,UNVERIFIED,Resolve AP-EUR and AP-GBP plus all earlier overlaps with Q,APLUS.md
+A04,D,UNASSIGNED,UNASSIGNED,Clear full physical retrieval bounds plus history conversion margins and settlement,PLAN.md
+A05,E,FIXTURE_ONLY,FIXTURE_ONLY,Independently enforce denial before synchronization and disallow previews redirects or retries,BROKER.md
+A06,P,FIXTURE_ONLY,FIXTURE_ONLY,Appoint independent custodian and demonstrate integrity against reset restore and duplicate grants,CUSTODY.md
+A07,D,UNVERIFIED,UNVERIFIED,Version calendars and contracts and prove 17 New York daily and weekly compatibility,CAPACITY.md
+A08,D,UNVERIFIED,UNVERIFIED,Obtain original event sequence independent receiver timing error bounds loss controls and finality,RECORDINGS.md
+A09,D,UNVERIFIED,UNVERIFIED,Map dated price increments effective fees carry margin accessible size and both scenarios,PLAN.md
+A10,D,UNVERIFIED,UNVERIFIED,Prove compatible versioned mappings for both symbols and complete ordered peer evidence at ICT-A publication,PLAN.md
+A11,D,UNVERIFIED,UNVERIFIED,Reconcile minimum horizon plus actual eligible grids without changing the start,PLAN.md
+A12,E,LIMIT_DEMONSTRATED,LIMIT_DEMONSTRATED,Review bounded streaming recovery and capacity headroom on longer invented histories,CAPACITY.md
+Q01,D,NOT_RUN,DEFERRED_S35,Preserve raw order and prove bounds including resets and corrections,PLAN.md
+Q02,D,NOT_RUN,DEFERRED_S35,Reconcile two-sided flags validity and executable quantities,PLAN.md
+Q03,D,NOT_RUN,DEFERRED_S35,Reconstruct every session and compare original control totals including quiet spans,PLAN.md
+Q04,D,NOT_RUN,DEFERRED_S35,Reproduce grids finality and visit histories for every admitted role,PLAN.md
+Q05,D,NOT_RUN,DEFERRED_S35,Reconstruct paired M5 evidence by ICT-A publication with any equal-time order proved,PLAN.md
+Q06,D,NOT_RUN,DEFERRED_S35,Prove support for both mark sides and every required exit or settlement deadline,PLAN.md
+Q07,Q,NOT_RUN,DEFERRED_S35,Rebuild the same permitted range independently and match ordered receipts through restart,PLAN.md

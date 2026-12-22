@@ -62,6 +62,8 @@
 
 [Sprint 31 reviewed data admission](s31/README.md). [Gate GD is blocked](s31/GD.md). No development input qualified. The [208 decisions](s31/cells.csv) keep 168 core cells blocked and 40 conditional cells withheld. Validation stayed metadata-only.
 
+[The GD follow-up](gd/README.md) compares 32 products and access routes, including [Aplus acquisition](gd/APLUS.md), [easyMarkets and Databento](gd/BROKER.md). The [qualification plan](gd/PLAN.md) retains every S31 block. No credit was spent.
+
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
 ## One program, eight entry families, 23 independent decisions

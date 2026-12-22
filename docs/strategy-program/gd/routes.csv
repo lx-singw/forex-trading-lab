@@ -1,0 +1,33 @@
+id,product,source_register,scope,pair_evidence,first_test,decision,reference
+R01,easyMarkets MT5 demo,NEW,terminal,BOTH_LISTED,Independent broker receipt archive and bounded export,ASK_BROKER,BROKER.md
+R02,easyMarkets MT5 real data only,NEW,terminal,BOTH_LISTED,Separate feed entitlement and original receipts,ASK_BROKER,BROKER.md
+R03,Aplus archived bars,NEW,other_study,UNEQUAL,EUR daily and GBP minute records cannot recover two sides and ordering,EXCLUDE,APLUS.md
+R04,Aplus Databento minute futures,NEW,other_study,WRONG_INSTRUMENT,Futures contracts and minute aggregation,EXCLUDE,APLUS.md
+R05,Databento GLBX.MDP3 spot classification,NEW,archive,UNVERIFIED,Both exact cash symbols and original capture timestamps over horizon,NO_SPEND,BROKER.md
+R06,Databento broad spot FX,NEW,archive,UNVERIFIED,Available dataset and date-specific product inventory,NO_SPEND,BROKER.md
+R07,FXCM Pro price history,NEW,archive,BOTH_LISTED,Subscriber delivery metadata and rights for early archive,ASK_ARCHIVE,RETAIL.md
+R08,FXCM public TickData,S11,archive,BOTH_LISTED,Prior access stop and later indicative prices,PARKED,RETAIL.md
+R09,LMAX Global API,S26,archive,BOTH_LISTED,History differs from delivered feed and earliest start is too late for full early panel,LIMITED,RETAIL.md
+R10,Dukascopy JForex,S10,archive,BOTH_LISTED,Single clock and product-specific rights,PARKED,RETAIL.md
+R11,HistData,S02,archive,BOTH_LISTED,Single fixed EST label and unknown receiver,PARKED,RETAIL.md
+R12,TrueFX,S13,archive,UNVERIFIED,Original venue sequence and independent receipt,LIMITED,RETAIL.md
+R13,Exness historical ticks,S06,archive,BOTH_LISTED,Separate recipient chronology and feed revision,LIMITED,RETAIL.md
+R14,OANDA candles and practice stream,S17+S39,mixed,UNVERIFIED,Aggregated or omitted changes,EXCLUDE,RETAIL.md
+R15,cTrader Open API,S40,mixed,UNVERIFIED,Independent bid and ask requests cannot establish original interleaving,LIMITED,RETAIL.md
+R16,cTrader FIX quote connection,S42,prospective,UNVERIFIED,Quote-only credentials plus unthrottled channel and independent recorder,PROSPECTIVE,RETAIL.md
+R17,LMAX Exchange ITCH,NEW,archive,BOTH_LISTED,Dated session compatibility and event to wire capture mapping,ASK_ARCHIVE,RECORDINGS.md
+R18,LSEG Tick History Raw,S20,archive,IDENTIFIERS,LMAX ticker venue mapping and raw dual clock semantics,ASK_ARCHIVE,RECORDINGS.md
+R19,ICE Consolidated History FX,NEW,archive,UNVERIFIED,Executable contributor and time of capture on both pairs,ASK_ARCHIVE,RECORDINGS.md
+R20,dxFeed single venue,NEW,archive,UNVERIFIED,Order source and receiver chronology,LIMITED,RECORDINGS.md
+R21,dxFeed composite forex,NEW,archive,UNVERIFIED,Weighted recalculation loses event path,EXCLUDE,RECORDINGS.md
+R22,Tick Data forex,S32,archive,UNVERIFIED,Standard file lacks second clock and sequence,LIMITED,RECORDINGS.md
+R23,BidFX branch and consolidated,S27,archive,UNVERIFIED,Provider attribution and metadata-only response enforcement,LIMITED,RECORDINGS.md
+R24,360T historical FX spot,NEW,archive,UNVERIFIED,Calculated non-executable snapshots,EXCLUDE,RECORDINGS.md
+R25,algoseek FX futures,NEW,archive,WRONG_INSTRUMENT,Futures universe,EXCLUDE,RECORDINGS.md
+R26,LSEG FX Matching PCAP,S21,archive,UNVERIFIED,Exact non-conflated channel and both instrument start dates,ASK_ARCHIVE,VENUES.md
+R27,Cboe FX ITCH and top of book,S23,archive,EXAMPLES,Same-engine capture join and early file availability,LIMITED,VENUES.md
+R28,CME EBS Ultra,S22,archive,BOTH_LISTED,Conflation and sending time,EXCLUDE,VENUES.md
+R29,CME FX Spot+,NEW,archive,BOTH_LISTED,Short history and incompatible minimum size,EXCLUDE,VENUES.md
+R30,Euronext FX ECN,NEW,archive,UNVERIFIED,Actual opening time and subscriber settings,LIMITED,ALTERNATIVES.md
+R31,Pico historical recording,NEW,archive,UNVERIFIED,Historical spot channel and physical separation,LIMITED,ALTERNATIVES.md
+R32,Tardis Kraken fiat,NEW,archive,VENUE_ONLY,Underlying pairs launched too late for early horizon,EXCLUDE,ALTERNATIVES.md
