@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). [TM-A and TM-E passed S18](s18/README.md). [ICT-D passed S19](s19/README.md). [ICT-A and ICT-H passed S20](s20/README.md). Seventeen candidates have passed synthetic checks and six remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). [TM-A and TM-E passed S18](s18/README.md). [ICT-D passed S19](s19/README.md). [ICT-A and ICT-H passed S20](s20/README.md). [ICT-F and CL-C passed S21](s21/README.md). Nineteen candidates have passed synthetic checks and four remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. [S18](s18/coverage.csv) covers 16 TM entry cases and TM/X12. [S19](s19/coverage.csv) covers ICT/D01–D08. [S20](s20/coverage.csv) covers 16 ICT entry cases and ICT/X08, X09, X11, V02 and V03. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. [S18](s18/coverage.csv) covers 16 TM entry cases and TM/X12. [S19](s19/coverage.csv) covers ICT/D01–D08. [S20](s20/coverage.csv) covers 16 ICT entry cases and ICT/X08, X09, X11, V02 and V03. [S21](s21/coverage.csv) covers CL/C01–C04 and ICT/F01–F08. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -195,6 +195,8 @@ The [S19 candle test](s19/CONTRACT.md#breach-order-and-midnight-recovery) revers
 
 ### [CL-C · M5 sweep with a completed gap](../comlucro/strategies/C.md) · CL/C01–C04
 
+The [S21 gap comparison](s21/CONTRACT.md#the-same-0900-break) varies one quote after the break. [Split sales](s21/CONTRACT.md#split-sale-protection) cover ask widening, overshoot and gaps through the stop.
+
 - Arm the independent H1 trend without demanding an H1 gap. On M5 require a strict sweep of intact J and strict same-bar reclaim with the opposing pullback in place. Freeze J and K. Reject a double sweep or K break on that bar. A subsequent close at J or on the adverse side before confirmation invalidates the turn. A wick may extend U. The newest directional gap must already be complete and fresh at the first closing break. Rest at its rounded midpoint with CL spread conversion, protection beyond U and final H1 objective.
 - Distinguish an equal touch, an excursion closing exactly on J that spends only that level, and a valid reclaim. A gap one bar late fails. No B fallback. Reconcile the buy limit 1100, stop 999 and exits 1302 and 1450.
 
@@ -211,6 +213,8 @@ The [S20 purchase](s20/CONTRACT.md#worked-purchase) follows the first raid throu
 - A weak first shift ends A even if a stronger one follows. Compare to A0 on that first shift. Reject a missing gap on N despite a later gap. For edges 1300 and 1340 expect a buy at 1340 only after activation. A bid of 1338 with ten-point spread misses.
 
 ### [ICT-F · Intervening breaker](../ict/strategies/F.md) · ICT/F01–F08
+
+The [S21 candle tests](s21/CONTRACT.md#the-intervening-candle) use A's morning map and compare both directions under both cost profiles.
 
 - Reuse A's J, K, S and hold of Y. Require the actual intervening K candle to have the right body color, positive range and its entire interval strictly clear of J. Take the first directional crossing close in the next four bars with a valid open. Rest immediately after that signal's processing at the K edge, protecting beyond Y. Neither relative strength nor a gap is required.
 - A wrong-color K cannot be replaced. A modest crossing without a gap can admit F alone. Confirm that a visit inside the crossing candle cannot fill. On one path a subsequent return to 1320 can fill F before A has enough evidence. On another, a first return to ask 1330 can fill A at 1340 while missing F.
