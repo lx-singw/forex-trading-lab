@@ -1,7 +1,9 @@
 # Setup context - 2026-09-30
 
 **22 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-GD-R1 review complete](strategy-program/gd/README.md). Phase 5 stops before S32. The easyMarkets inquiry is unsent. No Databento credits used. No paid fallback or login approved by this handoff. Neither the full panel nor a smaller development exercise has approval. Keep all ten conditional accounts withheld. Validation stays metadata-only. Counts remain closed. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-GD-R2 reviewed both easyMarkets account types](strategy-program/gd-mt5/README.md). Shared file labels cannot establish paired quote history or delivery order. GD remains blocked before S32. No archive request sent or credits used. No login, market access, subset, counts or trading authorized by this handoff. Keep all ten conditional accounts withheld and validation metadata-only.
+
+**No automated trades, even on demo.** Under the [project rule](../AGENTS.md) the exact strategy must first show an after-cost edge on untouched chronological validation data. Subsequent explicit user approval is required for any demo deployment. Real trading remains unavailable.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's

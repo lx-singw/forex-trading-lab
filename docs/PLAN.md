@@ -1,7 +1,9 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [P23-GD-R1 qualification plan](strategy-program/gd/PLAN.md) after S31. GD stays blocked. Phase 5 stops before S32. A new scoped submission and independent admission decision are required before any count release. Keep validation metadata-only.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [P23-GD-R2 easyMarkets review](strategy-program/gd-mt5/README.md) after S31. GD stays blocked before S32. Require documentation of bounded paired archives and original receipt timing before considering a new submission. Keep validation metadata-only.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
+
+The [qualification plan](strategy-program/gd/PLAN.md) still requires a new scoped decision and separate count authority. The [trading prohibition](../AGENTS.md) includes demo accounts. No research milestone activates broker orders.
 
 3 December 2026. Sprint 246 tests collector clock continuity.
 A forward pilot needs a valid UTC mapping for each clock

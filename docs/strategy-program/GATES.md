@@ -4,6 +4,8 @@
 
 **22 December 2026 · [G0 passed for P23-G0.1](s02/README.md) and [G1 passed for invented simulation](s09/G1.md).** [G2 passed at S11](s11/G2.md) with six synthetic JEA-A, CASH and C00 paths. [G3 passed at S27](s27/G3.md) for the 42 core accounts on invented inputs. [G4 passed at S30](s30/G4.md) for the synthetic software. [GD is blocked at S31](s31/GD.md). The [follow-up source review](gd/README.md) retains that decision. No subset is authorized. GC through GF remain pending. A passing gate requires version-bound evidence, a reviewer, a dated decision, and an explicit list of actions it releases. A code merge cannot authorize a data read. A performance screen cannot authorize a trade. Keep the [parking decision](PARKED.md) in force throughout.
 
+[GD-R2 reviewed easyMarkets demo and real metadata](gd-mt5/README.md). Both remain unqualified. **No automated trading, including demo.** Even GF releases no orders. The [project rule](../../AGENTS.md) requires an after-cost edge for the exact version on untouched chronological validation data and subsequent explicit user approval before reconsidering a demo deployment. Real trading remains unavailable.
+
 ## 1. Gate register
 
 | Gate | At | Required proof for a pass | On failure |

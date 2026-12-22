@@ -1,7 +1,9 @@
 # Forex Demo Lab
 
-**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Gate GD source review](docs/strategy-program/gd/README.md) after Sprint 31. Phase 5 remains blocked. No paired archive or interval qualified. Validation stayed metadata-only. Sprint 32 counts and historical comparisons are blocked.
+**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [easyMarkets demo and real metadata review](docs/strategy-program/gd-mt5/README.md) after Sprint 31. Gate GD remains blocked. No paired tick history qualified. Validation stays metadata-only. No Sprint 32 counts or historical comparisons.
 [All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
+
+**No automated trading, including demo.** The [project rule](AGENTS.md) requires evidence of an edge after costs on untouched chronological validation data and subsequent explicit user approval before reconsidering demo deployment. No automatic activation or real trading.
 
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.
 [Sprint 194 results](docs/trendline/RESULTS-194.md)

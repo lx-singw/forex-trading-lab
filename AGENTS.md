@@ -11,7 +11,13 @@
 - Keep real-money trading unavailable until a strategy shows an edge after
   costs on untouched validation data and the user then approves it
   separately. No live-mode toggle before then.
-- Keep automated order placement disabled by default. Test historically first.
+- No automated trading on any account, including demo. Keep order submission,
+  modification and cancellation disabled. Do not deploy or enable trading bots.
+  Reconsider demo automation only after the exact strategy version demonstrates
+  an edge after costs on untouched chronological validation data and the user
+  then explicitly approves that deployment. Evidence alone never enables orders.
+  Demo approval cannot authorize real trading. Offline simulated orders and
+  separately permitted read-only research remain distinct from broker orders.
 - Keep credentials and account identifiers out of code, logs and version control.
 - Do not promise a win rate or income; report observed evidence and limitations.
 - No martingale or increasing stakes to recover losses.

@@ -64,6 +64,8 @@
 
 [The GD follow-up](gd/README.md) compares 32 products and access routes, including [Aplus acquisition](gd/APLUS.md), [easyMarkets and Databento](gd/BROKER.md). The [qualification plan](gd/PLAN.md) retains every S31 block. No credit was spent.
 
+[GD-R2 checked easyMarkets demo and real sessions](gd-mt5/README.md). The shared cache did not establish paired tick coverage or original receipt timing. [Seven invented cases](gd-mt5/TIMING.md) show why this affects ICT-H. The [project rule](../../AGENTS.md) prohibits automated trades even on demo pending an after-cost edge on untouched validation and explicit subsequent approval.
+
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
 ## One program, eight entry families, 23 independent decisions
