@@ -1,0 +1,34 @@
+variant,obligation,test
+CL/V05/01,overlapping warmup,boundary.BoundaryTests.test_protected_preload
+CL/V05/02,excluded period,boundary.BoundaryTests.test_excluded_period
+CL/V05/03,future feature,boundary.BoundaryTests.test_future_feature
+CL/V05/04,changed holdout hash,boundary.BoundaryTests.test_changed_holdout
+CL/V05/05,late parameter change,boundary.BoundaryTests.test_late_parameter_and_log
+CL/V05/06,refuse and log,boundary.BoundaryTests.test_late_parameter_and_log
+CL/V07/01,repeat pinned inputs,repeat.SplitTests.test_cl_v07_repeated_inputs
+CL/V07/02,normalized ledger hashes,repeat.SplitTests.test_cl_v07_normalized
+CL/V07/03,independent event trace beyond final cash,repeat.SplitTests.test_cl_v07_every_event
+JEA/V05/01,warmup overlap,boundary.BoundaryTests.test_protected_preload
+JEA/V05/02,missing M10,boundary.BoundaryTests.test_jea_coverage
+JEA/V05/03,different funding clocks,boundary.BoundaryTests.test_common_start
+JEA/V05/04,post-seal source change,boundary.BoundaryTests.test_changed_holdout
+JEA/V05/05,retain failed trials,boundary.BoundaryTests.test_late_parameter_and_log
+JEA/V08/01,sealed repeat,repeat.JeaTests.test_jea_v08_sealed_repeat
+JEA/V08/02,candidate order,repeat.JeaTests.test_jea_v08_candidate_order
+JEA/V08/03,future feature change preserves prefix,repeat.JeaTests.test_jea_v08_future_feature
+JEA/V08/04,single receipt change detected,repeat.JeaTests.test_jea_v08_single_receipt
+IE/V06/01,excluded warmup,boundary.BoundaryTests.test_excluded_period
+IE/V06/02,position carried to validation,boundary.BoundaryTests.test_no_carry
+IE/V06/03,reject and require reset with eligible history,boundary.BoundaryTests.test_no_carry
+TM/V04/01,protected preload,boundary.BoundaryTests.test_protected_preload
+TM/V04/02,funded position into validation,boundary.BoundaryTests.test_no_carry
+TM/V04/03,reject and require eligible history with independent start,boundary.BoundaryTests.test_no_carry
+ICT/V06/01,exposure via warmup,boundary.BoundaryTests.test_prior_exposure
+ICT/V06/02,alternative archive,boundary.BoundaryTests.test_prior_exposure
+ICT/V06/03,reject untouched designation,boundary.BoundaryTests.test_prior_exposure
+ICT/V11/01,post-validation window search,boundary.BoundaryTests.test_post_validation_search
+ICT/V11/02,peer sign search,boundary.BoundaryTests.test_post_validation_search
+ICT/V11/03,consume evidence,boundary.BoundaryTests.test_post_validation_search
+ICT/V11/04,no substitution,boundary.BoundaryTests.test_post_validation_search
+ICT/V12/01,numerical pass grants no trading,boundary.ReleaseTests.test_numerical_pass
+ICT/V12/02,separate evidence concentration and uncertainty review,boundary.ReleaseTests.test_separate_reviews

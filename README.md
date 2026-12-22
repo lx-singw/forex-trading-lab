@@ -1,6 +1,6 @@
 # Forex Demo Lab
 
-**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Sprint 29 complete](docs/strategy-program/s29/README.md). Serial and sharded replay matched across 168 artificial cells. Phase 4 continues with the independent S30 rehearsal and G4 review.
+**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Sprint 30 closes Phase 4](docs/strategy-program/s30/README.md). G4 passed for invented inputs. Next is Phase 5, S31 data admission review. Historical performance work remains blocked.
 [All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
 
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.
