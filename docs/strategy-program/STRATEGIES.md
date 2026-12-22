@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). [TM-A and TM-E passed S18](s18/README.md). Fourteen candidates have passed synthetic checks and nine remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). [TM-A and TM-E passed S18](s18/README.md). [ICT-D passed S19](s19/README.md). Fifteen candidates have passed synthetic checks and eight remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. [S18](s18/coverage.csv) covers 16 TM entry cases and TM/X12. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. [S18](s18/coverage.csv) covers 16 TM entry cases and TM/X12. [S19](s19/coverage.csv) covers ICT/D01–D08. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -183,6 +183,8 @@ The [S18 London comparison](s18/CONTRACT.md#one-reclaim-and-two-decisions) follo
 **Require the opposite boundary to have gone first.** The opening reference, the range and the outside destination are three different facts.
 
 ### [ICT-D · Judas Swing](../ict/strategies/D.md) · ICT/D01–D08
+
+The [S19 candle test](s19/CONTRACT.md#breach-order-and-midnight-recovery) reverses two bids with identical OHLC. The [TM-E comparison](s19/CONTRACT.md#disagreement-with-tm-e) holds the funded quotes common across the two accounts.
 
 - Use 20 complete M15 bars from 19:00 on the prior New York date to midnight. Require positive width at most one quarter of the prior reference range and first midnight bid O strictly inside. For a buy require a strict high breach first, then a strict low breach. The second breach bar must close above O and below the high. Mirror for a sale. Stay within that open interval to the delayed decision in the next M15 bucket before 05:00. Protect beyond the second excursion and target the separate prior-session T.
 - Permit two excursions in one candle only with proven order after the box and O were available. Reverse their tick order without changing OHLC. The buy must disappear. An exact close on O or a later exit and re-entry into the eligible interval fails.

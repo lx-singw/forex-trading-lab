@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S18 complete](strategy-program/s18/README.md). TM-A, TM-E and E0 passed weekly opening, untouched target and London DST checks on invented inputs. S19 covers ICT-D. Historical comparison remains blocked.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S19 complete](strategy-program/s19/README.md). ICT-D passed breach order, midnight recovery and TM-E comparison checks on invented inputs. S20 covers ICT-A, ICT-H and A0. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.
