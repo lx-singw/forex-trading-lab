@@ -1,6 +1,6 @@
 # Forex Demo Lab
 
-**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 4, Sprint 25 complete](docs/strategy-program/s25/README.md). All 12 incumbent accounts have synthetic implementations. S26 reviews the ten conditional references.
+**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 4, Sprint 26 complete](docs/strategy-program/s26/README.md). All ten conditional references remain withheld. S27 integrates the 42 core accounts on invented inputs.
 [All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
 
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.

@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 4, P23-S25 complete](strategy-program/s25/README.md). C01–C08 and both voting rules passed invented trace checks. S26 reviews metadata and invented paths for ten conditional references before G3 integration. Historical comparison remains blocked.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 4, P23-S26 complete](strategy-program/s26/README.md). The archive inventory and ten conditional decisions are recorded. S27 integrates the 42 core accounts for G3 review using invented inputs. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.
