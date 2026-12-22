@@ -1,0 +1,43 @@
+route,eurusd,gbpusd,decisive_limit
+S01,PARKED,PARKED,Legacy H1 bid candles and consumed holdout
+S02,PARKED,PARKED,Prior historical files with uncertain lineage and reception
+S03,PARKED,PARKED,Finite diagnostic inventory without completeness or replay proof
+S04,PARKED,PARKED,Recorder fragments cannot supply continuous prehistory
+S05,PARKED,PARKED,Prior H1 count exception belongs only to another study
+S06,BLOCKED,BLOCKED,Millisecond labels without bounded receiver clock and dated revision
+S07,INSUFFICIENT,BLOCKED,Bars omit intervening side changes and receipt order
+S08,INSUFFICIENT,BLOCKED,Resampled bars cannot identify executable opening updates
+S09,INSUFFICIENT,BLOCKED,Minute gap map has no ask path or receipt sequence
+S10,PARKED,PARKED,Derived attribution cannot qualify a direct feed
+S11,PARKED,PARKED,Historical schema and reception continuity unresolved
+S12,INSUFFICIENT,BLOCKED,Candle timestamps cannot reconstruct ordered deliveries
+S13,BLOCKED,BLOCKED,Dated schema and actual arrivals unverified
+S14,BLOCKED,BLOCKED,Historical two-sided sequence and timing unverified
+S15,INSUFFICIENT,BLOCKED,Version 1.0.1 single-price ticks then bars lack paired sides and receipt clock
+S16,INSUFFICIENT,BLOCKED,Simultaneous ask and order absent from description
+S17,INSUFFICIENT,BLOCKED,Completion flag cannot supply opening or intermediate path
+S18,BLOCKED,BLOCKED,Permitted replay format and independent receiver timeline missing
+S19,INSUFFICIENT,BLOCKED,Daily release series cannot support executable intraday replay
+S20,BLOCKED,BLOCKED,Recording point needs exact receiver mapping and revision history
+S21,BLOCKED,BLOCKED,Packet capture needs venue mapping and loss and sequence reconciliation
+S22,BLOCKED,BLOCKED,Engine send time across migrations cannot establish receipt
+S23,BLOCKED,BLOCKED,Missing date and sorting concerns with unresolved reception order
+S24,BLOCKED,BLOCKED,Storage precision cannot resolve coarser source timing
+S25,INSUFFICIENT,BLOCKED,Study-specific receipt clock and short restricted period
+S26,BLOCKED,BLOCKED,Historical receiver clock and continuity unverified
+S27,BLOCKED,BLOCKED,Single timestamp and potential consolidation losses
+S28,BLOCKED,BLOCKED,Dated coverage and reception order unverified
+S29,INSUFFICIENT,BLOCKED,Startup export cannot recover prior delivery times
+S30,BLOCKED,BLOCKED,No verified dated instrument inventory or dual clocks
+S31,BLOCKED,BLOCKED,Historical schema and reception chronology unverified
+S32,BLOCKED,BLOCKED,Source attribution and session-specific receipt evidence missing
+S33,BLOCKED,BLOCKED,Generic zone description without date-effective file semantics
+S34,INSUFFICIENT,BLOCKED,Five-second aggregates lose intrainterval order
+S35,BLOCKED,BLOCKED,Exact quote and clock fields unverified
+S36,BLOCKED,BLOCKED,No established historical ordered quote product with receipt evidence
+S37,INSUFFICIENT,BLOCKED,Throttled latest state cannot recover past deliveries
+S38,PARKED,PARKED,Earlier forward study paused and historical continuity unproven
+S39,INSUFFICIENT,BLOCKED,Bucketed stream can omit the first quote and lacks historical receipts
+S40,BLOCKED,BLOCKED,One-sided state reconstruction and recording freshness unverified
+S41,BLOCKED,BLOCKED,No new historical P23 revision or grant on record
+S42,BLOCKED,BLOCKED,No P23 prospective mandate or qualified elapsed history

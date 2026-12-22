@@ -2,7 +2,9 @@
 
 [Program and sprint gates](README.md) · [Evaluation and reporting](EVALUATION.md) · [23 strategy definitions](../STRATEGY-COMPARISON-23.md) · [Lab policy](../../AGENTS.md)
 
-**Historical comparison is blocked.** The [Sprint 03 review](s03/README.md) found no admitted source, eligible partitions or verified paired history. See the [source register](s03/sources.csv), [window restrictions](s03/windows.csv), [publication overlap](s03/publications.csv) and [account requirements](s03/ELIGIBILITY.md). The team can build all eight families, the controls and the replay tests with invented records. No source request, market inspection, collection, date assignment, pilot restart or backtest follows from this plan.
+**Historical comparison is blocked at [Gate GD](s31/GD.md).** [Sprint 31](s31/README.md) reconciled the [Sprint 03 review](s03/README.md) with the G4 baseline. No scoped development input qualified. Validation remained metadata-only. See the [current account decisions](s31/cells.csv), [quality requirements](s31/proofs.csv) and [custody review](s31/CUSTODY.md).
+
+The earlier evidence includes the [source register](s03/sources.csv), [window restrictions](s03/windows.csv), [publication overlap](s03/publications.csv) and [account requirements](s03/ELIGIBILITY.md). [G4](s30/G4.md) covers all eight families and core controls on invented records. No source request, market inspection, collection, date assignment, pilot restart or backtest follows from this plan.
 
 **[All previous work stays parked](PARKED.md), including Tori.** This program qualifies its own input independently. Use a new inventory of authorized, unexposed source candidates and an isolated reader. Record the limitations below without completing any earlier sprint, relying on its pending output or reopening its source search. If a conditional comparison needs a parked project to resume, leave that row unavailable.
 

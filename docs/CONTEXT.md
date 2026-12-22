@@ -1,7 +1,7 @@
 # Setup context - 2026-09-30
 
 **22 December 2026 · Handoff** — [All earlier work is parked](strategy-program/PARKED.md), including Tori and local unfinished Sprint 247.
-Preserve local changes and evidence restrictions. [P23-S30 complete](strategy-program/s30/README.md). G4 passed for synthetic work. Phase 4 is closed. Keep all ten conditional accounts withheld. Next is Phase 5, S31. Review authorized source eligibility, exposure and custody at GD. Keep validation metadata-only. No market access or trading is authorized by this handoff.
+Preserve local changes and evidence restrictions. [P23-S31 review complete](strategy-program/s31/README.md). Phase 5 stops at GD. Neither the full panel nor a smaller development exercise has approval. Keep all ten conditional accounts withheld. Validation stays metadata-only. S32 counts remain closed. No market access or trading is authorized by this handoff.
 
 3 December 2026. Sprint 246 observes two WSL wall-clock
 discontinuities during clock-only dry runs. The recovery's

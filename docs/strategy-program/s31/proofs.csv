@@ -1,0 +1,20 @@
+id,requirement,development,validation,evidence_to_resolve
+A01,Owner scope,ABSENT,ABSENT,Register P23 purpose and exact policies with permitted operations and expiry
+A02,Provider and upstream rights,UNVERIFIED,UNVERIFIED,Bind venue aliases and revision to access replay retention reporting and deletion terms
+A03,Exposure clearance,UNVERIFIED,UNVERIFIED,Adjudicate both instruments including publications private knowledge warmup margins and tails
+A04,Partition allocation,ABSENT,ABSENT,Register exclusive bounds in source civil and UTC time and all storage chunks before retrieval
+A05,Reader isolation,ABSENT,ABSENT,Independently test allowlist roles denied paths caches previews redirects retries and spanning files
+A06,Custody and attempts,ABSENT,ABSENT,Appoint independent custodian and prove durable exclusive spends plus quarantine on failure
+A07,Calendar and contract,UNVERIFIED,UNVERIFIED,Bind effective sessions holidays zone mapping publication times symbol changes and trading constraints
+A08,Clock specification,UNVERIFIED,UNVERIFIED,Document recording points clock bounds sequencing gap limits staleness and evidence of finality
+A09,Cost basis,UNVERIFIED,UNVERIFIED,Document spread sides currency and dated fees carry margin units and both scenario assumptions
+A10,Paired source dependency,UNVERIFIED,UNVERIFIED,Bind independent GBPUSD scope schedule clocks joint order and common coverage to ICT-H
+A11,Historical sufficiency,UNVERIFIED,UNVERIFIED,Prove declared horizons plus longer grid lookbacks and complete permitted settlement margins
+A12,Replay and capacity,UNVERIFIED,UNVERIFIED,Bind software and source versions to resource envelope independent reconstruction and recovery plan
+Q01,Delivery chronology,NOT_RUN,DEFERRED_S35,Prove event and receipt bounds monotonic order clock continuity and corrections at arrival
+Q02,Executable sides,NOT_RUN,DEFERRED_S35,Verify grid flags snapshots side validity missing updates and crossed or stale state
+Q03,Session completeness,NOT_RUN,DEFERRED_S35,Reconcile control totals duplicates first last longest gap quiet periods reconnects and outages
+Q04,History and publication,NOT_RUN,DEFERRED_S35,Rebuild causal bars levels previous visits opening updates and coverage by policy and partition
+Q05,Joint finality,NOT_RUN,DEFERRED_S35,Reconcile all required UTC M5 intervals and GBPUSD availability at primary publication
+Q06,Marks and settlement,NOT_RUN,DEFERRED_S35,Demonstrate executable side coverage through UTC marks carry local exits gaps and terminal deadlines
+Q07,Independent reconstruction,NOT_RUN,DEFERRED_S35,Match ordered coverage and publication digests through restart and account for every discrepancy

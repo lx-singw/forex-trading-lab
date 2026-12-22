@@ -1,6 +1,6 @@
 # Forex Demo Lab · the 23-strategy program
 
-**22 December 2026 · Phase 4 complete · 30 of 36 sprints · G0 through G4 passed for offline work**
+**22 December 2026 · Phase 5 · 31 of 36 sprints reviewed · GD blocked**
 
 [Sprint 01 froze the inventory](s01/README.md). [Sprint 02 resolved all three conflicts](s02/README.md) and approved the offline definitions for 42 core accounts and 57 directed questions. The [adaptation ledger](s02/adaptations.csv) keeps the ten conditional accounts withheld.
 
@@ -60,6 +60,8 @@
 
 [Sprint 30 closed Phase 4](s30/README.md). Two clean rehearsals reproduced the canonical records. [Independent calculations](s30/INDEPENDENT.md), [recovery](s30/REHEARSAL.md), [fault injection](s30/FAULTS.md) and [trial controls](s30/BOUNDARY.md) completed the [G4 synthetic release](s30/G4.md). The full map covers 356 cases and 1,062 variants.
 
+[Sprint 31 reviewed data admission](s31/README.md). [Gate GD is blocked](s31/GD.md). No development input qualified. The [208 decisions](s31/cells.csv) keep 168 core cells blocked and 40 conditional cells withheld. Validation stayed metadata-only.
+
 **Current priority** is this program. [All earlier work is parked](PARKED.md), including Tori and unfinished Sprint 247. No data window, historical run, demo deployment or order is authorized by this document.
 
 ## One program, eight entry families, 23 independent decisions
@@ -117,4 +119,4 @@ The [first demonstration](s11/README.md) covers JEA-A, CASH and C00 on an invent
 - **Decision**. Deliver all **253** candidate pairs, **276** core candidate-to-reference comparisons and up to **230** wider comparisons per cost and partition. Show how many trades, losses and periods of risk genuinely overlap. A valid conclusion that none pass is a successful study.
 - **Boundary**. No new feed has been qualified here. Full validation needs an untouched common interval and synchronized GBPUSD evidence for ICT-H. A software pass never opens restricted dates or enables trading. Only a separately approved future project could consider demo operations.
 
-Next is [Phase 5, S31](ROADMAP.md#phase-5--qualify-the-study-then-examine-development-only). Review data admission and independent custody before any performance work. GD and all subsequent gates remain pending. The sprint identifiers belong only to this program.
+[Phase 5](ROADMAP.md#phase-5--qualify-the-study-then-examine-development-only) stops before S32. Revisit [GD](s31/GD.md#consequences-and-reopening) only with new scoped evidence. Counts require separate authority. Later gates remain pending. The sprint identifiers belong only to this program.

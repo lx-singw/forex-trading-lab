@@ -1,0 +1,209 @@
+id,role,partition,profile,status,blocker,basis,grids,clock,peer,history,risk,exit,marks,reduced
+CL-A,candidate,development,base,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-A,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-A,candidate,validation,base,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-A,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-B,candidate,development,base,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-B,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-B,candidate,validation,base,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-B,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-C,candidate,development,base,BLOCKED,NO_SCOPE,bid,H1 M5,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-C,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H1 M5,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-C,candidate,validation,base,BLOCKED,NO_SEAL,bid,H1 M5,UTC,none,CL,UTC,split + terminal,UTC,NO
+CL-C,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H1 M5,UTC,none,CL,UTC,split + terminal,UTC,NO
+JEA-A,candidate,development,base,BLOCKED,NO_SCOPE,bid,D1 H4,NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-A,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,D1 H4,NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-A,candidate,validation,base,BLOCKED,NO_SEAL,bid,D1 H4,NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-A,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,D1 H4,NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-B,candidate,development,base,BLOCKED,NO_SCOPE,bid,D1 H4 M15,NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-B,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,D1 H4 M15,NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-B,candidate,validation,base,BLOCKED,NO_SEAL,bid,D1 H4 M15,NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-B,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,D1 H4 M15,NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-C,candidate,development,base,BLOCKED,NO_SCOPE,bid,H4 H1 M10,UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-C,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H4 H1 M10,UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-C,candidate,validation,base,BLOCKED,NO_SEAL,bid,H4 H1 M10,UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-C,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H4 H1 M10,UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-D,candidate,development,base,BLOCKED,NO_SCOPE,bid,W1 D1 H4 H1,venue week NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-D,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,W1 D1 H4 H1,venue week NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-D,candidate,validation,base,BLOCKED,NO_SEAL,bid,W1 D1 H4 H1,venue week NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+JEA-D,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,W1 D1 H4 H1,venue week NY17 + UTC,none,JEA,UTC,full + terminal,UTC,NO
+IE-A,candidate,development,base,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-A,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-A,candidate,validation,base,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-A,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-B,candidate,development,base,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-B,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-B,candidate,validation,base,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-B,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-C,candidate,development,base,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-C,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-C,candidate,validation,base,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-C,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+TM-A,candidate,development,base,BLOCKED,NO_SCOPE,bid,W1,NY17 Sun-Fri,none,TM,UTC,full + terminal,UTC,NO
+TM-A,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,W1,NY17 Sun-Fri,none,TM,UTC,full + terminal,UTC,NO
+TM-A,candidate,validation,base,BLOCKED,NO_SEAL,bid,W1,NY17 Sun-Fri,none,TM,UTC,full + terminal,UTC,NO
+TM-A,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,W1,NY17 Sun-Fri,none,TM,UTC,full + terminal,UTC,NO
+TM-B,candidate,development,base,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-B,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-B,candidate,validation,base,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-B,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-C,candidate,development,base,BLOCKED,NO_SCOPE,bid,H4,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-C,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H4,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-C,candidate,validation,base,BLOCKED,NO_SEAL,bid,H4,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-C,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H4,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-D,candidate,development,base,BLOCKED,NO_SCOPE,bid,H4 M5,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-D,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,H4 M5,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-D,candidate,validation,base,BLOCKED,NO_SEAL,bid,H4 M5,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-D,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,H4 M5,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-E,candidate,development,base,BLOCKED,NO_SCOPE,bid,London day M15,London,none,TM_LONDON,UTC,16:00-16:15 London,UTC,NO
+TM-E,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,London day M15,London,none,TM_LONDON,UTC,16:00-16:15 London,UTC,NO
+TM-E,candidate,validation,base,BLOCKED,NO_SEAL,bid,London day M15,London,none,TM_LONDON,UTC,16:00-16:15 London,UTC,NO
+TM-E,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,London day M15,London,none,TM_LONDON,UTC,16:00-16:15 London,UTC,NO
+ICT-A,candidate,development,base,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-A,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-A,candidate,validation,base,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-A,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-B,candidate,development,base,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-B,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-B,candidate,validation,base,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-B,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-C,candidate,development,base,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-C,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-C,candidate,validation,base,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-C,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-D,candidate,development,base,BLOCKED,NO_SCOPE,bid,reference M15,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-D,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,reference M15,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-D,candidate,validation,base,BLOCKED,NO_SEAL,bid,reference M15,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-D,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,reference M15,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-E,candidate,development,base,BLOCKED,NO_SCOPE,bid,reference M15,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-E,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,reference M15,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-E,candidate,validation,base,BLOCKED,NO_SEAL,bid,reference M15,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-E,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,reference M15,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-F,candidate,development,base,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-F,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-F,candidate,validation,base,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-F,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-G,candidate,development,base,BLOCKED,NO_SCOPE,bid,reference M5 H1,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-G,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5 H1,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-G,candidate,validation,base,BLOCKED,NO_SEAL,bid,reference M5 H1,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-G,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5 H1,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-H,candidate,development,base,BLOCKED,NO_SCOPE,bid,reference M5 + paired M5,NY matched UTC,GBPUSD_M5,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-H,candidate,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5 + paired M5,NY matched UTC,GBPUSD_M5,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-H,candidate,validation,base,BLOCKED,NO_SEAL,bid,reference M5 + paired M5,NY matched UTC,GBPUSD_M5,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-H,candidate,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5 + paired M5,NY matched UTC,GBPUSD_M5,ICT,UTC,16:00-16:15 NY,UTC,NO
+CASH,incumbent,development,base,BLOCKED,NO_SCOPE,calendar,common marks,UTC,none,CASH,flat,marks only,UTC,NO
+CASH,incumbent,development,adverse,BLOCKED,NO_SCOPE,calendar,common marks,UTC,none,CASH,flat,marks only,UTC,NO
+CASH,incumbent,validation,base,BLOCKED,NO_SEAL,calendar,common marks,UTC,none,CASH,flat,marks only,UTC,NO
+CASH,incumbent,validation,adverse,BLOCKED,NO_SEAL,calendar,common marks,UTC,none,CASH,flat,marks only,UTC,NO
+C00,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C00,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C00,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C00,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C01,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C01,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C01,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C01,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C02,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C02,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C02,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C02,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C03,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C03,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C03,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C03,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C04,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C04,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C04,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C04,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C05,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C05,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C05,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C05,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C06,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C06,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C06,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C06,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C07,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C07,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C07,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C07,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C08,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C08,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C08,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+C08,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+UNANIMOUS,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+UNANIMOUS,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+UNANIMOUS,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+UNANIMOUS,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+AGREE2,incumbent,development,base,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+AGREE2,incumbent,development,adverse,BLOCKED,NO_SCOPE,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+AGREE2,incumbent,validation,base,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+AGREE2,incumbent,validation,adverse,BLOCKED,NO_SEAL,bid,H1,UTC,none,HOURLY,UTC,full + terminal,UTC,NO
+IE-S,matched,development,base,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-S,matched,development,adverse,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-S,matched,validation,base,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+IE-S,matched,validation,adverse,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,IE,UTC,full + terminal,UTC,NO
+TM-B50,matched,development,base,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-B50,matched,development,adverse,BLOCKED,NO_SCOPE,bid,H4 M15,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-B50,matched,validation,base,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-B50,matched,validation,adverse,BLOCKED,NO_SEAL,bid,H4 M15,UTC,none,TM,UTC,full + terminal,UTC,NO
+TM-E0,matched,development,base,BLOCKED,NO_SCOPE,bid,London day M15,London,none,TM_LONDON,UTC,16:00-16:15 London,UTC,NO
+TM-E0,matched,development,adverse,BLOCKED,NO_SCOPE,bid,London day M15,London,none,TM_LONDON,UTC,16:00-16:15 London,UTC,NO
+TM-E0,matched,validation,base,BLOCKED,NO_SEAL,bid,London day M15,London,none,TM_LONDON,UTC,16:00-16:15 London,UTC,NO
+TM-E0,matched,validation,adverse,BLOCKED,NO_SEAL,bid,London day M15,London,none,TM_LONDON,UTC,16:00-16:15 London,UTC,NO
+ICT-A0,matched,development,base,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-A0,matched,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-A0,matched,validation,base,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-A0,matched,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-B50-ICT,matched,development,base,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-B50-ICT,matched,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-B50-ICT,matched,validation,base,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-B50-ICT,matched,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-C+1h,matched,development,base,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-C+1h,matched,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-C+1h,matched,validation,base,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-C+1h,matched,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-G-return,matched,development,base,BLOCKED,NO_SCOPE,bid,reference M5 H1,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-G-return,matched,development,adverse,BLOCKED,NO_SCOPE,bid,reference M5 H1,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-G-return,matched,validation,base,BLOCKED,NO_SEAL,bid,reference M5 H1,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+ICT-G-return,matched,validation,adverse,BLOCKED,NO_SEAL,bid,reference M5 H1,NY,none,ICT,UTC,16:00-16:15 NY,UTC,NO
+T12_D,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions / 252 changes,native+UTC,native + terminal,UTC,NO
+T12_D,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions / 252 changes,native+UTC,native + terminal,UTC,NO
+T12_D,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions / 252 changes,native+UTC,native + terminal,UTC,NO
+T12_D,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions / 252 changes,native+UTC,native + terminal,UTC,NO
+MR20_D,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions / two offset 20-close windows,native+UTC,native + terminal,UTC,NO
+MR20_D,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions / two offset 20-close windows,native+UTC,native + terminal,UTC,NO
+MR20_D,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions / two offset 20-close windows,native+UTC,native + terminal,UTC,NO
+MR20_D,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions / two offset 20-close windows,native+UTC,native + terminal,UTC,NO
+MIX50_D,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 shared sessions / both inputs,native+UTC,native + terminal,UTC,NO
+MIX50_D,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 shared sessions / both inputs,native+UTC,native + terminal,UTC,NO
+MIX50_D,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 shared sessions / both inputs,native+UTC,native + terminal,UTC,NO
+MIX50_D,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 shared sessions / both inputs,native+UTC,native + terminal,UTC,NO
+EWPB_D124,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions + confirmed swings and active setup,native+UTC,native + terminal,UTC,NO
+EWPB_D124,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions + confirmed swings and active setup,native+UTC,native + terminal,UTC,NO
+EWPB_D124,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions + confirmed swings and active setup,native+UTC,native + terminal,UTC,NO
+EWPB_D124,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1,venue,none,253 sessions + confirmed swings and active setup,native+UTC,native + terminal,UTC,NO
+EW_FULL_V1,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,"253 per frame + active counts, parents and due bars",native+UTC,native incl 72h + terminal,UTC,NO
+EW_FULL_V1,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,"253 per frame + active counts, parents and due bars",native+UTC,native incl 72h + terminal,UTC,NO
+EW_FULL_V1,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,"253 per frame + active counts, parents and due bars",native+UTC,native incl 72h + terminal,UTC,NO
+EW_FULL_V1,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,"253 per frame + active counts, parents and due bars",native+UTC,native incl 72h + terminal,UTC,NO
+TRL_BRK3_E1,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BRK3_E1,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BRK3_E1,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BRK3_E1,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_FXR_M,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,"253 per frame + 390 angle, 500 H4 levels and up to 600 H4 history",native+UTC,native + terminal,UTC,NO
+TRL_FXR_M,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,"253 per frame + 390 angle, 500 H4 levels and up to 600 H4 history",native+UTC,native + terminal,UTC,NO
+TRL_FXR_M,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,"253 per frame + 390 angle, 500 H4 levels and up to 600 H4 history",native+UTC,native + terminal,UTC,NO
+TRL_FXR_M,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,"253 per frame + 390 angle, 500 H4 levels and up to 600 H4 history",native+UTC,native + terminal,UTC,NO
+TRL_BRK2_E1,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BRK2_E1,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BRK2_E1,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BRK2_E1,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BNC_E1,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + pre-contact H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BNC_E1,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + pre-contact H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BNC_E1,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + pre-contact H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BNC_E1,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,H4 H1,venue,none,253 per frame + pre-contact H4 history up to 600,native+UTC,native + terminal,UTC,NO
+TRL_BRK3_E1_D1,conditional,development,base,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,253 per frame + H4 and D1 histories up to 600 each,native+UTC,native + terminal,UTC,NO
+TRL_BRK3_E1_D1,conditional,development,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,253 per frame + H4 and D1 histories up to 600 each,native+UTC,native + terminal,UTC,NO
+TRL_BRK3_E1_D1,conditional,validation,base,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,253 per frame + H4 and D1 histories up to 600 each,native+UTC,native + terminal,UTC,NO
+TRL_BRK3_E1_D1,conditional,validation,adverse,WITHHELD,COMPONENT_ONLY,midpoint,D1 H4 H1,venue,none,253 per frame + H4 and D1 histories up to 600 each,native+UTC,native + terminal,UTC,NO

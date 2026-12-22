@@ -118,6 +118,8 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Phase 5 · Qualify the study, then examine development only
 
+**22 December 2026 · [S31 review complete](s31/README.md) · [GD blocked](s31/GD.md).** No source revision, dated scope, paired coverage or custody arrangement qualified. Validation stayed metadata-only. Phase 5 remains open. Do not begin S32.
+
 | Sprint | Lead | Needs | Deliverable and demonstration |
 | --- | --- | --- | --- |
 | S31 | D | G4 and permitted source review | Qualify permitted development including paired coverage, clocks, warmup and exits. Check validation metadata and separation only. Defer price-dependent holdout checks to S35. **GD** for the full scope, or a separately authorized development-only subset, or stop |
@@ -134,8 +136,8 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. Begin Phase 5 with S31. Check authorization, evidence exposure, source quality, paired coverage and custody at GD. Limit validation to permitted metadata. Preserve the [ten conditional decisions](s26/coverage.csv). Serialize modifications to common timing and funding.
-- **Critical dependency**. The strategy branches converged at S27. S29 reconciled the G3 accounts with the S28 reports. S30 reproduced the synthetic evidence. The [S03 source block](s03/README.md) still applies. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
+- **Next work**. Hold at GD pending [new scoped evidence](s31/CUSTODY.md). No approved development subset exists. Keep validation metadata-only. Preserve the [ten conditional decisions](s26/coverage.csv). Serialize modifications to common timing and funding.
+- **Critical dependency**. The strategy branches converged at S27. S29 reconciled the G3 accounts with the S28 reports. S30 reproduced the synthetic evidence. The [S31 review](s31/QUALITY.md) confirmed the [S03 source block](s03/README.md). The synthetic release does not resolve historical data eligibility.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. The [S11 capacity review](s11/G2.md#review-findings-and-capacity) measured about 521 in-memory account deliveries per second and 44 including a journal restart per cell. The [S27 reforecast](s27/G3.md#capacity) measures the broader in-memory check under concurrent load. The [S29 measurements](s29/README.md#capacity-under-concurrent-testing) separate in-memory sharding and reporting from [durable recovery](s29/CAPACITY.md). Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.
 - **Closure**. Use [the sprint record](RECORDS.md) at every increment, including blocked work. Record review, issues, verification and residual risk, then commit intended changes and push to main under project rules. Preserve paused work at every step.
