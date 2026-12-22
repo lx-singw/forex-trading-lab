@@ -1,0 +1,56 @@
+variant,obligation,test
+ICT/A01/01,higher-area contact without strict J raid rejects,chart.RaidTests.test_a01_contact_with_a_higher_gap_cannot_replace_a_strict_raid
+ICT/A02/01,strict raid S closes beyond J clear of K permits later shift without same-bar reclaim,chart.RaidTests.test_a02_outside_close_after_the_raid_still_allows_the_later_shift
+ICT/A03/01,K touched on S rejects,chart.RaidTests.test_a03_k_touch_anywhere_in_s_and_strict_prior_k_break
+ICT/A03/02,K broken before raid rejects,chart.RaidTests.test_a03_k_touch_anywhere_in_s_and_strict_prior_k_break
+ICT/A04/01,weak first shift ends ICT-A,chart.RaidTests.test_a04_first_weak_shift_consumes_a_and_h_but_a0_uses_that_shift
+ICT/A04/02,stronger second shift unavailable,chart.RaidTests.test_a04_first_weak_shift_consumes_a_and_h_but_a0_uses_that_shift
+ICT/A04/03,ICT-A0 may take first,chart.RaidTests.test_a04_first_weak_shift_consumes_a_and_h_but_a0_uses_that_shift
+ICT/A05/01,first crossing in bar four timely if within cutoff,chart.RaidTests.test_a05_fourth_close_allowed_but_never_the_fifth
+ICT/A05/02,fifth too late,chart.RaidTests.test_a05_fourth_close_allowed_but_never_the_fifth
+ICT/A06/01,valid M but N lacks gap rejects later substitute,chart.RaidTests.test_a06_gap_required_on_the_immediate_successor_and_n_must_close_through_k
+ICT/A06/02,valid gap also requires N close through K,chart.RaidTests.test_a06_gap_required_on_the_immediate_successor_and_n_must_close_through_k
+ICT/A07/01,exact Y retest before N retires,chart.RaidTests.test_a07_exact_y_retest_and_spent_t_retire_for_distinct_reasons
+ICT/A07/02,pre-activation T touch retires,chart.RaidTests.test_a07_exact_y_retest_and_spent_t_retire_for_distinct_reasons
+ICT/A07/03,distinguish reasons,chart.RaidTests.test_a07_exact_y_retest_and_spent_t_retire_for_distinct_reasons
+ICT/A08/01,P high 1300 N low 1340 use near edge 1340 after N,chart.RaidTests.test_a08_near_edge_only_after_n_and_no_execution_inside_formation
+ICT/A08/02,no midpoint 1320,chart.RaidTests.test_a08_near_edge_only_after_n_and_no_execution_inside_formation
+ICT/A08/03,no N fill,chart.RaidTests.test_a08_near_edge_only_after_n_and_no_execution_inside_formation
+ICT/H01/01,GBPUSD extends low while EURUSD holds,peer.PeerTests.test_h01_extended_peer_low_retains_the_original_purchase_and_deadline
+ICT/H01/02,retain qualified ICT-A long order and deadline,peer.PeerTests.test_h01_extended_peer_low_retains_the_original_purchase_and_deadline
+ICT/H02/01,GBPUSD extends high while EURUSD holds,peer.PeerTests.test_h02_extended_peer_high_retains_the_mirrored_sale_and_deadline
+ICT/H02/02,retain mirrored ICT-A sale price,peer.PeerTests.test_h02_extended_peer_high_retains_the_mirrored_sale_and_deadline
+ICT/H03/01,timely peer equality declines,peer.PeerTests.test_h03_peer_equality_declines_but_one_bid_point_is_an_extension
+ICT/H03/02,no rounding into extension,peer.PeerTests.test_h03_peer_equality_declines_but_one_bid_point_is_an_extension
+ICT/H04/01,EURUSD extends S rejects,peer.PeerTests.test_h04_eur_extension_or_missing_gap_prevents_h_even_with_peer_evidence
+ICT/H04/02,ICT-A missing valid N rejects regardless of peer,peer.PeerTests.test_h04_eur_extension_or_missing_gap_prevents_h_even_with_peer_evidence
+ICT/H05/01,peer extends after N excluded,peer.PeerTests.test_h05_only_after_s_and_through_n_counts
+ICT/H05/02,extension only during S excluded,peer.PeerTests.test_h05_only_after_s_and_through_n_counts
+ICT/H06/01,peer final 100ms after ICT-A proven miss,peer.PeerTests.test_h06_only_finality_moves_by_a_hundred_milliseconds_past_a
+ICT/H06/02,never delay ICT-A,peer.PeerTests.test_h06_only_finality_moves_by_a_hundred_milliseconds_past_a
+ICT/H07/01,missing peer observations unknown,peer.PeerTests.test_h07_absence_gaps_unproven_ties_and_stale_inputs_withhold_comparison
+ICT/H07/02,simultaneous unproven order unknown,peer.PeerTests.test_h07_absence_gaps_unproven_ties_and_stale_inputs_withhold_comparison
+ICT/H07/03,block paired comparison,peer.PeerTests.test_h07_absence_gaps_unproven_ties_and_stale_inputs_withhold_comparison
+ICT/H08/01,raw H requires A,pair.MatchedTests.test_h08_free_state_buy_and_sale_match_before_and_after_funding
+ICT/H08/02,inject busy protected A with H free outside replay,injection.CapacityTests.test_h08_capacity_restart_preserves_an_occupied_veto_and_a_free_peer_order
+ICT/H08/03,restart preserves veto without retry,injection.CapacityTests.test_h08_capacity_restart_preserves_an_occupied_veto_and_a_free_peer_order
+ICT/H08/04,free-state long parity,pair.MatchedTests.test_h08_free_state_buy_and_sale_match_before_and_after_funding
+ICT/H08/05,mirrored sale parity,pair.MatchedTests.test_h08_free_state_buy_and_sale_match_before_and_after_funding
+ICT/H08/06,reachable H abstention then both flat next day base 0.19/0.20 adverse 0.19/0.19,pair.MatchedTests.test_h08_actual_two_day_accounts_start_flat_with_different_capital
+ICT/H08/07,minimum size risk 24.95 rejects A only,pair.MatchedTests.test_h08_minimum_size_boundary_is_only_an_arithmetic_witness
+ICT/X08/01,sale bid 1815 ask widens to 1835,accounts.AccountTests.test_x08_stationary_sale_bid_and_wider_ask
+ICT/X08/02,base cover 1837,accounts.AccountTests.test_x08_stationary_sale_bid_and_wider_ask
+ICT/X08/03,0.13 loss 23.92,accounts.AccountTests.test_x08_stationary_sale_bid_and_wider_ask
+ICT/X09/01,bid 1100 on buys,accounts.AccountTests.test_x09_same_gap_after_two_distinct_entries_exceeds_both_budgets
+ICT/X09/02,A base loss 34.86,accounts.AccountTests.test_x09_same_gap_after_two_distinct_entries_exceeds_both_budgets
+ICT/X09/03,G loss 44.40,accounts.AccountTests.test_x09_same_gap_after_two_distinct_entries_exceeds_both_budgets
+ICT/X09/04,no budget cap,accounts.AccountTests.test_x09_same_gap_after_two_distinct_entries_exceeds_both_budgets
+ICT/X11/01,equity 9901 reference 10000,accounts.AccountTests.test_x11_one_dollar_of_remaining_room_declines_minimum_lot
+ICT/X11/02,one dollar room below minimum size,accounts.AccountTests.test_x11_one_dollar_of_remaining_room_declines_minimum_lot
+ICT/V02/01,A subset of A0,pair.MatchedTests.test_v02_raw_inclusion_identical_instructions_and_only_a0_on_weak_shift
+ICT/V02/02,H subset of A,pair.MatchedTests.test_v02_raw_inclusion_identical_instructions_and_only_a0_on_weak_shift
+ICT/V02/03,raw inclusions before funding,pair.MatchedTests.test_v02_raw_inclusion_identical_instructions_and_only_a0_on_weak_shift
+ICT/V02/04,identical shared orders,pair.MatchedTests.test_v02_raw_inclusion_identical_instructions_and_only_a0_on_weak_shift
+ICT/V03/01,unequal timestamps,pair.MatchedTests.test_v03_stop_at_first_discrepancy_in_time_or_target
+ICT/V03/02,unequal target,pair.MatchedTests.test_v03_stop_at_first_discrepancy_in_time_or_target
+ICT/V03/03,report first discrepancy and withhold inference,pair.MatchedTests.test_v03_stop_at_first_discrepancy_in_time_or_target

@@ -2,7 +2,7 @@
 
 [Program and delivery gates](README.md) · [Engineering plan](ENGINEERING.md) · [Basis for the eight families](../STRATEGY-COMPARISON-23.md)
 
-This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). [TM-A and TM-E passed S18](s18/README.md). [ICT-D passed S19](s19/README.md). Fifteen candidates have passed synthetic checks and eight remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
+This register defines the work for each strategy and the evidence required to accept it. [JEA-A passed G2 on invented inputs](s11/G2.md). [ICT-C and delayed C+1h passed S12](s12/README.md). [JEA-B and JEA-D passed S13](s13/README.md). [CL-A and CL-B passed S14](s14/README.md). [TM-D and ICT-B passed S15](s15/README.md). [IE-A, IE-B and IE-C passed S16](s16/README.md). [ICT-G passed S17](s17/README.md). [TM-A and TM-E passed S18](s18/README.md). [ICT-D passed S19](s19/README.md). [ICT-A and ICT-H passed S20](s20/README.md). Seventeen candidates have passed synthetic checks and six remain planned. The linked chapters specify the lab's interpretations of public teaching. The worked prices below are invented test inputs and expected outputs. They provide no performance evidence.
 
 ## How to take a strategy through review
 
@@ -15,7 +15,7 @@ This register defines the work for each strategy and the evidence required to ac
 
 ## Coverage and source ownership
 
-[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. [S18](s18/coverage.csv) covers 16 TM entry cases and TM/X12. [S19](s19/coverage.csv) covers ICT/D01–D08. Full program acceptance remains pending.
+[Sprint 04](s04/README.md) maps the [166 entry cases](s04/entries.csv) and [190 shared cases](s04/shared.csv) to future tests and audits. Use the [case lookup](s04/README.md#reproduce-the-checks) to retrieve a source line, named checks and any related examples. Each sprint records its own evidence. [S11](s11/coverage.csv) covers 13 JEA cases, [S12](s12/coverage.csv) covers 12 ICT cases and [S13](s13/coverage.csv) covers 13 more JEA cases. [S14](s14/coverage.csv) covers 13 CL cases. [S15](s15/coverage.csv) covers 17 TM and 13 ICT cases. [S16](s16/coverage.csv) covers 44 IE cases. [S17](s17/coverage.csv) covers eight ICT cases. [S18](s18/coverage.csv) covers 16 TM entry cases and TM/X12. [S19](s19/coverage.csv) covers ICT/D01–D08. [S20](s20/coverage.csv) covers 16 ICT entry cases and ICT/X08, X09, X11, V02 and V03. Full program acceptance remains pending.
 
 Use the prefix and the exact row ID in each linked verification file, for example `CL/E01`, `TM/E01` and `ICT/E01`. These refer to three different obligations. Ranges are inclusive. The cards account for the 166 entry rows. Run the other 190 rows across each applicable shared implementation, account policy and study configuration. Require a trace from every relevant strategy to those results.
 
@@ -205,6 +205,8 @@ The [S19 candle test](s19/CONTRACT.md#breach-order-and-midnight-recovery) revers
 
 ### [ICT-A · 2022 mentorship model](../ict/strategies/A.md) · ICT/A01–A08
 
+The [S20 purchase](s20/CONTRACT.md#worked-purchase) follows the first raid through A's delayed order and the A0 comparison.
+
 - Require a strict raid of J with no earlier break through K and no K touch in the raid candle S. A close reclaiming J is optional. Hold S's adverse extreme Y. In the next four M5 bars require the first close through K to pass opening and ICT strength checks. The immediate successor N must complete the aligned gap around that break and also close through K. After N rest at its near edge, protect beyond Y and target T.
 - A weak first shift ends A even if a stronger one follows. Compare to A0 on that first shift. Reject a missing gap on N despite a later gap. For edges 1300 and 1340 expect a buy at 1340 only after activation. A bid of 1338 with ten-point spread misses.
 
@@ -214,6 +216,8 @@ The [S19 candle test](s19/CONTRACT.md#breach-order-and-midnight-recovery) revers
 - A wrong-color K cannot be replaced. A modest crossing without a gap can admit F alone. Confirm that a visit inside the crossing candle cannot fill. On one path a subsequent return to 1320 can fill F before A has enough evidence. On another, a first return to ask 1330 can fill A at 1340 while missing F.
 
 ### [ICT-H · SMT divergence](../ict/strategies/H.md) · ICT/H01–H08
+
+The [S20 paired histories](s20/CONTRACT.md#four-peer-histories-on-the-same-raid) distinguish late proof from missing evidence. The [capacity injection](s20/CONTRACT.md#occupied-account-and-restart) stays outside the two-day comparison.
 
 - Apply a synchronized GBPUSD filter to A's raw EURUSD instruction. Use the same scheduled S on each market, then all complete M5 bars strictly after S through N inclusive. The pound must extend its own adverse S extreme while EURUSD holds. Require independently supported finality by A's publication. Preserve A's timing, prices, order, protection and expiry. Only EURUSD can be traded.
 - Prove a peer tie gives a timely negative, genuine finality 100 ms late misses, and missing or ambiguously ordered observations are unknown and block the affected paired study. No raw H without A. [ICT/H08](s02/H08.md) injects the occupied slot only for admission testing. A genuine abstention can change capital and later size even though both accounts must start the next eligible day flat.
