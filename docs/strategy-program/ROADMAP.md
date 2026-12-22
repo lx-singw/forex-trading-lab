@@ -69,7 +69,9 @@ This is the first reviewable product. It exercises a genuine first-return rule b
 
 **22 December 2026 · [S20 complete](s20/README.md).** ICT-A, ICT-H and A0 began F6 on invented inputs. [Worked examples](s20/CONTRACT.md) verify independent peer timing, common signals and separate funding over two mornings.
 
-**22 December 2026 · [S21 complete](s21/README.md).** ICT-F and CL-C bring F6 to four of five candidates. [Worked examples](s21/CONTRACT.md) verify the intervening candle, gap timing and the remaining protected half of a simulated sale. S22 completes the planned F6 lineup.
+**22 December 2026 · [S21 complete](s21/README.md).** ICT-F and CL-C bring F6 to four of five candidates. [Worked examples](s21/CONTRACT.md) verify the intervening candle, gap timing and the remaining protected half of a simulated sale.
+
+**22 December 2026 · [S22 complete](s22/README.md).** TM-B and Mayne B50 complete the F6 build. [Worked comparisons](s22/CONTRACT.md) verify sweep depth separately from the breaker price and reconcile shared TM-D origins on invented quotes. S23 covers F7.
 
 Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each member needs its own acceptance record, including both directions, invalidation, expiry, missed action and funded accounting. Passing one member cannot release a sibling.
 
@@ -118,7 +120,7 @@ Open the [source-linked packets](STRATEGIES.md) for the detailed checks. Each me
 
 ## Scheduling and control of scope
 
-- **Next work**. Continue Phase 3 with S22, TM-B and Mayne B50. [S20](s20/README.md) and [S15](s15/README.md) clear S22. [S21](s21/README.md) supplies another prerequisite for S27. [S19](s19/README.md) and [S13](s13/README.md) clear S23. [S18](s18/README.md) supplies the London comparison and [S12](s12/README.md) supplies the New York reference. [S17](s17/README.md) and [S16](s16/README.md) supply the F3 policies for S27. [G2](s11/G2.md) clears S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
+- **Next work**. Continue Phase 3 with S23, JEA-C and ICT-E. [S22](s22/README.md) clears S24 for TM-C and the comparison with TM-B and TM-D. [S21](s21/README.md) supplies another prerequisite for S27. [S19](s19/README.md) and [S13](s13/README.md) clear S23. [S18](s18/README.md) supplies the London comparison and [S12](s12/README.md) supplies the New York reference. [S17](s17/README.md) and [S16](s16/README.md) supply the F3 policies for S27. [G2](s11/G2.md) clears S25 and S28 on invented inputs. Serialize modifications to common timing and funding.
 - **Critical dependency**. Converge the S15 → S20 → S22 → S24 chain, the S19 → S23 chain and every other predecessor at S27. The longest build chain is only a lower bound. Gate GD can block indefinitely even after the entire synthetic build succeeds.
 - **Capacity**. Plan one reviewable increment per available owner at a time. Size by fixtures, state transitions, unresolved source decisions and integration risk. The [S11 capacity review](s11/G2.md#review-findings-and-capacity) measured about 521 in-memory account deliveries per second and 44 including a journal restart per cell. Reforecast at S27 using actual cycle time, rework and replay throughput. Do not promise a calendar completion date before source access and validation horizon are known.
 - **Scope protection**. If capacity is constrained, defer optional parity beyond a documented S26 disposition and cosmetic reports first. Never drop a primary rule, case, cost, failure, partition check or multiplicity slot to recover time. An incomplete panel is labeled incomplete.

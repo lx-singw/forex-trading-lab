@@ -1,6 +1,6 @@
 # Forex Demo Lab
 
-**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 3, Sprint 21 complete](docs/strategy-program/s21/README.md). ICT-F and CL-C passed synthetic checks. Next is S22.
+**22 December 2026 · Current priority** — [23 strategies across eight entry families](docs/strategy-program/README.md). [Phase 3, Sprint 22 complete](docs/strategy-program/s22/README.md). TM-B and Mayne B50 passed synthetic checks. Next is S23.
 [All earlier work is parked](docs/strategy-program/PARKED.md), including Tori and unfinished Sprint 247. The entries below are historical.
 
 Sprint 194 adds the Phase 10 development-only opportunity counter for invented bars and quotes.

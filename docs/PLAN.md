@@ -1,6 +1,6 @@
 # Proposed milestones
 
-**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S21 complete](strategy-program/s21/README.md). ICT-F and CL-C passed candle, gap timing and split sale checks on invented inputs. S22 covers TM-B and Mayne B50. Historical comparison remains blocked.
+**22 December 2026 · Current plan** — [One program for 23 strategies across eight entry families](strategy-program/README.md). [Phase 3, P23-S22 complete](strategy-program/s22/README.md). TM-B and Mayne B50 passed sweep-depth, breaker and shared TM-D origin checks on invented inputs. S23 covers JEA-C and ICT-E. Historical comparison remains blocked.
 [Park all earlier work](strategy-program/PARKED.md), including Tori and Sprint 247, until expressly resumed. Earlier milestones below remain historical.
 
 3 December 2026. Sprint 246 tests collector clock continuity.

@@ -1,0 +1,31 @@
+variant,obligation,test
+TM/B01/01,R 1000 T 2000 Y 1290 depth 71%,chart.BreakerTests.test_b01_sweep_depth_and_later_breaker_price_are_distinct
+TM/B01/02,TM-B and TM-B50 same M15 K 1460,chart.BreakerTests.test_b01_sweep_depth_and_later_breaker_price_are_distinct
+TM/B02/01,low 1214 exact 78.6% passes,chart.BreakerTests.test_b02_inclusive_deep_boundary_and_one_point_deeper_on_either_side
+TM/B02/02,1213 fails TM-B,chart.BreakerTests.test_b02_inclusive_deep_boundary_and_one_point_deeper_on_either_side
+TM/B02/03,TM-B50 still eligible,chart.BreakerTests.test_b02_inclusive_deep_boundary_and_one_point_deeper_on_either_side
+TM/B03/01,low 1382 passes 61.8% but misses block edge 1380,chart.BreakerTests.test_b03_shallow_boundary_cannot_rescue_a_missed_block
+TM/B03/02,no eligible visit,chart.BreakerTests.test_b03_shallow_boundary_cannot_rescue_a_missed_block
+TM/B04/01,bullish K superseded by bullish candle before S rejects,chart.BreakerTests.test_b04_an_intervening_same_color_candle_disqualifies_the_original_k
+TM/B04/02,never move K,chart.BreakerTests.test_b04_an_intervening_same_color_candle_disqualifies_the_original_k
+TM/B05/01,L first pierced one M15 before S invalidates K/L pair,chart.BreakerTests.test_b05_l_spent_before_s_cannot_be_recycled
+TM/B06/01,wick through L closes above L fails push,chart.BreakerTests.test_b06_wick_and_exact_close_do_not_establish_the_push
+TM/B06/02,record alternative shape,chart.BreakerTests.test_b06_wick_and_exact_close_do_not_establish_the_push
+TM/B07/01,wick above K closing at K insufficient,chart.BreakerTests.test_b07_fourth_close_through_k_counts_but_a_fifth_does_not
+TM/B07/02,fourth close above in time,chart.BreakerTests.test_b07_fourth_close_through_k_counts_but_a_fifth_does_not
+TM/B07/03,fifth late,chart.BreakerTests.test_b07_fourth_close_through_k_counts_but_a_fifth_does_not
+TM/B08/01,Y retested before confirmation rejects,chart.BreakerTests.test_b08_losing_y_or_t_invalidates_without_moving_protection
+TM/B08/02,Y retested before activation rejects,chart.BreakerTests.test_b08_losing_y_or_t_invalidates_without_moving_protection
+TM/B08/03,target touched before activation rejects,chart.BreakerTests.test_b08_losing_y_or_t_invalidates_without_moving_protection
+TM/B08/04,protection fixed,chart.BreakerTests.test_b08_losing_y_or_t_invalidates_without_moving_protection
+TM/X04/01,active 1460 buy,execution.ExecutionTests.test_x04_published_limit_waits_for_ask_on_both_breaker_accounts
+TM/X04/02,1460/1470 chart touch misses,execution.ExecutionTests.test_x04_published_limit_waits_for_ask_on_both_breaker_accounts
+TM/X04/03,1450/1460 ask fills,execution.ExecutionTests.test_x04_published_limit_waits_for_ask_on_both_breaker_accounts
+TM/X11/01,separate B and D buys gap 1200/1210,execution.ExecutionTests.test_x11_common_gap_stops_two_separately_funded_buys_on_entry
+TM/X11/02,fill then stop 1198,execution.ExecutionTests.test_x11_common_gap_stops_two_separately_funded_buys_on_entry
+TM/X11/03,B loss 34.97,execution.ExecutionTests.test_x11_common_gap_stops_two_separately_funded_buys_on_entry
+TM/X11/04,D loss 38.93,execution.ExecutionTests.test_x11_common_gap_stops_two_separately_funded_buys_on_entry
+TM/X13/01,Wednesday base buy debit 1.17 once,execution.ExecutionTests.test_x13_wednesday_triple_debit_precedes_regular_stop
+TM/X13/02,normal stop net -24.57,execution.ExecutionTests.test_x13_wednesday_triple_debit_precedes_regular_stop
+TM/V05/01,raw B without B50 fails,capacity.CapacityTests.test_v05_missing_broad_signal_is_an_error_even_when_the_slot_is_busy
+TM/V05/02,B fills while B50 busy allowed on independent histories,capacity.CapacityTests.test_v05_later_b_purchase_survives_occupied_b50_and_d_accounts
