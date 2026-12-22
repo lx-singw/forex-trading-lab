@@ -1,0 +1,44 @@
+variant,obligation,test
+CL/V06/01,cash zero return and drawdown,outcomes.OutcomeTests.test_cl_v06
+CL/V06/02,undefined trade metrics,outcomes.OutcomeTests.test_cl_v06
+CL/V06/03,identical pairs,contrasts.ContrastTests.test_cl_v06_identical_and_sparse
+CL/V06/04,single outlier,contrasts.ContrastTests.test_cl_v06_identical_and_sparse
+CL/V06/05,missing days,contrasts.ContrastTests.test_cl_v06_dates_and_order
+CL/V06/06,permuted order,reporting.ReportingTests.test_cl_v06_permuted_accounts
+JEA/V04/01,multiple fills one thesis,outcomes.OutcomeTests.test_jea_v04
+JEA/V04/02,profitable scratch sign,outcomes.OutcomeTests.test_jea_v04
+JEA/V04/03,zero fill,outcomes.OutcomeTests.test_jea_v04
+JEA/V04/04,invalid input,outcomes.OutcomeTests.test_jea_v04
+JEA/V04/05,missing adapter,outcomes.OutcomeTests.test_jea_v04
+JEA/V07/01,joint indices on identical sparse shifted and reversed paths,inference.InferenceTests.test_jea_v07_joint_dates_and_zero_variance
+JEA/V07/02,pair dates,inference.InferenceTests.test_jea_v07_joint_dates_and_zero_variance
+JEA/V07/03,zero variance untestable,inference.InferenceTests.test_jea_v07_joint_dates_and_zero_variance
+JEA/V07/04,nine slots,inference.InferenceTests.test_jea_v07_joint_dates_and_zero_variance
+IE/V07/01,idle eligible day zero,outcomes.OutcomeTests.test_ie_v07
+IE/V07/02,missing evidence invalid,outcomes.OutcomeTests.test_ie_v07
+IE/V07/03,no loss undefined,outcomes.OutcomeTests.test_ie_v07
+IE/V07/04,no favorable substitution,outcomes.OutcomeTests.test_ie_v07
+IE/V08/01,nine adverse slots,study.StudyTests.test_ie_v08
+IE/V08/02,missing remains untestable,study.StudyTests.test_ie_v08
+IE/V08/03,stronger development never substitutes,study.StudyTests.test_ie_v08
+TM/V08/01,no trades,outcomes.OutcomeTests.test_tm_v08
+TM/V08/02,unobserved prices,outcomes.OutcomeTests.test_tm_v08
+TM/V08/03,open liabilities,outcomes.OutcomeTests.test_tm_v08
+TM/V08/04,no loss denominator,outcomes.OutcomeTests.test_tm_v08
+TM/V08/05,no substitution,outcomes.OutcomeTests.test_tm_v08
+TM/V09/01,twelve slots,study.StudyTests.test_tm_v09
+TM/V09/02,unavailable pair stays untestable,study.StudyTests.test_tm_v09
+TM/V09/03,no development substitution,study.StudyTests.test_tm_v09
+ICT/V04/01,valid miss zero payoff,outcomes.OutcomeTests.test_ict_v04
+ICT/V04/02,holiday scheduled absence,outcomes.OutcomeTests.test_ict_v04
+ICT/V04/03,outage unresolved,outcomes.OutcomeTests.test_ict_v04
+ICT/V07/01,no fills,outcomes.OutcomeTests.test_ict_v07
+ICT/V07/02,all scratches,outcomes.OutcomeTests.test_ict_v07
+ICT/V07/03,no losses,outcomes.OutcomeTests.test_ict_v07
+ICT/V07/04,undefined rates and ratios preserved,outcomes.OutcomeTests.test_ict_v07
+ICT/V09/01,shared observations and accounts per campaign,contrasts.ContrastTests.test_ict_v09_campaigns
+ICT/V09/02,common date resampling,study.StudyTests.test_ict_v09
+ICT/V09/03,no independent vote,contrasts.ContrastTests.test_ict_v09_campaigns
+ICT/V10/01,favorable remainder with missing primary test,study.StudyTests.test_ict_v10
+ICT/V10/02,retain 21 slots,study.StudyTests.test_ict_v10
+ICT/V10/03,disclose untestable question,study.StudyTests.test_ict_v10
